@@ -1,7 +1,7 @@
 {
   "Version": 3,
   "Format": "PsychLuaSourceIndex",
-  "ScriptCount": 2,
+  "ScriptCount": 8,
   "LoadOrder": [
     "global",
     "stage",
@@ -17,6 +17,9 @@
     "Stages": {
       "street2": [
         "stages/street2"
+      ],
+      "soulless5philly": [
+        "stages/soulless5-philly"
       ]
     },
     "Characters": {},
@@ -25,6 +28,13 @@
     "Songs": {
       "xj": [
         "data/xj/script"
+      ],
+      "soulless5": [
+        "data/soulless-5/script",
+        "custom_events/LinearAlpha",
+        "custom_events/Opponent Fade",
+        "custom_events/Philly Glow",
+        "custom_events/Smooth cam zoom"
       ]
     },
     "Other": {}
@@ -47,6 +57,60 @@
       "Order": 56,
       "ResourceName": "SNSPPLua/data/xj/script",
       "ResourcePath": "mods/VsGabs/Lua/data/xj/script.json"
+    },
+    {
+      "Id": "custom_events/LinearAlpha",
+      "Path": "custom_events/LinearAlpha.lua",
+      "Category": "custom_event",
+      "Key": "linearalpha",
+      "Order": 10000,
+      "ResourceName": "SFLua/custom_events/LinearAlpha",
+      "ResourcePath": "mods/VsGabs/Lua/custom_events/LinearAlpha.json"
+    },
+    {
+      "Id": "custom_events/Opponent Fade",
+      "Path": "custom_events/Opponent Fade.lua",
+      "Category": "custom_event",
+      "Key": "opponentfade",
+      "Order": 10001,
+      "ResourceName": "SFLua/custom_events/Opponent Fade",
+      "ResourcePath": "mods/VsGabs/Lua/custom_events/Opponent Fade.json"
+    },
+    {
+      "Id": "custom_events/Philly Glow",
+      "Path": "custom_events/Philly Glow.lua",
+      "Category": "custom_event",
+      "Key": "phillyglow",
+      "Order": 10002,
+      "ResourceName": "SFLua/custom_events/Philly Glow",
+      "ResourcePath": "mods/VsGabs/Lua/custom_events/Philly Glow.json"
+    },
+    {
+      "Id": "custom_events/Smooth cam zoom",
+      "Path": "custom_events/Smooth cam zoom.lua",
+      "Category": "custom_event",
+      "Key": "smoothcamzoom",
+      "Order": 10003,
+      "ResourceName": "SFLua/custom_events/Smooth cam zoom",
+      "ResourcePath": "mods/VsGabs/Lua/custom_events/Smooth cam zoom.json"
+    },
+    {
+      "Id": "data/soulless-5/script",
+      "Path": "data/soulless-5/script.lua",
+      "Category": "song",
+      "Key": "soulless5",
+      "Order": 10004,
+      "ResourceName": "SFLua/data/soulless-5/script",
+      "ResourcePath": "mods/VsGabs/Lua/data/soulless-5/script.json"
+    },
+    {
+      "Id": "stages/soulless5-philly",
+      "Path": "stages/soulless5-philly.lua",
+      "Category": "stage",
+      "Key": "soulless5philly",
+      "Order": 10005,
+      "ResourceName": "SFLua/stages/soulless5-philly",
+      "ResourcePath": "mods/VsGabs/Lua/stages/soulless5-philly.json"
     }
   ],
   "RuntimeVersion": "1.9.2+",

@@ -427,7 +427,11 @@
       ],
       "rotation": 20,
       "scale": 1,
-      "collision": "mesh"
+      "collision": "mesh",
+      "tilt": [
+        270,
+        0
+      ]
     },
     {
       "id": 35,

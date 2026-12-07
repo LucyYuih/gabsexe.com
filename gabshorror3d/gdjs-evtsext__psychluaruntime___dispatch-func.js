@@ -9,7 +9,7 @@ gdjs.evtsExt__PsychLuaRuntime___Dispatch = {};
 gdjs.evtsExt__PsychLuaRuntime___Dispatch.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__PsychLuaRuntime___Dispatch.userFunc0x8039ea8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__PsychLuaRuntime___Dispatch.userFunc0xb8a3f18 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 var host = globalThis.__psychLuaRuntimeHost;
 var args = [
@@ -28,7 +28,7 @@ gdjs.evtsExt__PsychLuaRuntime___Dispatch.eventsList0 = function(runtimeScene, ev
 {
 
 
-gdjs.evtsExt__PsychLuaRuntime___Dispatch.userFunc0x8039ea8(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__PsychLuaRuntime___Dispatch.userFunc0xb8a3f18(runtimeScene, eventsFunctionContext);
 
 }
 

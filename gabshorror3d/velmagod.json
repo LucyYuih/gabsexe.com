@@ -1,0 +1,482 @@
+{
+  "animations": [
+    {
+      "loop": false,
+      "offsets": [
+        -83,
+        -123
+      ],
+      "anim": "singUP",
+      "fps": 60,
+      "name": "VelmaCima",
+      "indices": [],
+      "frames": [
+        {
+          "file": "singUP_0000.png",
+          "frameX": -52,
+          "frameY": -20,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "singUP_0001.png",
+          "frameX": -44,
+          "frameY": -36,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "singUP_0002.png",
+          "frameX": -31,
+          "frameY": -16,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "singUP_0003.png",
+          "frameX": -26,
+          "frameY": -36,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "singUP_0004.png",
+          "frameX": -31,
+          "frameY": -16,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "singUP_0005.png",
+          "frameY": -36,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "singUP_0006.png",
+          "frameX": -24,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "singUP_0007.png",
+          "frameY": -36,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "singUP_0008.png",
+          "frameX": -31,
+          "frameY": -16,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "singUP_0009.png",
+          "frameX": -4,
+          "frameY": -36,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "singUP_0010.png",
+          "frameX": -31,
+          "frameY": -16,
+          "frameWidth": 390,
+          "frameHeight": 752
+        }
+      ]
+    },
+    {
+      "loop": false,
+      "offsets": [
+        -80,
+        -124
+      ],
+      "anim": "singDOWN",
+      "fps": 60,
+      "name": "VelmaBaixo",
+      "indices": [],
+      "frames": [
+        {
+          "file": "singDOWN_0000.png",
+          "_fnf_trim": {
+            "left": 14,
+            "right": 0,
+            "top": 0,
+            "bottom": 0,
+            "originalWidth": 306,
+            "originalHeight": 721
+          },
+          "frameX": -35,
+          "frameY": -20,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "singDOWN_0001.png",
+          "frameX": -35,
+          "frameY": -36,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "singDOWN_0002.png",
+          "frameX": -31,
+          "frameY": -16,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "singDOWN_0003.png",
+          "frameX": -26,
+          "frameY": -36,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "singDOWN_0004.png",
+          "frameX": -31,
+          "frameY": -16,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "singDOWN_0005.png",
+          "frameY": -36,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "singDOWN_0006.png",
+          "frameX": -24,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "singDOWN_0007.png",
+          "frameY": -36,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "singDOWN_0008.png",
+          "frameX": -31,
+          "frameY": -16,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "singDOWN_0009.png",
+          "frameX": -4,
+          "frameY": -36,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "singDOWN_0010.png",
+          "frameX": -31,
+          "frameY": -16,
+          "frameWidth": 390,
+          "frameHeight": 752
+        }
+      ]
+    },
+    {
+      "loop": true,
+      "offsets": [
+        -84,
+        -129
+      ],
+      "anim": "idle",
+      "fps": 60,
+      "name": "VelmaIdle copy",
+      "indices": [],
+      "frames": [
+        {
+          "file": "idle_0000.png",
+          "frameX": -52,
+          "frameY": -20,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "idle_0001.png",
+          "frameX": -44,
+          "frameY": -36,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "idle_0002.png",
+          "frameX": -31,
+          "frameY": -16,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "idle_0003.png",
+          "frameX": -26,
+          "frameY": -36,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "idle_0004.png",
+          "frameX": -31,
+          "frameY": -16,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "idle_0005.png",
+          "frameY": -36,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "idle_0006.png",
+          "frameX": -24,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "idle_0007.png",
+          "frameY": -36,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "idle_0008.png",
+          "frameX": -31,
+          "frameY": -16,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "idle_0009.png",
+          "frameX": -4,
+          "frameY": -36,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "idle_0010.png",
+          "frameX": -31,
+          "frameY": -16,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "idle_0011.png",
+          "frameX": -4,
+          "frameY": -36,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "idle_0012.png",
+          "frameX": -31,
+          "frameY": -16,
+          "frameWidth": 390,
+          "frameHeight": 752
+        },
+        {
+          "file": "idle_0013.png",
+          "frameX": -4,
+          "frameY": -36,
+          "frameWidth": 390,
+          "frameHeight": 752
+        }
+      ]
+    },
+    {
+      "offsets": [
+        -61,
+        -116
+      ],
+      "loop": false,
+      "fps": 60,
+      "anim": "singLEFT",
+      "indices": [],
+      "name": "VelmaEsquerda",
+      "frames": [
+        {
+          "file": "singLEFT_0000.png",
+          "frameX": -34,
+          "frameY": -32,
+          "frameWidth": 434,
+          "frameHeight": 780
+        },
+        {
+          "file": "singLEFT_0001.png",
+          "frameX": -10,
+          "frameY": -48,
+          "frameWidth": 434,
+          "frameHeight": 780
+        },
+        {
+          "file": "singLEFT_0002.png",
+          "frameX": -21,
+          "frameY": -28,
+          "frameWidth": 434,
+          "frameHeight": 780
+        },
+        {
+          "file": "singLEFT_0003.png",
+          "frameX": -6,
+          "frameY": -48,
+          "frameWidth": 434,
+          "frameHeight": 780
+        },
+        {
+          "file": "singLEFT_0004.png",
+          "frameX": -25,
+          "frameY": -4,
+          "frameWidth": 434,
+          "frameHeight": 780
+        },
+        {
+          "file": "singLEFT_0005.png",
+          "frameX": -22,
+          "frameY": -48,
+          "frameWidth": 434,
+          "frameHeight": 780
+        },
+        {
+          "file": "singLEFT_0006.png",
+          "frameX": -26,
+          "frameY": -12,
+          "frameWidth": 434,
+          "frameHeight": 780
+        },
+        {
+          "file": "singLEFT_0007.png",
+          "frameY": -24,
+          "frameWidth": 434,
+          "frameHeight": 780
+        },
+        {
+          "file": "singLEFT_0008.png",
+          "frameX": -16,
+          "frameWidth": 434,
+          "frameHeight": 780
+        },
+        {
+          "file": "singLEFT_0009.png",
+          "frameX": -4,
+          "frameY": -24,
+          "frameWidth": 434,
+          "frameHeight": 780
+        },
+        {
+          "file": "singLEFT_0010.png",
+          "frameX": -16,
+          "frameY": -8,
+          "frameWidth": 434,
+          "frameHeight": 780
+        }
+      ]
+    },
+    {
+      "offsets": [
+        -64,
+        -67
+      ],
+      "loop": false,
+      "fps": 60,
+      "anim": "singRIGHT",
+      "indices": [],
+      "name": "VelmaIdle0",
+      "frames": [
+        {
+          "file": "singRIGHT_0000.png",
+          "frameX": -33,
+          "frameY": -44,
+          "frameWidth": 486,
+          "frameHeight": 857
+        },
+        {
+          "file": "singRIGHT_0001.png",
+          "frameX": -38,
+          "frameY": -42,
+          "frameWidth": 486,
+          "frameHeight": 857
+        },
+        {
+          "file": "singRIGHT_0002.png",
+          "frameY": -19,
+          "frameWidth": 486,
+          "frameHeight": 857
+        },
+        {
+          "file": "singRIGHT_0003.png",
+          "frameX": -13,
+          "frameY": -43,
+          "frameWidth": 486,
+          "frameHeight": 857
+        },
+        {
+          "file": "singRIGHT_0004.png",
+          "frameX": -7,
+          "frameWidth": 486,
+          "frameHeight": 857
+        },
+        {
+          "file": "singRIGHT_0005.png",
+          "frameX": -3,
+          "frameY": -59,
+          "frameWidth": 486,
+          "frameHeight": 857
+        },
+        {
+          "file": "singRIGHT_0006.png",
+          "frameX": -4,
+          "frameY": -18,
+          "frameWidth": 486,
+          "frameHeight": 857
+        },
+        {
+          "file": "singRIGHT_0007.png",
+          "frameX": -15,
+          "frameY": -52,
+          "frameWidth": 486,
+          "frameHeight": 857
+        },
+        {
+          "file": "singRIGHT_0008.png",
+          "frameX": -13,
+          "frameY": -31,
+          "frameWidth": 486,
+          "frameHeight": 857
+        },
+        {
+          "file": "singRIGHT_0009.png",
+          "frameX": -21,
+          "frameY": -52,
+          "frameWidth": 486,
+          "frameHeight": 857
+        }
+      ]
+    }
+  ],
+  "no_antialiasing": false,
+  "image": "characters/velmagod",
+  "position": [
+    0,
+    0
+  ],
+  "healthicon": "velmagod",
+  "flip_x": false,
+  "healthbar_colors": [
+    255,
+    156,
+    64
+  ],
+  "camera_position": [
+    150,
+    150
+  ],
+  "sing_duration": 6.1,
+  "scale": 1
+}

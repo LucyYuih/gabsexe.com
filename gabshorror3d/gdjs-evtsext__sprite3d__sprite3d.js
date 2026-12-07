@@ -19,8 +19,10 @@ gdjs.evtsExt__Sprite3D__Sprite3D.Sprite3D = class Sprite3D extends gdjs.CustomRu
             parentInstanceContainer.getGame().getImageManager()));
 
 
-    // It calls the onCreated super implementation at the end.
-    this.onCreated();
+    if (!objectData.isFakeObjectForVariantEditor) {
+      // It calls the onCreated super implementation at the end.
+      this.onCreated();
+    }
   }
 
   // Hot-reload:
@@ -101,7 +103,7 @@ gdjs.evtsExt__Sprite3D__Sprite3D.Sprite3D.prototype.onCreatedContext.GDObjectObj
 gdjs.evtsExt__Sprite3D__Sprite3D.Sprite3D.prototype.onCreatedContext.GDObjectObjects2= [];
 
 
-gdjs.evtsExt__Sprite3D__Sprite3D.Sprite3D.prototype.onCreatedContext.userFunc0x6f286d0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__Sprite3D__Sprite3D.Sprite3D.prototype.onCreatedContext.userFunc0xb5a7a08 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 /** @type {gdjs.CustomRuntimeObject} */
 const object = objects[0];
@@ -129,7 +131,7 @@ let isConditionTrue_0 = false;
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__Sprite3D__Sprite3D.Sprite3D.prototype.onCreatedContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__Sprite3D__Sprite3D.Sprite3D.prototype.onCreatedContext.GDObjectObjects1;
-gdjs.evtsExt__Sprite3D__Sprite3D.Sprite3D.prototype.onCreatedContext.userFunc0x6f286d0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__Sprite3D__Sprite3D.Sprite3D.prototype.onCreatedContext.userFunc0xb5a7a08(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -216,7 +218,7 @@ gdjs.evtsExt__Sprite3D__Sprite3D.Sprite3D.prototype.onDestroyContext.idToCallbac
 gdjs.evtsExt__Sprite3D__Sprite3D.Sprite3D.prototype.onDestroyContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__Sprite3D__Sprite3D.Sprite3D.prototype.onDestroyContext.userFunc0x6f28420 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__Sprite3D__Sprite3D.Sprite3D.prototype.onDestroyContext.userFunc0xb5b7998 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 const renderer = objects[0].__sprite3DExtension?.sprite3DRenderer;
 renderer?.shadowMaterial?.dispose();
@@ -228,7 +230,7 @@ gdjs.evtsExt__Sprite3D__Sprite3D.Sprite3D.prototype.onDestroyContext.eventsList0
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__Sprite3D__Sprite3D.Sprite3D.prototype.onDestroyContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__Sprite3D__Sprite3D.Sprite3D.prototype.onDestroyContext.GDObjectObjects1;
-gdjs.evtsExt__Sprite3D__Sprite3D.Sprite3D.prototype.onDestroyContext.userFunc0x6f28420(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__Sprite3D__Sprite3D.Sprite3D.prototype.onDestroyContext.userFunc0xb5b7998(runtimeScene, objects, eventsFunctionContext);
 
 }
 

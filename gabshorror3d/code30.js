@@ -117,6 +117,26 @@ gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaEditorObjects1= [];
 gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaEditorObjects2= [];
 gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaEditorObjects3= [];
 gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaEditorObjects4= [];
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects1= [];
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects2= [];
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects3= [];
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects4= [];
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects1= [];
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects2= [];
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects3= [];
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects4= [];
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXTextObjects1= [];
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXTextObjects2= [];
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXTextObjects3= [];
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXTextObjects4= [];
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYTextObjects1= [];
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYTextObjects2= [];
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYTextObjects3= [];
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYTextObjects4= [];
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects1= [];
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects2= [];
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects3= [];
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects4= [];
 gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDStatisticsObjects1= [];
 gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDStatisticsObjects2= [];
 gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDStatisticsObjects3= [];
@@ -480,9 +500,15 @@ if (isConditionTrue_0) {
 }
 {runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpMusic").getChild("X").setNumber(0.8609375);
 }
+{runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpReset").getChild("X").setNumber(0.9328125);
+}
 {runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpMusic").getChild("Y").setNumber(0.10277777777777777);
 }
+{runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpReset").getChild("Y").setNumber(0.10277777777777777);
+}
 {runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpMusic").getChild("Size").setNumber(1);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpReset").getChild("Size").setNumber(1);
 }
 {runtimeScene.getScene().getVariables().getFromIndex(0).getChild("TouchSettings").getChild("X").setNumber(0.0578125);
 }
@@ -524,9 +550,15 @@ if (isConditionTrue_0) {
 }
 {gdjs.evtTools.storage.readNumberFromJSONFile("GabsOnlyUpTouchV1", "OnlyUpMusic/X", runtimeScene, runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpMusic").getChild("X"));
 }
+{gdjs.evtTools.storage.readNumberFromJSONFile("GabsOnlyUpTouchV1", "OnlyUpReset/X", runtimeScene, runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpReset").getChild("X"));
+}
 {gdjs.evtTools.storage.readNumberFromJSONFile("GabsOnlyUpTouchV1", "OnlyUpMusic/Y", runtimeScene, runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpMusic").getChild("Y"));
 }
+{gdjs.evtTools.storage.readNumberFromJSONFile("GabsOnlyUpTouchV1", "OnlyUpReset/Y", runtimeScene, runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpReset").getChild("Y"));
+}
 {gdjs.evtTools.storage.readNumberFromJSONFile("GabsOnlyUpTouchV1", "OnlyUpMusic/Size", runtimeScene, runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpMusic").getChild("Size"));
+}
+{gdjs.evtTools.storage.readNumberFromJSONFile("GabsOnlyUpTouchV1", "OnlyUpReset/Size", runtimeScene, runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpReset").getChild("Size"));
 }
 {gdjs.evtTools.storage.readNumberFromJSONFile("GabsOnlyUpTouchV1", "TouchSettings/X", runtimeScene, runtimeScene.getScene().getVariables().getFromIndex(0).getChild("TouchSettings").getChild("X"));
 }
@@ -570,9 +602,15 @@ if (isConditionTrue_0) {
 }
 {runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpMusic").getChild("X").setNumber(gdjs.evtTools.common.clamp(runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpMusic").getChild("X").getAsNumber(), 0, 1));
 }
+{runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpReset").getChild("X").setNumber(gdjs.evtTools.common.clamp(runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpReset").getChild("X").getAsNumber(), 0, 1));
+}
 {runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpMusic").getChild("Y").setNumber(gdjs.evtTools.common.clamp(runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpMusic").getChild("Y").getAsNumber(), 0, 1));
 }
+{runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpReset").getChild("Y").setNumber(gdjs.evtTools.common.clamp(runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpReset").getChild("Y").getAsNumber(), 0, 1));
+}
 {runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpMusic").getChild("Size").setNumber(gdjs.evtTools.common.clamp(runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpMusic").getChild("Size").getAsNumber(), 0.6, 1.6));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpReset").getChild("Size").setNumber(gdjs.evtTools.common.clamp(runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpReset").getChild("Size").getAsNumber(), 0.6, 1.6));
 }
 {runtimeScene.getScene().getVariables().getFromIndex(0).getChild("TouchSettings").getChild("X").setNumber(gdjs.evtTools.common.clamp(runtimeScene.getScene().getVariables().getFromIndex(0).getChild("TouchSettings").getChild("X").getAsNumber(), 0, 1));
 }
@@ -585,6 +623,18 @@ if (isConditionTrue_0) {
 {runtimeScene.getScene().getVariables().getFromIndex(0).getChild("AbrirPausa").getChild("Y").setNumber(gdjs.evtTools.common.clamp(runtimeScene.getScene().getVariables().getFromIndex(0).getChild("AbrirPausa").getChild("Y").getAsNumber(), 0, 1));
 }
 {runtimeScene.getScene().getVariables().getFromIndex(0).getChild("AbrirPausa").getChild("Size").setNumber(gdjs.evtTools.common.clamp(runtimeScene.getScene().getVariables().getFromIndex(0).getChild("AbrirPausa").getChild("Size").getAsNumber(), 0.6, 1.6));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(0).getChild("InvertX").setNumber(0);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(0).getChild("InvertY").setNumber(0);
+}
+{gdjs.evtTools.storage.readNumberFromJSONFile("GabsOnlyUpTouchV1", "Camera/InvertX", runtimeScene, runtimeScene.getScene().getVariables().getFromIndex(0).getChild("InvertX"));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(0).getChild("InvertX").setNumber(gdjs.evtTools.common.clamp(Math.round(runtimeScene.getScene().getVariables().getFromIndex(0).getChild("InvertX").getAsNumber()), 0, 1));
+}
+{gdjs.evtTools.storage.readNumberFromJSONFile("GabsOnlyUpTouchV1", "Camera/InvertY", runtimeScene, runtimeScene.getScene().getVariables().getFromIndex(0).getChild("InvertY"));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(0).getChild("InvertY").setNumber(gdjs.evtTools.common.clamp(Math.round(runtimeScene.getScene().getVariables().getFromIndex(0).getChild("InvertY").getAsNumber()), 0, 1));
 }
 }
 
@@ -603,6 +653,7 @@ gdjs.copyArray(runtimeScene.getObjects("MovementJoystick"), gdjs.Only_32Up_32_45
 gdjs.copyArray(runtimeScene.getObjects("MovementThumb"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDMovementThumbObjects1);
 gdjs.copyArray(runtimeScene.getObjects("OnlyUpAttack"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpAttackObjects1);
 gdjs.copyArray(runtimeScene.getObjects("OnlyUpMusic"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpMusicObjects1);
+gdjs.copyArray(runtimeScene.getObjects("OnlyUpReset"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects1);
 gdjs.copyArray(runtimeScene.getObjects("TouchAlphaDown"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchAlphaDownObjects1);
 gdjs.copyArray(runtimeScene.getObjects("TouchAlphaDownText"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchAlphaDownTextObjects1);
 gdjs.copyArray(runtimeScene.getObjects("TouchAlphaLabel"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchAlphaLabelObjects1);
@@ -612,6 +663,10 @@ gdjs.copyArray(runtimeScene.getObjects("TouchCancel"), gdjs.Only_32Up_32_45_32Co
 gdjs.copyArray(runtimeScene.getObjects("TouchCancelText"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchCancelTextObjects1);
 gdjs.copyArray(runtimeScene.getObjects("TouchCanvas"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchCanvasObjects1);
 gdjs.copyArray(runtimeScene.getObjects("TouchHint"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchHintObjects1);
+gdjs.copyArray(runtimeScene.getObjects("TouchInvertXBox"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects1);
+gdjs.copyArray(runtimeScene.getObjects("TouchInvertXText"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXTextObjects1);
+gdjs.copyArray(runtimeScene.getObjects("TouchInvertYBox"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects1);
+gdjs.copyArray(runtimeScene.getObjects("TouchInvertYText"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYTextObjects1);
 gdjs.copyArray(runtimeScene.getObjects("TouchRestore"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchRestoreObjects1);
 gdjs.copyArray(runtimeScene.getObjects("TouchRestoreText"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchRestoreTextObjects1);
 gdjs.copyArray(runtimeScene.getObjects("TouchSave"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSaveObjects1);
@@ -851,16 +906,32 @@ gdjs.copyArray(runtimeScene.getObjects("TouchTitle"), gdjs.Only_32Up_32_45_32Con
     gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpMusicObjects1[i].getBehavior("Resizable").setWidth(72 * 0.82 * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber() * runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpMusic").getChild("Size").getAsNumber());
 }
 }
+{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects1.length ;i < len;++i) {
+    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects1[i].getBehavior("Resizable").setWidth(72 * 0.82 * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber() * runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpReset").getChild("Size").getAsNumber());
+}
+}
 {for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpMusicObjects1.length ;i < len;++i) {
     gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpMusicObjects1[i].getBehavior("Resizable").setHeight(72 * 0.82 * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber() * runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpMusic").getChild("Size").getAsNumber());
+}
+}
+{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects1.length ;i < len;++i) {
+    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects1[i].getBehavior("Resizable").setHeight(72 * 0.82 * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber() * runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpReset").getChild("Size").getAsNumber());
 }
 }
 {for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpMusicObjects1.length ;i < len;++i) {
     gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpMusicObjects1[i].setOpacity(runtimeScene.getScene().getVariables().getFromIndex(6).getAsNumber());
 }
 }
+{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects1.length ;i < len;++i) {
+    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects1[i].setOpacity(runtimeScene.getScene().getVariables().getFromIndex(6).getAsNumber());
+}
+}
 {for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpMusicObjects1.length ;i < len;++i) {
     gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpMusicObjects1[i].setCenterPositionInScene(runtimeScene.getScene().getVariables().getFromIndex(16).getAsNumber() + gdjs.evtTools.common.clamp(runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpMusic").getChild("X").getAsNumber() * runtimeScene.getScene().getVariables().getFromIndex(18).getAsNumber(), (gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpMusicObjects1[i].getWidth()) / 2, runtimeScene.getScene().getVariables().getFromIndex(18).getAsNumber() - (gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpMusicObjects1[i].getWidth()) / 2),runtimeScene.getScene().getVariables().getFromIndex(17).getAsNumber() + gdjs.evtTools.common.clamp(runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpMusic").getChild("Y").getAsNumber() * runtimeScene.getScene().getVariables().getFromIndex(19).getAsNumber(), (gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpMusicObjects1[i].getHeight()) / 2, runtimeScene.getScene().getVariables().getFromIndex(19).getAsNumber() - (gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpMusicObjects1[i].getHeight()) / 2));
+}
+}
+{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects1.length ;i < len;++i) {
+    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects1[i].setCenterPositionInScene(runtimeScene.getScene().getVariables().getFromIndex(16).getAsNumber() + gdjs.evtTools.common.clamp(runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpReset").getChild("X").getAsNumber() * runtimeScene.getScene().getVariables().getFromIndex(18).getAsNumber(), (gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects1[i].getWidth()) / 2, runtimeScene.getScene().getVariables().getFromIndex(18).getAsNumber() - (gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects1[i].getWidth()) / 2),runtimeScene.getScene().getVariables().getFromIndex(17).getAsNumber() + gdjs.evtTools.common.clamp(runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpReset").getChild("Y").getAsNumber() * runtimeScene.getScene().getVariables().getFromIndex(19).getAsNumber(), (gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects1[i].getHeight()) / 2, runtimeScene.getScene().getVariables().getFromIndex(19).getAsNumber() - (gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects1[i].getHeight()) / 2));
 }
 }
 {for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSettingsObjects1.length ;i < len;++i) {
@@ -909,6 +980,46 @@ gdjs.copyArray(runtimeScene.getObjects("TouchTitle"), gdjs.Only_32Up_32_45_32Con
 }
 {for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDMovementThumbObjects1.length ;i < len;++i) {
     gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDMovementThumbObjects1[i].setCenterPositionInScene((( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDMovementJoystickObjects1.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDMovementJoystickObjects1[0].getCenterXInScene()),(( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDMovementJoystickObjects1.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDMovementJoystickObjects1[0].getCenterYInScene()));
+}
+}
+{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects1.length ;i < len;++i) {
+    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects1[i].getBehavior("Resizable").setWidth(32 * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber());
+}
+}
+{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects1.length ;i < len;++i) {
+    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects1[i].getBehavior("Resizable").setHeight(32 * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber());
+}
+}
+{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects1.length ;i < len;++i) {
+    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects1[i].setCenterPositionInScene(runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber() + runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber() / 2 + (476 - 640) * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber(),runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber() + runtimeScene.getScene().getVariables().getFromIndex(2).getAsNumber() / 2 + (44 - 360) * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber());
+}
+}
+{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXTextObjects1.length ;i < len;++i) {
+    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXTextObjects1[i].setX(runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber() + runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber() / 2 + (501 - 640) * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber());
+}
+}
+{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXTextObjects1.length ;i < len;++i) {
+    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXTextObjects1[i].setY(runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber() + runtimeScene.getScene().getVariables().getFromIndex(2).getAsNumber() / 2 + (33 - 360) * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber());
+}
+}
+{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects1.length ;i < len;++i) {
+    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects1[i].getBehavior("Resizable").setWidth(32 * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber());
+}
+}
+{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects1.length ;i < len;++i) {
+    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects1[i].getBehavior("Resizable").setHeight(32 * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber());
+}
+}
+{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects1.length ;i < len;++i) {
+    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects1[i].setCenterPositionInScene(runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber() + runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber() / 2 + (696 - 640) * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber(),runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber() + runtimeScene.getScene().getVariables().getFromIndex(2).getAsNumber() / 2 + (44 - 360) * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber());
+}
+}
+{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYTextObjects1.length ;i < len;++i) {
+    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYTextObjects1[i].setX(runtimeScene.getScene().getVariables().getFromIndex(4).getAsNumber() + runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber() / 2 + (721 - 640) * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber());
+}
+}
+{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYTextObjects1.length ;i < len;++i) {
+    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYTextObjects1[i].setY(runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber() + runtimeScene.getScene().getVariables().getFromIndex(2).getAsNumber() / 2 + (33 - 360) * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber());
 }
 }
 }
@@ -970,9 +1081,15 @@ if (isConditionTrue_0) {
 }
 {gdjs.evtTools.storage.writeNumberInJSONFile("GabsOnlyUpTouchV1", "OnlyUpMusic/X", runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpMusic").getChild("X").getAsNumber());
 }
+{gdjs.evtTools.storage.writeNumberInJSONFile("GabsOnlyUpTouchV1", "OnlyUpReset/X", runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpReset").getChild("X").getAsNumber());
+}
 {gdjs.evtTools.storage.writeNumberInJSONFile("GabsOnlyUpTouchV1", "OnlyUpMusic/Y", runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpMusic").getChild("Y").getAsNumber());
 }
+{gdjs.evtTools.storage.writeNumberInJSONFile("GabsOnlyUpTouchV1", "OnlyUpReset/Y", runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpReset").getChild("Y").getAsNumber());
+}
 {gdjs.evtTools.storage.writeNumberInJSONFile("GabsOnlyUpTouchV1", "OnlyUpMusic/Size", runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpMusic").getChild("Size").getAsNumber());
+}
+{gdjs.evtTools.storage.writeNumberInJSONFile("GabsOnlyUpTouchV1", "OnlyUpReset/Size", runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpReset").getChild("Size").getAsNumber());
 }
 {gdjs.evtTools.storage.writeNumberInJSONFile("GabsOnlyUpTouchV1", "TouchSettings/X", runtimeScene.getScene().getVariables().getFromIndex(0).getChild("TouchSettings").getChild("X").getAsNumber());
 }
@@ -987,6 +1104,10 @@ if (isConditionTrue_0) {
 {gdjs.evtTools.storage.writeNumberInJSONFile("GabsOnlyUpTouchV1", "AbrirPausa/Y", runtimeScene.getScene().getVariables().getFromIndex(0).getChild("AbrirPausa").getChild("Y").getAsNumber());
 }
 {gdjs.evtTools.storage.writeNumberInJSONFile("GabsOnlyUpTouchV1", "AbrirPausa/Size", runtimeScene.getScene().getVariables().getFromIndex(0).getChild("AbrirPausa").getChild("Size").getAsNumber());
+}
+{gdjs.evtTools.storage.writeNumberInJSONFile("GabsOnlyUpTouchV1", "Camera/InvertX", runtimeScene.getScene().getVariables().getFromIndex(0).getChild("InvertX").getAsNumber());
+}
+{gdjs.evtTools.storage.writeNumberInJSONFile("GabsOnlyUpTouchV1", "Camera/InvertY", runtimeScene.getScene().getVariables().getFromIndex(0).getChild("InvertY").getAsNumber());
 }
 {gdjs.evtTools.storage.unloadJSONFile("GabsOnlyUpTouchV1");
 }
@@ -1026,6 +1147,82 @@ if (isConditionTrue_0) {
 {runtimeScene.getScene().getVariables().getFromIndex(12).setNumber(1);
 }
 {gdjs.evtTools.runtimeScene.popScene(runtimeScene);
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("TouchInvertXBox"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects3);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(12).getAsNumber() == 0);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(7).getAsNumber() >= (( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects3.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects3[0].getCenterXInScene()) - 20 * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber());
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(7).getAsNumber() <= (( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects3.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects3[0].getCenterXInScene()) + 194 * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber());
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(8).getAsNumber() >= (( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects3.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects3[0].getCenterYInScene()) - 23 * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber());
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(8).getAsNumber() <= (( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects3.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects3[0].getCenterYInScene()) + 23 * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber());
+}
+}
+}
+}
+}
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(0).getChild("InvertX").setNumber(1 - runtimeScene.getScene().getVariables().getFromIndex(0).getChild("InvertX").getAsNumber());
+}
+{runtimeScene.getScene().getVariables().getFromIndex(12).setNumber(1);
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("TouchInvertYBox"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects3);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(12).getAsNumber() == 0);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(7).getAsNumber() >= (( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects3.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects3[0].getCenterXInScene()) - 20 * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber());
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(7).getAsNumber() <= (( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects3.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects3[0].getCenterXInScene()) + 194 * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber());
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(8).getAsNumber() >= (( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects3.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects3[0].getCenterYInScene()) - 23 * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber());
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(8).getAsNumber() <= (( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects3.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects3[0].getCenterYInScene()) + 23 * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber());
+}
+}
+}
+}
+}
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(0).getChild("InvertY").setNumber(1 - runtimeScene.getScene().getVariables().getFromIndex(0).getChild("InvertY").getAsNumber());
+}
+{runtimeScene.getScene().getVariables().getFromIndex(12).setNumber(1);
 }
 }
 
@@ -1082,9 +1279,15 @@ if (isConditionTrue_0) {
 }
 {runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpMusic").getChild("X").setNumber(0.8609375);
 }
+{runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpReset").getChild("X").setNumber(0.9328125);
+}
 {runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpMusic").getChild("Y").setNumber(0.10277777777777777);
 }
+{runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpReset").getChild("Y").setNumber(0.10277777777777777);
+}
 {runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpMusic").getChild("Size").setNumber(1);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpReset").getChild("Size").setNumber(1);
 }
 {runtimeScene.getScene().getVariables().getFromIndex(0).getChild("TouchSettings").getChild("X").setNumber(0.0578125);
 }
@@ -1101,6 +1304,10 @@ if (isConditionTrue_0) {
 {runtimeScene.getScene().getVariables().getFromIndex(0).getChild("AbrirPausa").getChild("Size").setNumber(1);
 }
 {runtimeScene.getScene().getVariables().getFromIndex(12).setNumber(1);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(0).getChild("InvertX").setNumber(0);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(0).getChild("InvertY").setNumber(0);
 }
 }
 
@@ -1344,6 +1551,26 @@ if (isConditionTrue_0) {
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(13).getAsString() == "OnlyUpReset");
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(22).getAsNumber() != 0);
+}
+}
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpReset").getChild("Size").setNumber(gdjs.evtTools.common.clamp(runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpReset").getChild("Size").getAsNumber() + runtimeScene.getScene().getVariables().getFromIndex(22).getAsNumber(), 0.6, 1.6));
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
 {isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(13).getAsString() == "TouchSettings");
 }
 if (isConditionTrue_0) {
@@ -1518,6 +1745,57 @@ if (isConditionTrue_0) {
 {runtimeScene.getScene().getVariables().getFromIndex(20).setNumber(runtimeScene.getScene().getVariables().getFromIndex(7).getAsNumber() - (( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpMusicObjects3.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpMusicObjects3[0].getCenterXInScene()));
 }
 {runtimeScene.getScene().getVariables().getFromIndex(21).setNumber(runtimeScene.getScene().getVariables().getFromIndex(8).getAsNumber() - (( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpMusicObjects3.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpMusicObjects3[0].getCenterYInScene()));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(runtimeScene.getScene().getVariables().getFromIndex(7).getAsNumber());
+}
+{runtimeScene.getScene().getVariables().getFromIndex(15).setNumber(runtimeScene.getScene().getVariables().getFromIndex(8).getAsNumber());
+}
+{runtimeScene.getScene().getVariables().getFromIndex(12).setNumber(1);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(11).setNumber(0);
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("OnlyUpReset"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects3);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(12).getAsNumber() == 0);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(7).getAsNumber() >= (( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects3.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects3[0].getCenterXInScene()) - (( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects3.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects3[0].getWidth()) / 2);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(7).getAsNumber() <= (( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects3.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects3[0].getCenterXInScene()) + (( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects3.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects3[0].getWidth()) / 2);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(8).getAsNumber() >= (( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects3.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects3[0].getCenterYInScene()) - (( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects3.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects3[0].getHeight()) / 2);
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(8).getAsNumber() <= (( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects3.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects3[0].getCenterYInScene()) + (( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects3.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects3[0].getHeight()) / 2);
+}
+}
+}
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects3 */
+{runtimeScene.getScene().getVariables().getFromIndex(13).setString("OnlyUpReset");
+}
+{runtimeScene.getScene().getVariables().getFromIndex(10).setNumber(runtimeScene.getScene().getVariables().getFromIndex(9).getAsNumber());
+}
+{runtimeScene.getScene().getVariables().getFromIndex(20).setNumber(runtimeScene.getScene().getVariables().getFromIndex(7).getAsNumber() - (( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects3.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects3[0].getCenterXInScene()));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(21).setNumber(runtimeScene.getScene().getVariables().getFromIndex(8).getAsNumber() - (( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects3.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects3[0].getCenterYInScene()));
 }
 {runtimeScene.getScene().getVariables().getFromIndex(14).setNumber(runtimeScene.getScene().getVariables().getFromIndex(7).getAsNumber());
 }
@@ -1817,6 +2095,23 @@ if (isConditionTrue_0) {
 {runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpMusic").getChild("X").setNumber(gdjs.evtTools.common.clamp((runtimeScene.getScene().getVariables().getFromIndex(7).getAsNumber() - runtimeScene.getScene().getVariables().getFromIndex(20).getAsNumber() - runtimeScene.getScene().getVariables().getFromIndex(16).getAsNumber()) / runtimeScene.getScene().getVariables().getFromIndex(18).getAsNumber(), 0, 1));
 }
 {runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpMusic").getChild("Y").setNumber(gdjs.evtTools.common.clamp((runtimeScene.getScene().getVariables().getFromIndex(8).getAsNumber() - runtimeScene.getScene().getVariables().getFromIndex(21).getAsNumber() - runtimeScene.getScene().getVariables().getFromIndex(17).getAsNumber()) / runtimeScene.getScene().getVariables().getFromIndex(19).getAsNumber(), 0, 1));
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(13).getAsString() == "OnlyUpReset");
+}
+if (isConditionTrue_0) {
+{runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpReset").getChild("X").setNumber(gdjs.evtTools.common.clamp((runtimeScene.getScene().getVariables().getFromIndex(7).getAsNumber() - runtimeScene.getScene().getVariables().getFromIndex(20).getAsNumber() - runtimeScene.getScene().getVariables().getFromIndex(16).getAsNumber()) / runtimeScene.getScene().getVariables().getFromIndex(18).getAsNumber(), 0, 1));
+}
+{runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpReset").getChild("Y").setNumber(gdjs.evtTools.common.clamp((runtimeScene.getScene().getVariables().getFromIndex(8).getAsNumber() - runtimeScene.getScene().getVariables().getFromIndex(21).getAsNumber() - runtimeScene.getScene().getVariables().getFromIndex(17).getAsNumber()) / runtimeScene.getScene().getVariables().getFromIndex(19).getAsNumber(), 0, 1));
 }
 }
 
@@ -2161,6 +2456,38 @@ gdjs.copyArray(runtimeScene.getObjects("TouchSelection"), gdjs.Only_32Up_32_45_3
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(13).getAsString() == "OnlyUpReset");
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("OnlyUpReset"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects2);
+gdjs.copyArray(runtimeScene.getObjects("TouchSelectedName"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectedNameObjects2);
+gdjs.copyArray(runtimeScene.getObjects("TouchSelection"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectionObjects2);
+{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectionObjects2.length ;i < len;++i) {
+    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectionObjects2[i].getBehavior("Resizable").setWidth((( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects2.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects2[0].getWidth()) + 12 * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber());
+}
+}
+{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectionObjects2.length ;i < len;++i) {
+    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectionObjects2[i].getBehavior("Resizable").setHeight((( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects2.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects2[0].getWidth()) + 12 * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber());
+}
+}
+{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectionObjects2.length ;i < len;++i) {
+    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectionObjects2[i].setCenterPositionInScene((( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects2.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects2[0].getCenterXInScene()),(( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects2.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects2[0].getCenterYInScene()));
+}
+}
+{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectedNameObjects2.length ;i < len;++i) {
+    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectedNameObjects2[i].getBehavior("Text").setText("Checkpoint  ·  " + gdjs.evtTools.common.toString(Math.round(runtimeScene.getScene().getVariables().getFromIndex(0).getChild("OnlyUpReset").getChild("Size").getAsNumber() * 100)) + "%");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
 {isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(13).getAsString() == "TouchSettings");
 }
 if (isConditionTrue_0) {
@@ -2196,23 +2523,95 @@ isConditionTrue_0 = false;
 {isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(13).getAsString() == "AbrirPausa");
 }
 if (isConditionTrue_0) {
-gdjs.copyArray(runtimeScene.getObjects("AbrirPausa"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaObjects1);
-gdjs.copyArray(runtimeScene.getObjects("TouchSelectedName"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectedNameObjects1);
-gdjs.copyArray(runtimeScene.getObjects("TouchSelection"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectionObjects1);
-{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectionObjects1.length ;i < len;++i) {
-    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectionObjects1[i].getBehavior("Resizable").setWidth((( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaObjects1.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaObjects1[0].getWidth()) + 12 * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber());
+gdjs.copyArray(runtimeScene.getObjects("AbrirPausa"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaObjects2);
+gdjs.copyArray(runtimeScene.getObjects("TouchSelectedName"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectedNameObjects2);
+gdjs.copyArray(runtimeScene.getObjects("TouchSelection"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectionObjects2);
+{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectionObjects2.length ;i < len;++i) {
+    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectionObjects2[i].getBehavior("Resizable").setWidth((( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaObjects2.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaObjects2[0].getWidth()) + 12 * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber());
 }
 }
-{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectionObjects1.length ;i < len;++i) {
-    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectionObjects1[i].getBehavior("Resizable").setHeight((( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaObjects1.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaObjects1[0].getWidth()) + 12 * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber());
+{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectionObjects2.length ;i < len;++i) {
+    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectionObjects2[i].getBehavior("Resizable").setHeight((( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaObjects2.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaObjects2[0].getWidth()) + 12 * runtimeScene.getScene().getVariables().getFromIndex(3).getAsNumber());
 }
 }
-{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectionObjects1.length ;i < len;++i) {
-    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectionObjects1[i].setCenterPositionInScene((( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaObjects1.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaObjects1[0].getCenterXInScene()),(( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaObjects1.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaObjects1[0].getCenterYInScene()));
+{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectionObjects2.length ;i < len;++i) {
+    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectionObjects2[i].setCenterPositionInScene((( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaObjects2.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaObjects2[0].getCenterXInScene()),(( gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaObjects2.length === 0 ) ? 0 :gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaObjects2[0].getCenterYInScene()));
 }
 }
-{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectedNameObjects1.length ;i < len;++i) {
-    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectedNameObjects1[i].getBehavior("Text").setText("Pausa  ·  " + gdjs.evtTools.common.toString(Math.round(runtimeScene.getScene().getVariables().getFromIndex(0).getChild("AbrirPausa").getChild("Size").getAsNumber() * 100)) + "%");
+{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectedNameObjects2.length ;i < len;++i) {
+    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchSelectedNameObjects2[i].getBehavior("Text").setText("Pausa  ·  " + gdjs.evtTools.common.toString(Math.round(runtimeScene.getScene().getVariables().getFromIndex(0).getChild("AbrirPausa").getChild("Size").getAsNumber() * 100)) + "%");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(0).getChild("InvertX").getAsNumber() == 0);
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("TouchInvertXBox"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects2);
+{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects2.length ;i < len;++i) {
+    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects2[i].setAnimationName("Desmarcado");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(0).getChild("InvertX").getAsNumber() == 1);
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("TouchInvertXBox"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects2);
+{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects2.length ;i < len;++i) {
+    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects2[i].setAnimationName("Marcado");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(0).getChild("InvertY").getAsNumber() == 0);
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("TouchInvertYBox"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects2);
+{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects2.length ;i < len;++i) {
+    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects2[i].setAnimationName("Desmarcado");
+}
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(0).getChild("InvertY").getAsNumber() == 1);
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("TouchInvertYBox"), gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects1);
+{for(var i = 0, len = gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects1.length ;i < len;++i) {
+    gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects1[i].setAnimationName("Marcado");
 }
 }
 }
@@ -2241,6 +2640,27 @@ gdjs.Only_32Up_32_45_32Controles_32mobileCode.eventsList7(runtimeScene);} //End 
 
 
 };gdjs.Only_32Up_32_45_32Controles_32mobileCode.eventsList9 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustResumed(runtimeScene);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(170).getAsNumber() == 1);
+}
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(170).setNumber(0);
+}
+{gdjs.evtTools.runtimeScene.replaceScene(runtimeScene, "Seletor de fases", false);
+}
+}
+
+}
+
 
 {
 
@@ -2416,6 +2836,26 @@ gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaEditorObjects1.length 
 gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaEditorObjects2.length = 0;
 gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaEditorObjects3.length = 0;
 gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaEditorObjects4.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects1.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects2.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects3.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects4.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects1.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects2.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects3.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects4.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXTextObjects1.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXTextObjects2.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXTextObjects3.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXTextObjects4.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYTextObjects1.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYTextObjects2.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYTextObjects3.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYTextObjects4.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects1.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects2.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects3.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects4.length = 0;
 gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDStatisticsObjects1.length = 0;
 gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDStatisticsObjects2.length = 0;
 gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDStatisticsObjects3.length = 0;
@@ -2698,6 +3138,26 @@ gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaEditorObjects1.length 
 gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaEditorObjects2.length = 0;
 gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaEditorObjects3.length = 0;
 gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDAbrirPausaEditorObjects4.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects1.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects2.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects3.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXBoxObjects4.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects1.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects2.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects3.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYBoxObjects4.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXTextObjects1.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXTextObjects2.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXTextObjects3.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertXTextObjects4.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYTextObjects1.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYTextObjects2.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYTextObjects3.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDTouchInvertYTextObjects4.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects1.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects2.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects3.length = 0;
+gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDOnlyUpResetObjects4.length = 0;
 gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDStatisticsObjects1.length = 0;
 gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDStatisticsObjects2.length = 0;
 gdjs.Only_32Up_32_45_32Controles_32mobileCode.GDStatisticsObjects3.length = 0;

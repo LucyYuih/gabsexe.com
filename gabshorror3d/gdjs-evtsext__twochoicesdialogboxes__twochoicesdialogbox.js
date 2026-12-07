@@ -20,8 +20,10 @@ gdjs.evtsExt__TwoChoicesDialogBoxes__TwoChoicesDialogBox.TwoChoicesDialogBox = c
     this._objectData.HoveredSound = objectData.content.HoveredSound !== undefined ? objectData.content.HoveredSound : "";
     
 
-    // It calls the onCreated super implementation at the end.
-    this.onCreated();
+    if (!objectData.isFakeObjectForVariantEditor) {
+      // It calls the onCreated super implementation at the end.
+      this.onCreated();
+    }
   }
 
   // Hot-reload:
@@ -312,7 +314,7 @@ for (var i = 0, k = 0, l = gdjs.evtsExt__TwoChoicesDialogBoxes__TwoChoicesDialog
 gdjs.evtsExt__TwoChoicesDialogBoxes__TwoChoicesDialogBox.TwoChoicesDialogBox.prototype.doStepPostEventsContext.GDYesButtonObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = eventsFunctionContext.getOnceTriggers().triggerOnce(88684460);
+{isConditionTrue_0 = eventsFunctionContext.getOnceTriggers().triggerOnce(133799012);
 }
 }
 if (isConditionTrue_0) {
@@ -367,7 +369,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = eventsFunctionContext.getOnceTriggers().triggerOnce(88685828);
+{isConditionTrue_0 = eventsFunctionContext.getOnceTriggers().triggerOnce(133800380);
 }
 }
 if (isConditionTrue_0) {
@@ -420,7 +422,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = eventsFunctionContext.getOnceTriggers().triggerOnce(88684844);
+{isConditionTrue_0 = eventsFunctionContext.getOnceTriggers().triggerOnce(133799396);
 }
 }
 if (isConditionTrue_0) {
@@ -465,7 +467,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = eventsFunctionContext.getOnceTriggers().triggerOnce(88690908);
+{isConditionTrue_0 = eventsFunctionContext.getOnceTriggers().triggerOnce(133805460);
 }
 }
 }

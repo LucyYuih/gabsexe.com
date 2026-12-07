@@ -9,8 +9,10 @@ gdjs.evtsExt__FNF__CleanupRuntimeCaches = {};
 gdjs.evtsExt__FNF__CleanupRuntimeCaches.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__FNF__CleanupRuntimeCaches.userFunc0x7aede80 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__FNF__CleanupRuntimeCaches.userFunc0xa6605f8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
+if(runtimeScene._monoVisual){runtimeScene._monoVisual.destroy();runtimeScene._monoVisual=null;}
+if(runtimeScene._monoTyping)runtimeScene._monoTyping.destroy();
 runtimeScene.getGame()._fnfCompletedGPUPrewarm = null;
 // Stop any previous visual GPU prewarm and restore Pixi's texture GC budget.
 if (runtimeScene._fnfGPUPrewarmSession) {
@@ -39,6 +41,7 @@ try {
 for (const name of ["BF", "Sarvente2", "gf", "Sarvente"]) {
     try {
         for (const object of runtimeScene.getObjects(name)) {
+            if(object._fnfAdobe){object._fnfAdobe.destroy();object._fnfAdobe=null;}
             object.modAnimData = null;
             object._frames = null;
             const renderer = typeof object.getRendererObject === "function" ? object.getRendererObject() : null;
@@ -92,7 +95,7 @@ gdjs.evtsExt__FNF__CleanupRuntimeCaches.eventsList0 = function(runtimeScene, eve
 {
 
 
-gdjs.evtsExt__FNF__CleanupRuntimeCaches.userFunc0x7aede80(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__FNF__CleanupRuntimeCaches.userFunc0xa6605f8(runtimeScene, eventsFunctionContext);
 
 }
 

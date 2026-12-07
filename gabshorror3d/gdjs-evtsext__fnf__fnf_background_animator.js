@@ -73,7 +73,7 @@ gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.Loa
 gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.LoadStageContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.LoadStageContext.userFunc0x7b2cb40 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.LoadStageContext.userFunc0xb427f60 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const objList = eventsFunctionContext.getObjects("Object");
 if (objList.length === 0) return;
@@ -544,7 +544,7 @@ gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.Loa
 {
 
 
-gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.LoadStageContext.userFunc0x7b2cb40(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.LoadStageContext.userFunc0xb427f60(runtimeScene, eventsFunctionContext);
 
 }
 
@@ -632,7 +632,7 @@ gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.doS
 gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.doStepPreEventsContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.doStepPreEventsContext.userFunc0x7b41fa8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.doStepPreEventsContext.userFunc0xb428020 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const obj = eventsFunctionContext.getObjects("Object")[0];
 if (!obj || obj._stageBaseX === undefined) return;
@@ -679,17 +679,18 @@ if (obj._isAnim && obj._frames) {
 } else return;
 
 const pixiTexture = __fnfGetOptimizedTexture(currentImagePath, obj._stageResolutionScale || 1);
+const mode = String(obj._stageBlendMode || "normal").toLowerCase();
+const blendModes = PIXI.BLEND_MODES || {};
+const blend = mode==="normal"?blendModes.NORMAL:mode==="add"||mode==="additive"?blendModes.ADD:mode==="multiply"?blendModes.MULTIPLY:mode==="screen"?blendModes.SCREEN:mode==="subtract"?blendModes.SUBTRACT:undefined;
+const tint = parseInt(String(obj._stageTint || "FFFFFF").replace("#", ""),16);
+const hasTint = Number.isFinite(tint), alpha = obj._stageOpacity !== undefined ? obj._stageOpacity : 1;
 const applyRendererVisuals = (renderer) => {
     if (!renderer) return;
-    const mode = String(obj._stageBlendMode || "normal").toLowerCase();
-    const blendModes = PIXI.BLEND_MODES || {};
-    const blendMap = { normal: blendModes.NORMAL, add: blendModes.ADD, additive: blendModes.ADD, multiply: blendModes.MULTIPLY, screen: blendModes.SCREEN, subtract: blendModes.SUBTRACT };
-    if (blendMap[mode] !== undefined) renderer.blendMode = blendMap[mode];
-    const color = String(obj._stageTint || "FFFFFF").replace("#", "");
-    const tint = parseInt(color, 16);
-    if (Number.isFinite(tint) && renderer.tint !== undefined) renderer.tint = tint;
-    if (renderer.alpha !== undefined) renderer.alpha = obj._stageOpacity !== undefined ? obj._stageOpacity : 1;
-    if (renderer.children && renderer.children.length > 0) renderer.children.forEach(child => applyRendererVisuals(child));
+    if (blend !== undefined) renderer.blendMode = blend;
+    if (hasTint && renderer.tint !== undefined) renderer.tint = tint;
+    if (renderer.alpha !== undefined) renderer.alpha = alpha;
+    const children=renderer.children;
+    if(children)for(let i=0;i<children.length;i++)applyRendererVisuals(children[i]);
 };
 
 if (pixiTexture && pixiTexture.valid) {
@@ -757,7 +758,7 @@ gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.doS
 {
 
 
-gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.doStepPreEventsContext.userFunc0x7b41fa8(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.doStepPreEventsContext.userFunc0xb428020(runtimeScene, eventsFunctionContext);
 
 }
 

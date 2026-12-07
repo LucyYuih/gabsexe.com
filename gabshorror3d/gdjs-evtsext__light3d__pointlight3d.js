@@ -22,8 +22,10 @@ gdjs.evtsExt__Light3D__PointLight3D.PointLight3D = class PointLight3D extends gd
     this._objectData.ShadowBias = objectData.content.ShadowBias !== undefined ? objectData.content.ShadowBias : Number("0") || 0;
     
 
-    // It calls the onCreated super implementation at the end.
-    this.onCreated();
+    if (!objectData.isFakeObjectForVariantEditor) {
+      // It calls the onCreated super implementation at the end.
+      this.onCreated();
+    }
   }
 
   // Hot-reload:
@@ -126,7 +128,7 @@ gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.onCreatedContext.GDPl
 gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.onCreatedContext.GDPlaceholderObjects2= [];
 
 
-gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.onCreatedContext.userFunc0x6dfec78 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.onCreatedContext.userFunc0xb4a8d38 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 const {
     Light3DRenderer,
@@ -211,7 +213,7 @@ let isConditionTrue_0 = false;
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.onCreatedContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.onCreatedContext.GDObjectObjects1;
-gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.onCreatedContext.userFunc0x6dfec78(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.onCreatedContext.userFunc0xb4a8d38(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -322,7 +324,7 @@ gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.onDestroyContext.GDOb
 gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.onDestroyContext.GDPlaceholderObjects1= [];
 
 
-gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.onDestroyContext.userFunc0x7bd6308 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.onDestroyContext.userFunc0xb496a00 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 /** @type {gdjs.CustomRuntimeObject} */
 const object = objects[0];
@@ -340,7 +342,7 @@ gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.onDestroyContext.even
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.onDestroyContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.onDestroyContext.GDObjectObjects1;
-gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.onDestroyContext.userFunc0x7bd6308(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.onDestroyContext.userFunc0xb496a00(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -717,7 +719,7 @@ gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.UpdateHelperContext.G
 gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.UpdateHelperContext.GDPlaceholderObjects1= [];
 
 
-gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.UpdateHelperContext.userFunc0x7bdecb0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.UpdateHelperContext.userFunc0xb4cf6b8 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 const game = runtimeScene.getGame();
 if (game.isInGameEdition && game.isInGameEdition()) {
@@ -733,7 +735,7 @@ gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.UpdateHelperContext.e
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.UpdateHelperContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.UpdateHelperContext.GDObjectObjects1;
-gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.UpdateHelperContext.userFunc0x7bdecb0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.UpdateHelperContext.userFunc0xb4cf6b8(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -931,7 +933,7 @@ gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetColorContext.GDPla
 gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetColorContext.GDPlaceholderObjects2= [];
 
 
-gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetColorContext.userFunc0x7bda1a8 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetColorContext.userFunc0xb497028 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 const object = objects[0];
 const color = eventsFunctionContext.getArgument("Value");
@@ -957,7 +959,7 @@ let isConditionTrue_0 = false;
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetColorContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetColorContext.GDObjectObjects1;
-gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetColorContext.userFunc0x7bda1a8(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetColorContext.userFunc0xb497028(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -1160,7 +1162,7 @@ gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetIntensityContext.G
 gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetIntensityContext.GDPlaceholderObjects2= [];
 
 
-gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetIntensityContext.userFunc0x7bdea98 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetIntensityContext.userFunc0xb497028 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 const object = objects[0];
 const value = eventsFunctionContext.getArgument("Value");
@@ -1187,7 +1189,7 @@ let isConditionTrue_0 = false;
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetIntensityContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetIntensityContext.GDObjectObjects1;
-gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetIntensityContext.userFunc0x7bdea98(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetIntensityContext.userFunc0xb497028(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -1390,7 +1392,7 @@ gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetDecayContext.GDPla
 gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetDecayContext.GDPlaceholderObjects2= [];
 
 
-gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetDecayContext.userFunc0x7bdea98 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetDecayContext.userFunc0xb497028 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 const object = objects[0];
 const value = eventsFunctionContext.getArgument("Value");
@@ -1416,7 +1418,7 @@ let isConditionTrue_0 = false;
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetDecayContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetDecayContext.GDObjectObjects1;
-gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetDecayContext.userFunc0x7bdea98(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetDecayContext.userFunc0xb497028(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -1627,7 +1629,7 @@ gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetCastingShadowConte
 gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetCastingShadowContext.GDPlaceholderObjects2= [];
 
 
-gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetCastingShadowContext.userFunc0x7bda278 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetCastingShadowContext.userFunc0xb496a00 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 const object = objects[0];
 const value = eventsFunctionContext.getArgument("Value");
@@ -1671,7 +1673,7 @@ if (isConditionTrue_0) {
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetCastingShadowContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetCastingShadowContext.GDObjectObjects1;
-gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetCastingShadowContext.userFunc0x7bda278(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetCastingShadowContext.userFunc0xb496a00(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -1874,7 +1876,7 @@ gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetShadowQualityConte
 gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetShadowQualityContext.GDPlaceholderObjects2= [];
 
 
-gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetShadowQualityContext.userFunc0x7bda258 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetShadowQualityContext.userFunc0xb496a00 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 const object = objects[0];
 const value = eventsFunctionContext.getArgument("Value");
@@ -1905,7 +1907,7 @@ gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__Light3D
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetShadowQualityContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetShadowQualityContext.GDObjectObjects1;
-gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetShadowQualityContext.userFunc0x7bda258(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetShadowQualityContext.userFunc0xb496a00(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -2108,7 +2110,7 @@ gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetShadowCameraNearPl
 gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetShadowCameraNearPlaneContext.GDPlaceholderObjects2= [];
 
 
-gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetShadowCameraNearPlaneContext.userFunc0x7be7eb0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetShadowCameraNearPlaneContext.userFunc0xb496a00 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 const object = objects[0];
 const value = eventsFunctionContext.getArgument("Value");
@@ -2135,7 +2137,7 @@ let isConditionTrue_0 = false;
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetShadowCameraNearPlaneContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetShadowCameraNearPlaneContext.GDObjectObjects1;
-gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetShadowCameraNearPlaneContext.userFunc0x7be7eb0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetShadowCameraNearPlaneContext.userFunc0xb496a00(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -2570,7 +2572,7 @@ gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetRangeContext.GDPla
 gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetRangeContext.GDPlaceholderObjects2= [];
 
 
-gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetRangeContext.userFunc0x7bd6308 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetRangeContext.userFunc0xb498c40 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 const object = objects[0];
 const value = eventsFunctionContext.getArgument("Value");
@@ -2596,7 +2598,7 @@ let isConditionTrue_0 = false;
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetRangeContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetRangeContext.GDObjectObjects1;
-gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetRangeContext.userFunc0x7bd6308(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.SetRangeContext.userFunc0xb498c40(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -2707,7 +2709,7 @@ gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.ApplyShadowCameraFarP
 gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.ApplyShadowCameraFarPlaneContext.GDPlaceholderObjects1= [];
 
 
-gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.ApplyShadowCameraFarPlaneContext.userFunc0x7bd6ef0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.ApplyShadowCameraFarPlaneContext.userFunc0xb498c40 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 const object = objects[0];
 const value = eventsFunctionContext.getArgument("Value");
@@ -2722,7 +2724,7 @@ gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.ApplyShadowCameraFarP
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.ApplyShadowCameraFarPlaneContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.ApplyShadowCameraFarPlaneContext.GDObjectObjects1;
-gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.ApplyShadowCameraFarPlaneContext.userFunc0x7bd6ef0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.ApplyShadowCameraFarPlaneContext.userFunc0xb498c40(runtimeScene, objects, eventsFunctionContext);
 
 }
 
@@ -3031,7 +3033,7 @@ gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.ApplyShadowBiasContex
 gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.ApplyShadowBiasContext.GDPlaceholderObjects1= [];
 
 
-gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.ApplyShadowBiasContext.userFunc0x7bdeac0 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
+gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.ApplyShadowBiasContext.userFunc0xb496a00 = function GDJSInlineCode(runtimeScene, objects, eventsFunctionContext) {
 "use strict";
 const object = objects[0];
 const value = eventsFunctionContext.getArgument("Value");
@@ -3047,7 +3049,7 @@ gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.ApplyShadowBiasContex
 gdjs.copyArray(eventsFunctionContext.getObjects("Object"), gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.ApplyShadowBiasContext.GDObjectObjects1);
 
 const objects = gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.ApplyShadowBiasContext.GDObjectObjects1;
-gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.ApplyShadowBiasContext.userFunc0x7bdeac0(runtimeScene, objects, eventsFunctionContext);
+gdjs.evtsExt__Light3D__PointLight3D.PointLight3D.prototype.ApplyShadowBiasContext.userFunc0xb496a00(runtimeScene, objects, eventsFunctionContext);
 
 }
 

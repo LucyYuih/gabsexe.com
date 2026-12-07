@@ -1,0 +1,1918 @@
+{
+  "animations": [
+    {
+      "loop": true,
+      "offsets": [
+        -14.285714285714285,
+        -115.71428571428571
+      ],
+      "anim": "idle",
+      "fps": 24,
+      "name": "Gumball idle dance",
+      "indices": [],
+      "frames": [
+        {
+          "file": "idle_0000.png",
+          "_fnf_trim": {
+            "left": 72,
+            "right": 49,
+            "top": 124,
+            "bottom": 70,
+            "originalWidth": 349,
+            "originalHeight": 432
+          },
+          "frameWidth": 352,
+          "frameHeight": 436
+        },
+        {
+          "file": "idle_0001.png",
+          "_fnf_trim": {
+            "left": 75,
+            "right": 49,
+            "top": 116,
+            "bottom": 70,
+            "originalWidth": 348,
+            "originalHeight": 432
+          },
+          "frameX": -2,
+          "frameY": -2,
+          "frameWidth": 352,
+          "frameHeight": 436
+        },
+        {
+          "file": "idle_0002.png",
+          "_fnf_trim": {
+            "left": 76,
+            "right": 49,
+            "top": 111,
+            "bottom": 70,
+            "originalWidth": 348,
+            "originalHeight": 431
+          },
+          "frameX": -3,
+          "frameY": -4,
+          "frameWidth": 352,
+          "frameHeight": 436
+        },
+        {
+          "file": "idle_0003.png",
+          "_fnf_trim": {
+            "left": 78,
+            "right": 49,
+            "top": 105,
+            "bottom": 70,
+            "originalWidth": 348,
+            "originalHeight": 430
+          },
+          "frameX": -4,
+          "frameY": -6,
+          "frameWidth": 352,
+          "frameHeight": 436
+        },
+        {
+          "file": "idle_0004.png",
+          "_fnf_trim": {
+            "left": 76,
+            "right": 49,
+            "top": 105,
+            "bottom": 70,
+            "originalWidth": 348,
+            "originalHeight": 427
+          },
+          "frameX": -4,
+          "frameY": -8,
+          "frameWidth": 352,
+          "frameHeight": 436
+        },
+        {
+          "file": "idle_0005.png",
+          "_fnf_trim": {
+            "left": 77,
+            "right": 49,
+            "top": 108,
+            "bottom": 70,
+            "originalWidth": 348,
+            "originalHeight": 427
+          },
+          "frameX": -3,
+          "frameY": -7,
+          "frameWidth": 352,
+          "frameHeight": 436
+        },
+        {
+          "file": "idle_0006.png",
+          "_fnf_trim": {
+            "left": 73,
+            "right": 49,
+            "top": 111,
+            "bottom": 70,
+            "originalWidth": 347,
+            "originalHeight": 427
+          },
+          "frameX": -3,
+          "frameY": -6,
+          "frameWidth": 352,
+          "frameHeight": 436
+        },
+        {
+          "file": "idle_0007.png",
+          "_fnf_trim": {
+            "left": 75,
+            "right": 49,
+            "top": 115,
+            "bottom": 70,
+            "originalWidth": 347,
+            "originalHeight": 428
+          },
+          "frameX": -2,
+          "frameY": -4,
+          "frameWidth": 352,
+          "frameHeight": 436
+        },
+        {
+          "file": "idle_0008.png",
+          "_fnf_trim": {
+            "left": 71,
+            "right": 49,
+            "top": 116,
+            "bottom": 70,
+            "originalWidth": 345,
+            "originalHeight": 428
+          },
+          "frameX": -2,
+          "frameY": -4,
+          "frameWidth": 352,
+          "frameHeight": 436
+        },
+        {
+          "file": "idle_0009.png",
+          "_fnf_trim": {
+            "left": 70,
+            "right": 49,
+            "top": 119,
+            "bottom": 70,
+            "originalWidth": 343,
+            "originalHeight": 427
+          },
+          "frameX": -2,
+          "frameY": -4,
+          "frameWidth": 352,
+          "frameHeight": 436
+        },
+        {
+          "file": "idle_0010.png",
+          "_fnf_trim": {
+            "left": 72,
+            "right": 49,
+            "top": 120,
+            "bottom": 70,
+            "originalWidth": 341,
+            "originalHeight": 425
+          },
+          "frameX": -1,
+          "frameY": -5,
+          "frameWidth": 352,
+          "frameHeight": 436
+        },
+        {
+          "file": "idle_0011.png",
+          "_fnf_trim": {
+            "left": 72,
+            "right": 49,
+            "top": 120,
+            "bottom": 70,
+            "originalWidth": 341,
+            "originalHeight": 425
+          },
+          "frameX": -1,
+          "frameY": -5,
+          "frameWidth": 352,
+          "frameHeight": 436
+        },
+        {
+          "file": "idle_0011.png",
+          "_fnf_trim": {
+            "left": 72,
+            "right": 49,
+            "top": 120,
+            "bottom": 70,
+            "originalWidth": 341,
+            "originalHeight": 425
+          },
+          "frameX": -1,
+          "frameY": -5,
+          "frameWidth": 352,
+          "frameHeight": 436
+        }
+      ]
+    },
+    {
+      "loop": false,
+      "offsets": [
+        24.285714285714285,
+        -77.61904761904762
+      ],
+      "anim": "singLEFT",
+      "fps": 24,
+      "name": "Gumball Sing Note LEFT",
+      "indices": [],
+      "frames": [
+        {
+          "file": "singLEFT_0000.png",
+          "_fnf_trim": {
+            "left": 53,
+            "right": 109,
+            "top": 99,
+            "bottom": 69,
+            "originalWidth": 315,
+            "originalHeight": 427
+          },
+          "frameX": -42,
+          "frameY": -23,
+          "frameWidth": 402,
+          "frameHeight": 465
+        },
+        {
+          "file": "singLEFT_0001.png",
+          "_fnf_trim": {
+            "left": 57,
+            "right": 120,
+            "top": 80,
+            "bottom": 72,
+            "originalWidth": 326,
+            "originalHeight": 427
+          },
+          "frameX": -42,
+          "frameY": -27,
+          "frameWidth": 402,
+          "frameHeight": 465
+        },
+        {
+          "file": "singLEFT_0002.png",
+          "_fnf_trim": {
+            "left": 99,
+            "right": 154,
+            "top": 101,
+            "bottom": 83,
+            "originalWidth": 402,
+            "originalHeight": 465
+          }
+        },
+        {
+          "file": "singLEFT_0003.png",
+          "_fnf_trim": {
+            "left": 96,
+            "right": 150,
+            "top": 99,
+            "bottom": 81,
+            "originalWidth": 395,
+            "originalHeight": 460
+          },
+          "frameX": -3,
+          "frameY": -3,
+          "frameWidth": 402,
+          "frameHeight": 465
+        },
+        {
+          "file": "singLEFT_0004.png",
+          "_fnf_trim": {
+            "left": 92,
+            "right": 145,
+            "top": 99,
+            "bottom": 80,
+            "originalWidth": 386,
+            "originalHeight": 457
+          },
+          "frameX": -7,
+          "frameY": -5,
+          "frameWidth": 402,
+          "frameHeight": 465
+        },
+        {
+          "file": "singLEFT_0005.png",
+          "_fnf_trim": {
+            "left": 88,
+            "right": 140,
+            "top": 97,
+            "bottom": 78,
+            "originalWidth": 377,
+            "originalHeight": 451
+          },
+          "frameX": -11,
+          "frameY": -8,
+          "frameWidth": 402,
+          "frameHeight": 465
+        },
+        {
+          "file": "singLEFT_0006.png",
+          "_fnf_trim": {
+            "left": 84,
+            "right": 135,
+            "top": 96,
+            "bottom": 76,
+            "originalWidth": 368,
+            "originalHeight": 446
+          },
+          "frameX": -15,
+          "frameY": -11,
+          "frameWidth": 402,
+          "frameHeight": 465
+        },
+        {
+          "file": "singLEFT_0007.png",
+          "_fnf_trim": {
+            "left": 80,
+            "right": 130,
+            "top": 95,
+            "bottom": 74,
+            "originalWidth": 359,
+            "originalHeight": 441
+          },
+          "frameX": -19,
+          "frameY": -14,
+          "frameWidth": 402,
+          "frameHeight": 465
+        },
+        {
+          "file": "singLEFT_0008.png",
+          "_fnf_trim": {
+            "left": 75,
+            "right": 125,
+            "top": 93,
+            "bottom": 71,
+            "originalWidth": 349,
+            "originalHeight": 435
+          },
+          "frameX": -24,
+          "frameY": -17,
+          "frameWidth": 402,
+          "frameHeight": 465
+        },
+        {
+          "file": "singLEFT_0009.png",
+          "_fnf_trim": {
+            "left": 71,
+            "right": 120,
+            "top": 91,
+            "bottom": 71,
+            "originalWidth": 340,
+            "originalHeight": 431
+          },
+          "frameX": -28,
+          "frameY": -21,
+          "frameWidth": 402,
+          "frameHeight": 465
+        },
+        {
+          "file": "singLEFT_0010.png",
+          "_fnf_trim": {
+            "left": 66,
+            "right": 114,
+            "top": 89,
+            "bottom": 71,
+            "originalWidth": 329,
+            "originalHeight": 427
+          },
+          "frameX": -33,
+          "frameY": -25,
+          "frameWidth": 402,
+          "frameHeight": 465
+        },
+        {
+          "file": "singLEFT_0011.png",
+          "_fnf_trim": {
+            "left": 62,
+            "right": 112,
+            "top": 91,
+            "bottom": 70,
+            "originalWidth": 323,
+            "originalHeight": 427
+          },
+          "frameX": -37,
+          "frameY": -24,
+          "frameWidth": 402,
+          "frameHeight": 465
+        },
+        {
+          "file": "singLEFT_0012.png",
+          "_fnf_trim": {
+            "left": 56,
+            "right": 111,
+            "top": 94,
+            "bottom": 70,
+            "originalWidth": 317,
+            "originalHeight": 427
+          },
+          "frameX": -42,
+          "frameY": -24,
+          "frameWidth": 402,
+          "frameHeight": 465
+        },
+        {
+          "file": "singLEFT_0013.png",
+          "_fnf_trim": {
+            "left": 54,
+            "right": 110,
+            "top": 96,
+            "bottom": 70,
+            "originalWidth": 316,
+            "originalHeight": 427
+          },
+          "frameX": -42,
+          "frameY": -24,
+          "frameWidth": 402,
+          "frameHeight": 465
+        },
+        {
+          "file": "singLEFT_0000.png",
+          "_fnf_trim": {
+            "left": 53,
+            "right": 109,
+            "top": 99,
+            "bottom": 69,
+            "originalWidth": 315,
+            "originalHeight": 427
+          },
+          "frameX": -42,
+          "frameY": -23,
+          "frameWidth": 402,
+          "frameHeight": 465
+        },
+        {
+          "file": "singLEFT_0000.png",
+          "_fnf_trim": {
+            "left": 53,
+            "right": 109,
+            "top": 99,
+            "bottom": 69,
+            "originalWidth": 315,
+            "originalHeight": 427
+          },
+          "frameX": -42,
+          "frameY": -23,
+          "frameWidth": 402,
+          "frameHeight": 465
+        },
+        {
+          "file": "singLEFT_0000.png",
+          "_fnf_trim": {
+            "left": 53,
+            "right": 109,
+            "top": 99,
+            "bottom": 69,
+            "originalWidth": 315,
+            "originalHeight": 427
+          },
+          "frameX": -42,
+          "frameY": -23,
+          "frameWidth": 402,
+          "frameHeight": 465
+        },
+        {
+          "file": "singLEFT_0000.png",
+          "_fnf_trim": {
+            "left": 53,
+            "right": 109,
+            "top": 99,
+            "bottom": 69,
+            "originalWidth": 315,
+            "originalHeight": 427
+          },
+          "frameX": -42,
+          "frameY": -23,
+          "frameWidth": 402,
+          "frameHeight": 465
+        },
+        {
+          "file": "singLEFT_0000.png",
+          "_fnf_trim": {
+            "left": 53,
+            "right": 109,
+            "top": 99,
+            "bottom": 69,
+            "originalWidth": 315,
+            "originalHeight": 427
+          },
+          "frameX": -42,
+          "frameY": -23,
+          "frameWidth": 402,
+          "frameHeight": 465
+        }
+      ]
+    },
+    {
+      "loop": true,
+      "offsets": [
+        -28.57142857142857,
+        -42.857142857142854
+      ],
+      "anim": "singDOWN",
+      "fps": 24,
+      "name": "Gumball Sing Note DOWN",
+      "indices": [],
+      "frames": [
+        {
+          "file": "singDOWN_0000.png",
+          "_fnf_trim": {
+            "left": 16,
+            "right": 14,
+            "top": 186,
+            "bottom": 22,
+            "originalWidth": 290,
+            "originalHeight": 455
+          },
+          "frameX": -7,
+          "frameWidth": 318,
+          "frameHeight": 468
+        },
+        {
+          "file": "singDOWN_0001.png",
+          "_fnf_trim": {
+            "left": 19,
+            "right": 39,
+            "top": 206,
+            "bottom": 22,
+            "originalWidth": 318,
+            "originalHeight": 468
+          }
+        },
+        {
+          "file": "singDOWN_0002.png",
+          "_fnf_trim": {
+            "left": 19,
+            "right": 37,
+            "top": 208,
+            "bottom": 22,
+            "originalWidth": 317,
+            "originalHeight": 467
+          },
+          "frameWidth": 318,
+          "frameHeight": 468
+        },
+        {
+          "file": "singDOWN_0003.png",
+          "_fnf_trim": {
+            "left": 19,
+            "right": 36,
+            "top": 207,
+            "bottom": 23,
+            "originalWidth": 315,
+            "originalHeight": 465
+          },
+          "frameX": -1,
+          "frameY": -1,
+          "frameWidth": 318,
+          "frameHeight": 468
+        },
+        {
+          "file": "singDOWN_0004.png",
+          "_fnf_trim": {
+            "left": 18,
+            "right": 33,
+            "top": 205,
+            "bottom": 22,
+            "originalWidth": 312,
+            "originalHeight": 462
+          },
+          "frameX": -2,
+          "frameY": -2,
+          "frameWidth": 318,
+          "frameHeight": 468
+        },
+        {
+          "file": "singDOWN_0005.png",
+          "_fnf_trim": {
+            "left": 18,
+            "right": 32,
+            "top": 193,
+            "bottom": 23,
+            "originalWidth": 311,
+            "originalHeight": 460
+          },
+          "frameX": -2,
+          "frameY": -3,
+          "frameWidth": 318,
+          "frameHeight": 468
+        },
+        {
+          "file": "singDOWN_0006.png",
+          "_fnf_trim": {
+            "left": 18,
+            "right": 29,
+            "top": 193,
+            "bottom": 22,
+            "originalWidth": 308,
+            "originalHeight": 457
+          },
+          "frameX": -3,
+          "frameY": -4,
+          "frameWidth": 318,
+          "frameHeight": 468
+        },
+        {
+          "file": "singDOWN_0007.png",
+          "_fnf_trim": {
+            "left": 17,
+            "right": 28,
+            "top": 194,
+            "bottom": 23,
+            "originalWidth": 306,
+            "originalHeight": 456
+          },
+          "frameX": -4,
+          "frameY": -4,
+          "frameWidth": 318,
+          "frameHeight": 468
+        },
+        {
+          "file": "singDOWN_0008.png",
+          "_fnf_trim": {
+            "left": 18,
+            "right": 26,
+            "top": 197,
+            "bottom": 22,
+            "originalWidth": 304,
+            "originalHeight": 456
+          },
+          "frameX": -4,
+          "frameY": -2,
+          "frameWidth": 318,
+          "frameHeight": 468
+        },
+        {
+          "file": "singDOWN_0009.png",
+          "_fnf_trim": {
+            "left": 17,
+            "right": 24,
+            "top": 187,
+            "bottom": 22,
+            "originalWidth": 302,
+            "originalHeight": 456
+          },
+          "frameX": -5,
+          "frameY": -1,
+          "frameWidth": 318,
+          "frameHeight": 468
+        },
+        {
+          "file": "singDOWN_0010.png",
+          "_fnf_trim": {
+            "left": 17,
+            "right": 22,
+            "top": 186,
+            "bottom": 22,
+            "originalWidth": 299,
+            "originalHeight": 455
+          },
+          "frameX": -6,
+          "frameWidth": 318,
+          "frameHeight": 468
+        },
+        {
+          "file": "singDOWN_0011.png",
+          "_fnf_trim": {
+            "left": 16,
+            "right": 21,
+            "top": 186,
+            "bottom": 22,
+            "originalWidth": 297,
+            "originalHeight": 455
+          },
+          "frameX": -7,
+          "frameWidth": 318,
+          "frameHeight": 468
+        },
+        {
+          "file": "singDOWN_0012.png",
+          "_fnf_trim": {
+            "left": 16,
+            "right": 19,
+            "top": 186,
+            "bottom": 22,
+            "originalWidth": 295,
+            "originalHeight": 455
+          },
+          "frameX": -7,
+          "frameWidth": 318,
+          "frameHeight": 468
+        },
+        {
+          "file": "singDOWN_0013.png",
+          "_fnf_trim": {
+            "left": 16,
+            "right": 17,
+            "top": 186,
+            "bottom": 22,
+            "originalWidth": 293,
+            "originalHeight": 455
+          },
+          "frameX": -7,
+          "frameWidth": 318,
+          "frameHeight": 468
+        },
+        {
+          "file": "singDOWN_0014.png",
+          "_fnf_trim": {
+            "left": 16,
+            "right": 16,
+            "top": 186,
+            "bottom": 22,
+            "originalWidth": 292,
+            "originalHeight": 455
+          },
+          "frameX": -7,
+          "frameWidth": 318,
+          "frameHeight": 468
+        },
+        {
+          "file": "singDOWN_0000.png",
+          "_fnf_trim": {
+            "left": 16,
+            "right": 14,
+            "top": 186,
+            "bottom": 22,
+            "originalWidth": 290,
+            "originalHeight": 455
+          },
+          "frameX": -7,
+          "frameWidth": 318,
+          "frameHeight": 468
+        }
+      ]
+    },
+    {
+      "loop": true,
+      "offsets": [
+        -21.904761904761905,
+        -94.76190476190476
+      ],
+      "anim": "singUP",
+      "fps": 24,
+      "name": "Gumball Sing note UP",
+      "indices": [],
+      "frames": [
+        {
+          "file": "singUP_0000.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 65,
+            "bottom": 431,
+            "originalWidth": 555,
+            "originalHeight": 772
+          },
+          "frameY": -10,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0001.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 42,
+            "bottom": 432,
+            "originalWidth": 554,
+            "originalHeight": 782
+          },
+          "frameX": -2,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0002.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 41,
+            "bottom": 431,
+            "originalWidth": 554,
+            "originalHeight": 780
+          },
+          "frameX": -2,
+          "frameY": -1,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0003.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 42,
+            "bottom": 431,
+            "originalWidth": 554,
+            "originalHeight": 779
+          },
+          "frameX": -2,
+          "frameY": -1,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0004.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 41,
+            "bottom": 432,
+            "originalWidth": 554,
+            "originalHeight": 779
+          },
+          "frameX": -2,
+          "frameY": -2,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0005.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 42,
+            "bottom": 432,
+            "originalWidth": 554,
+            "originalHeight": 779
+          },
+          "frameX": -2,
+          "frameY": -2,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0005.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 42,
+            "bottom": 432,
+            "originalWidth": 554,
+            "originalHeight": 779
+          },
+          "frameX": -2,
+          "frameY": -3,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0006.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 42,
+            "bottom": 431,
+            "originalWidth": 554,
+            "originalHeight": 778
+          },
+          "frameX": -2,
+          "frameY": -3,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0006.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 42,
+            "bottom": 431,
+            "originalWidth": 554,
+            "originalHeight": 778
+          },
+          "frameX": -2,
+          "frameY": -3,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0007.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 42,
+            "bottom": 432,
+            "originalWidth": 554,
+            "originalHeight": 777
+          },
+          "frameX": -2,
+          "frameY": -4,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0007.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 42,
+            "bottom": 432,
+            "originalWidth": 554,
+            "originalHeight": 777
+          },
+          "frameX": -2,
+          "frameY": -4,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0008.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 42,
+            "bottom": 431,
+            "originalWidth": 554,
+            "originalHeight": 776
+          },
+          "frameX": -2,
+          "frameY": -5,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0008.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 42,
+            "bottom": 431,
+            "originalWidth": 554,
+            "originalHeight": 776
+          },
+          "frameX": -2,
+          "frameY": -5,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0009.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 43,
+            "bottom": 431,
+            "originalWidth": 554,
+            "originalHeight": 776
+          },
+          "frameX": -2,
+          "frameY": -5,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0008.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 42,
+            "bottom": 431,
+            "originalWidth": 554,
+            "originalHeight": 776
+          },
+          "frameX": -2,
+          "frameY": -6,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0010.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 43,
+            "bottom": 431,
+            "originalWidth": 554,
+            "originalHeight": 775
+          },
+          "frameX": -2,
+          "frameY": -6,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0010.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 43,
+            "bottom": 431,
+            "originalWidth": 554,
+            "originalHeight": 775
+          },
+          "frameX": -2,
+          "frameY": -7,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0011.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 43,
+            "bottom": 431,
+            "originalWidth": 554,
+            "originalHeight": 774
+          },
+          "frameX": -2,
+          "frameY": -7,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0011.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 43,
+            "bottom": 431,
+            "originalWidth": 554,
+            "originalHeight": 774
+          },
+          "frameX": -2,
+          "frameY": -8,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0012.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 43,
+            "bottom": 431,
+            "originalWidth": 554,
+            "originalHeight": 773
+          },
+          "frameX": -2,
+          "frameY": -8,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0012.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 43,
+            "bottom": 431,
+            "originalWidth": 554,
+            "originalHeight": 773
+          },
+          "frameX": -2,
+          "frameY": -8,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0013.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 43,
+            "bottom": 431,
+            "originalWidth": 554,
+            "originalHeight": 772
+          },
+          "frameX": -2,
+          "frameY": -9,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0013.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 43,
+            "bottom": 431,
+            "originalWidth": 554,
+            "originalHeight": 772
+          },
+          "frameX": -2,
+          "frameY": -9,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0014.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 43,
+            "bottom": 431,
+            "originalWidth": 554,
+            "originalHeight": 771
+          },
+          "frameX": -2,
+          "frameY": -10,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0014.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 43,
+            "bottom": 431,
+            "originalWidth": 554,
+            "originalHeight": 771
+          },
+          "frameX": -2,
+          "frameY": -10,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0015.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 285,
+            "top": 44,
+            "bottom": 432,
+            "originalWidth": 554,
+            "originalHeight": 772
+          },
+          "frameX": -2,
+          "frameY": -10,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0016.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 285,
+            "top": 43,
+            "bottom": 432,
+            "originalWidth": 554,
+            "originalHeight": 771
+          },
+          "frameX": -2,
+          "frameY": -11,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0017.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 285,
+            "top": 43,
+            "bottom": 432,
+            "originalWidth": 554,
+            "originalHeight": 770
+          },
+          "frameX": -2,
+          "frameY": -12,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0018.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 285,
+            "top": 43,
+            "bottom": 432,
+            "originalWidth": 554,
+            "originalHeight": 770
+          },
+          "frameX": -2,
+          "frameY": -12,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0019.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 285,
+            "top": 43,
+            "bottom": 432,
+            "originalWidth": 554,
+            "originalHeight": 769
+          },
+          "frameX": -2,
+          "frameY": -13,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0020.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 285,
+            "top": 42,
+            "bottom": 432,
+            "originalWidth": 554,
+            "originalHeight": 768
+          },
+          "frameX": -2,
+          "frameY": -14,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0021.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 285,
+            "top": 43,
+            "bottom": 432,
+            "originalWidth": 554,
+            "originalHeight": 768
+          },
+          "frameX": -2,
+          "frameY": -14,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0022.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 285,
+            "top": 42,
+            "bottom": 431,
+            "originalWidth": 554,
+            "originalHeight": 767
+          },
+          "frameX": -2,
+          "frameY": -15,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0023.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 285,
+            "top": 42,
+            "bottom": 431,
+            "originalWidth": 554,
+            "originalHeight": 766
+          },
+          "frameX": -2,
+          "frameY": -16,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0022.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 285,
+            "top": 42,
+            "bottom": 431,
+            "originalWidth": 554,
+            "originalHeight": 767
+          },
+          "frameX": -2,
+          "frameY": -16,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0023.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 285,
+            "top": 42,
+            "bottom": 431,
+            "originalWidth": 554,
+            "originalHeight": 766
+          },
+          "frameX": -2,
+          "frameY": -17,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0024.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 285,
+            "top": 41,
+            "bottom": 431,
+            "originalWidth": 554,
+            "originalHeight": 764
+          },
+          "frameX": -2,
+          "frameY": -18,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0025.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 285,
+            "top": 42,
+            "bottom": 431,
+            "originalWidth": 554,
+            "originalHeight": 764
+          },
+          "frameX": -2,
+          "frameY": -18,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0026.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 285,
+            "top": 41,
+            "bottom": 431,
+            "originalWidth": 554,
+            "originalHeight": 763
+          },
+          "frameX": -2,
+          "frameY": -19,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0027.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 285,
+            "top": 41,
+            "bottom": 431,
+            "originalWidth": 554,
+            "originalHeight": 762
+          },
+          "frameX": -2,
+          "frameY": -20,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0028.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 285,
+            "top": 41,
+            "bottom": 431,
+            "originalWidth": 554,
+            "originalHeight": 762
+          },
+          "frameX": -2,
+          "frameY": -20,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0029.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 285,
+            "top": 42,
+            "bottom": 431,
+            "originalWidth": 554,
+            "originalHeight": 762
+          },
+          "frameX": -2,
+          "frameY": -20,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0029.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 285,
+            "top": 42,
+            "bottom": 431,
+            "originalWidth": 554,
+            "originalHeight": 762
+          },
+          "frameX": -2,
+          "frameY": -20,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0030.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 43,
+            "bottom": 431,
+            "originalWidth": 553,
+            "originalHeight": 762
+          },
+          "frameX": -2,
+          "frameY": -20,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0031.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 44,
+            "bottom": 431,
+            "originalWidth": 553,
+            "originalHeight": 763
+          },
+          "frameX": -2,
+          "frameY": -19,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0032.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 45,
+            "bottom": 431,
+            "originalWidth": 553,
+            "originalHeight": 763
+          },
+          "frameX": -2,
+          "frameY": -19,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0032.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 45,
+            "bottom": 431,
+            "originalWidth": 553,
+            "originalHeight": 763
+          },
+          "frameX": -2,
+          "frameY": -19,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0033.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 47,
+            "bottom": 431,
+            "originalWidth": 553,
+            "originalHeight": 764
+          },
+          "frameX": -2,
+          "frameY": -18,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0033.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 47,
+            "bottom": 431,
+            "originalWidth": 553,
+            "originalHeight": 764
+          },
+          "frameX": -2,
+          "frameY": -18,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0034.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 48,
+            "bottom": 431,
+            "originalWidth": 553,
+            "originalHeight": 764
+          },
+          "frameX": -2,
+          "frameY": -18,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0035.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 48,
+            "bottom": 431,
+            "originalWidth": 553,
+            "originalHeight": 764
+          },
+          "frameX": -2,
+          "frameY": -18,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0036.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 284,
+            "top": 50,
+            "bottom": 431,
+            "originalWidth": 553,
+            "originalHeight": 765
+          },
+          "frameX": -2,
+          "frameY": -17,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0037.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 285,
+            "top": 50,
+            "bottom": 431,
+            "originalWidth": 553,
+            "originalHeight": 765
+          },
+          "frameX": -2,
+          "frameY": -17,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0037.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 285,
+            "top": 50,
+            "bottom": 431,
+            "originalWidth": 553,
+            "originalHeight": 765
+          },
+          "frameX": -2,
+          "frameY": -17,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0038.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 285,
+            "top": 52,
+            "bottom": 431,
+            "originalWidth": 553,
+            "originalHeight": 766
+          },
+          "frameX": -2,
+          "frameY": -16,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0039.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 285,
+            "top": 53,
+            "bottom": 431,
+            "originalWidth": 553,
+            "originalHeight": 766
+          },
+          "frameX": -2,
+          "frameY": -16,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0039.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 285,
+            "top": 53,
+            "bottom": 431,
+            "originalWidth": 553,
+            "originalHeight": 766
+          },
+          "frameX": -2,
+          "frameY": -16,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0039.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 285,
+            "top": 53,
+            "bottom": 431,
+            "originalWidth": 553,
+            "originalHeight": 766
+          },
+          "frameX": -2,
+          "frameY": -16,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0039.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 285,
+            "top": 53,
+            "bottom": 431,
+            "originalWidth": 553,
+            "originalHeight": 766
+          },
+          "frameX": -2,
+          "frameY": -16,
+          "frameWidth": 556,
+          "frameHeight": 782
+        },
+        {
+          "file": "singUP_0039.png",
+          "_fnf_trim": {
+            "left": 2,
+            "right": 285,
+            "top": 53,
+            "bottom": 431,
+            "originalWidth": 553,
+            "originalHeight": 766
+          },
+          "frameX": -2,
+          "frameY": -16,
+          "frameWidth": 556,
+          "frameHeight": 782
+        }
+      ]
+    },
+    {
+      "loop": true,
+      "offsets": [
+        -14.285714285714285,
+        -82.38095238095238
+      ],
+      "anim": "singRIGHT",
+      "fps": 24,
+      "name": "Gumball sing note right",
+      "indices": [],
+      "frames": [
+        {
+          "file": "singRIGHT_0000.png",
+          "_fnf_trim": {
+            "left": 26,
+            "right": 40,
+            "top": 145,
+            "bottom": 64,
+            "originalWidth": 313,
+            "originalHeight": 439
+          },
+          "frameX": -6,
+          "frameWidth": 319,
+          "frameHeight": 445
+        },
+        {
+          "file": "singRIGHT_0001.png",
+          "_fnf_trim": {
+            "left": 32,
+            "right": 40,
+            "top": 108,
+            "bottom": 52,
+            "originalWidth": 319,
+            "originalHeight": 421
+          },
+          "frameY": -24,
+          "frameWidth": 319,
+          "frameHeight": 445
+        },
+        {
+          "file": "singRIGHT_0002.png",
+          "_fnf_trim": {
+            "left": 31,
+            "right": 38,
+            "top": 111,
+            "bottom": 54,
+            "originalWidth": 316,
+            "originalHeight": 423
+          },
+          "frameX": -1,
+          "frameY": -21,
+          "frameWidth": 319,
+          "frameHeight": 445
+        },
+        {
+          "file": "singRIGHT_0003.png",
+          "_fnf_trim": {
+            "left": 31,
+            "right": 36,
+            "top": 114,
+            "bottom": 55,
+            "originalWidth": 314,
+            "originalHeight": 424
+          },
+          "frameX": -1,
+          "frameY": -18,
+          "frameWidth": 319,
+          "frameHeight": 445
+        },
+        {
+          "file": "singRIGHT_0004.png",
+          "_fnf_trim": {
+            "left": 30,
+            "right": 37,
+            "top": 117,
+            "bottom": 57,
+            "originalWidth": 314,
+            "originalHeight": 426
+          },
+          "frameX": -2,
+          "frameY": -15,
+          "frameWidth": 319,
+          "frameHeight": 445
+        },
+        {
+          "file": "singRIGHT_0005.png",
+          "_fnf_trim": {
+            "left": 29,
+            "right": 38,
+            "top": 120,
+            "bottom": 59,
+            "originalWidth": 314,
+            "originalHeight": 428
+          },
+          "frameX": -3,
+          "frameY": -12,
+          "frameWidth": 319,
+          "frameHeight": 445
+        },
+        {
+          "file": "singRIGHT_0006.png",
+          "_fnf_trim": {
+            "left": 29,
+            "right": 38,
+            "top": 122,
+            "bottom": 60,
+            "originalWidth": 314,
+            "originalHeight": 429
+          },
+          "frameX": -3,
+          "frameY": -9,
+          "frameWidth": 319,
+          "frameHeight": 445
+        },
+        {
+          "file": "singRIGHT_0007.png",
+          "_fnf_trim": {
+            "left": 28,
+            "right": 39,
+            "top": 137,
+            "bottom": 63,
+            "originalWidth": 314,
+            "originalHeight": 432
+          },
+          "frameX": -4,
+          "frameY": -6,
+          "frameWidth": 319,
+          "frameHeight": 445
+        },
+        {
+          "file": "singRIGHT_0008.png",
+          "_fnf_trim": {
+            "left": 27,
+            "right": 40,
+            "top": 142,
+            "bottom": 64,
+            "originalWidth": 314,
+            "originalHeight": 436
+          },
+          "frameX": -5,
+          "frameY": -3,
+          "frameWidth": 319,
+          "frameHeight": 445
+        },
+        {
+          "file": "singRIGHT_0000.png",
+          "_fnf_trim": {
+            "left": 26,
+            "right": 40,
+            "top": 145,
+            "bottom": 64,
+            "originalWidth": 313,
+            "originalHeight": 439
+          },
+          "frameX": -6,
+          "frameWidth": 319,
+          "frameHeight": 445
+        },
+        {
+          "file": "singRIGHT_0000.png",
+          "_fnf_trim": {
+            "left": 26,
+            "right": 40,
+            "top": 145,
+            "bottom": 64,
+            "originalWidth": 313,
+            "originalHeight": 439
+          },
+          "frameX": -6,
+          "frameWidth": 319,
+          "frameHeight": 445
+        },
+        {
+          "file": "singRIGHT_0000.png",
+          "_fnf_trim": {
+            "left": 26,
+            "right": 40,
+            "top": 145,
+            "bottom": 64,
+            "originalWidth": 313,
+            "originalHeight": 439
+          },
+          "frameX": -6,
+          "frameWidth": 319,
+          "frameHeight": 445
+        },
+        {
+          "file": "singRIGHT_0000.png",
+          "_fnf_trim": {
+            "left": 26,
+            "right": 40,
+            "top": 145,
+            "bottom": 64,
+            "originalWidth": 313,
+            "originalHeight": 439
+          },
+          "frameX": -6,
+          "frameWidth": 319,
+          "frameHeight": 445
+        },
+        {
+          "file": "singRIGHT_0000.png",
+          "_fnf_trim": {
+            "left": 26,
+            "right": 40,
+            "top": 145,
+            "bottom": 64,
+            "originalWidth": 313,
+            "originalHeight": 439
+          },
+          "frameX": -6,
+          "frameWidth": 319,
+          "frameHeight": 445
+        },
+        {
+          "file": "singRIGHT_0000.png",
+          "_fnf_trim": {
+            "left": 26,
+            "right": 40,
+            "top": 145,
+            "bottom": 64,
+            "originalWidth": 313,
+            "originalHeight": 439
+          },
+          "frameX": -6,
+          "frameWidth": 319,
+          "frameHeight": 445
+        },
+        {
+          "file": "singRIGHT_0000.png",
+          "_fnf_trim": {
+            "left": 26,
+            "right": 40,
+            "top": 145,
+            "bottom": 64,
+            "originalWidth": 313,
+            "originalHeight": 439
+          },
+          "frameX": -6,
+          "frameWidth": 319,
+          "frameHeight": 445
+        }
+      ]
+    }
+  ],
+  "no_antialiasing": false,
+  "image": "characters/mydoll-gumball",
+  "position": [
+    0,
+    -225
+  ],
+  "healthicon": "mydoll-gumball",
+  "flip_x": false,
+  "healthbar_colors": [
+    255,
+    0,
+    0
+  ],
+  "camera_position": [
+    0,
+    0
+  ],
+  "sing_duration": 6.1,
+  "scale": 2.1
+}

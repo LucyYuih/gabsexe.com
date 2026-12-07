@@ -7,6 +7,10 @@ gdjs.finalCode.GDTextoFinal2Objects1= [];
 gdjs.finalCode.GDTextoFinal2Objects2= [];
 gdjs.finalCode.GDAbrirPausaObjects1= [];
 gdjs.finalCode.GDAbrirPausaObjects2= [];
+gdjs.finalCode.GDCreditsButtonObjects1= [];
+gdjs.finalCode.GDCreditsButtonObjects2= [];
+gdjs.finalCode.GDFinalBackButtonObjects1= [];
+gdjs.finalCode.GDFinalBackButtonObjects2= [];
 gdjs.finalCode.GDStatisticsObjects1= [];
 gdjs.finalCode.GDStatisticsObjects2= [];
 gdjs.finalCode.GDComboNumbersObjects1= [];
@@ -100,6 +104,32 @@ let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
 if (isConditionTrue_0) {
+{gdjs.evtTools.window.setGameResolutionSize(runtimeScene, 1280, 720);
+}
+{gdjs.evtsExt__MousePointerLock__ExitPointerLock.func(runtimeScene, null);
+}
+{gdjs.evtTools.input.showCursor(runtimeScene);
+}
+{gdjs.evtTools.input.touchSimulateMouse(runtimeScene, true);
+}
+{gdjs.evtTools.window.setWindowTitle(runtimeScene, "Gabs Horror 3D - Final");
+}
+{gdjs.evtTools.storage.writeNumberInJSONFile("GabsHorrorCampanha", "FasesVisitadas/final", 1);
+}
+{gdjs.evtTools.storage.writeNumberInJSONFile("GabsHorrorCampanha", "FasesVisitadas/Créditos", 1);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
+if (isConditionTrue_0) {
 isConditionTrue_0 = false;
 {isConditionTrue_0 = (runtimeScene.getGame().getVariables().getFromIndex(169).getAsNumber() == 0);
 }
@@ -133,6 +163,110 @@ gdjs.copyArray(runtimeScene.getObjects("TextoFinal"), gdjs.finalCode.GDTextoFina
 }
 
 
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("CreditsButton"), gdjs.finalCode.GDCreditsButtonObjects1);
+gdjs.copyArray(runtimeScene.getObjects("FinalBackButton"), gdjs.finalCode.GDFinalBackButtonObjects1);
+{for(var i = 0, len = gdjs.finalCode.GDCreditsButtonObjects1.length ;i < len;++i) {
+    gdjs.finalCode.GDCreditsButtonObjects1[i].setCenterPositionInScene(gdjs.evtTools.camera.getCameraX(runtimeScene, "PausaUI", 0) + gdjs.evtTools.camera.getCameraWidth(runtimeScene, "PausaUI", 0) / 2 - 145,gdjs.evtTools.camera.getCameraY(runtimeScene, "PausaUI", 0) + gdjs.evtTools.camera.getCameraHeight(runtimeScene, "PausaUI", 0) / 2 - 46);
+}
+}
+{for(var i = 0, len = gdjs.finalCode.GDFinalBackButtonObjects1.length ;i < len;++i) {
+    gdjs.finalCode.GDFinalBackButtonObjects1[i].setCenterPositionInScene(gdjs.evtTools.camera.getCameraX(runtimeScene, "PausaUI", 0) - gdjs.evtTools.camera.getCameraWidth(runtimeScene, "PausaUI", 0) / 2 + 85,gdjs.evtTools.camera.getCameraY(runtimeScene, "PausaUI", 0) + gdjs.evtTools.camera.getCameraHeight(runtimeScene, "PausaUI", 0) / 2 - 46);
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("CreditsButton"), gdjs.finalCode.GDCreditsButtonObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.input.getCursorX(runtimeScene, "PausaUI", 0) >= (( gdjs.finalCode.GDCreditsButtonObjects1.length === 0 ) ? 0 :gdjs.finalCode.GDCreditsButtonObjects1[0].getX()));
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.input.getCursorX(runtimeScene, "PausaUI", 0) <= (( gdjs.finalCode.GDCreditsButtonObjects1.length === 0 ) ? 0 :gdjs.finalCode.GDCreditsButtonObjects1[0].getX()) + (( gdjs.finalCode.GDCreditsButtonObjects1.length === 0 ) ? 0 :gdjs.finalCode.GDCreditsButtonObjects1[0].getWidth()));
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.input.getCursorY(runtimeScene, "PausaUI", 0) >= (( gdjs.finalCode.GDCreditsButtonObjects1.length === 0 ) ? 0 :gdjs.finalCode.GDCreditsButtonObjects1[0].getY()));
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.input.getCursorY(runtimeScene, "PausaUI", 0) <= (( gdjs.finalCode.GDCreditsButtonObjects1.length === 0 ) ? 0 :gdjs.finalCode.GDCreditsButtonObjects1[0].getY()) + (( gdjs.finalCode.GDCreditsButtonObjects1.length === 0 ) ? 0 :gdjs.finalCode.GDCreditsButtonObjects1[0].getHeight()));
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonReleased(runtimeScene, "Left");
+}
+}
+}
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.runtimeScene.replaceScene(runtimeScene, "Créditos", false);
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("FinalBackButton"), gdjs.finalCode.GDFinalBackButtonObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.input.getCursorX(runtimeScene, "PausaUI", 0) >= (( gdjs.finalCode.GDFinalBackButtonObjects1.length === 0 ) ? 0 :gdjs.finalCode.GDFinalBackButtonObjects1[0].getX()));
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.input.getCursorX(runtimeScene, "PausaUI", 0) <= (( gdjs.finalCode.GDFinalBackButtonObjects1.length === 0 ) ? 0 :gdjs.finalCode.GDFinalBackButtonObjects1[0].getX()) + (( gdjs.finalCode.GDFinalBackButtonObjects1.length === 0 ) ? 0 :gdjs.finalCode.GDFinalBackButtonObjects1[0].getWidth()));
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.input.getCursorY(runtimeScene, "PausaUI", 0) >= (( gdjs.finalCode.GDFinalBackButtonObjects1.length === 0 ) ? 0 :gdjs.finalCode.GDFinalBackButtonObjects1[0].getY()));
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.input.getCursorY(runtimeScene, "PausaUI", 0) <= (( gdjs.finalCode.GDFinalBackButtonObjects1.length === 0 ) ? 0 :gdjs.finalCode.GDFinalBackButtonObjects1[0].getY()) + (( gdjs.finalCode.GDFinalBackButtonObjects1.length === 0 ) ? 0 :gdjs.finalCode.GDFinalBackButtonObjects1[0].getHeight()));
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonReleased(runtimeScene, "Left");
+}
+}
+}
+}
+if (isConditionTrue_0) {
+{gdjs.evtTools.runtimeScene.replaceScene(runtimeScene, "Seletor de fases", false);
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "Escape");
+if (isConditionTrue_0) {
+{gdjs.evtTools.runtimeScene.replaceScene(runtimeScene, "Seletor de fases", false);
+}
+}
+
+}
+
+
 };
 
 gdjs.finalCode.func = function(runtimeScene) {
@@ -144,6 +278,10 @@ gdjs.finalCode.GDTextoFinal2Objects1.length = 0;
 gdjs.finalCode.GDTextoFinal2Objects2.length = 0;
 gdjs.finalCode.GDAbrirPausaObjects1.length = 0;
 gdjs.finalCode.GDAbrirPausaObjects2.length = 0;
+gdjs.finalCode.GDCreditsButtonObjects1.length = 0;
+gdjs.finalCode.GDCreditsButtonObjects2.length = 0;
+gdjs.finalCode.GDFinalBackButtonObjects1.length = 0;
+gdjs.finalCode.GDFinalBackButtonObjects2.length = 0;
 gdjs.finalCode.GDStatisticsObjects1.length = 0;
 gdjs.finalCode.GDStatisticsObjects2.length = 0;
 gdjs.finalCode.GDComboNumbersObjects1.length = 0;
@@ -234,6 +372,10 @@ gdjs.finalCode.GDTextoFinal2Objects1.length = 0;
 gdjs.finalCode.GDTextoFinal2Objects2.length = 0;
 gdjs.finalCode.GDAbrirPausaObjects1.length = 0;
 gdjs.finalCode.GDAbrirPausaObjects2.length = 0;
+gdjs.finalCode.GDCreditsButtonObjects1.length = 0;
+gdjs.finalCode.GDCreditsButtonObjects2.length = 0;
+gdjs.finalCode.GDFinalBackButtonObjects1.length = 0;
+gdjs.finalCode.GDFinalBackButtonObjects2.length = 0;
 gdjs.finalCode.GDStatisticsObjects1.length = 0;
 gdjs.finalCode.GDStatisticsObjects2.length = 0;
 gdjs.finalCode.GDComboNumbersObjects1.length = 0;

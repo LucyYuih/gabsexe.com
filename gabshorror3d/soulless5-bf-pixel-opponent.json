@@ -1,0 +1,1526 @@
+{
+    "animations": [
+        {
+            "loop": false,
+            "offsets": [
+                2,
+                0
+            ],
+            "fps": 24,
+            "anim": "idle",
+            "indices": [],
+            "name": "BF IDLE",
+            "frames": [
+                {
+                    "file": "idle_0000.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 10,
+                        "top": 15,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "idle_0000.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 10,
+                        "top": 15,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "idle_0001.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 9,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "idle_0001.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 9,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "idle_0002.png",
+                    "_fnf_trim": {
+                        "left": 1,
+                        "right": 9,
+                        "top": 12,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "idle_0002.png",
+                    "_fnf_trim": {
+                        "left": 1,
+                        "right": 9,
+                        "top": 12,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "idle_0003.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 8,
+                        "top": 11,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "idle_0003.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 8,
+                        "top": 11,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "idle_0004.png",
+                    "_fnf_trim": {
+                        "left": 2,
+                        "right": 9,
+                        "top": 12,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "idle_0004.png",
+                    "_fnf_trim": {
+                        "left": 2,
+                        "right": 9,
+                        "top": 12,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "idle_0004.png",
+                    "_fnf_trim": {
+                        "left": 2,
+                        "right": 9,
+                        "top": 12,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "idle_0004.png",
+                    "_fnf_trim": {
+                        "left": 2,
+                        "right": 9,
+                        "top": 12,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "idle_0004.png",
+                    "_fnf_trim": {
+                        "left": 2,
+                        "right": 9,
+                        "top": 12,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "idle_0004.png",
+                    "_fnf_trim": {
+                        "left": 2,
+                        "right": 9,
+                        "top": 12,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                0,
+                0
+            ],
+            "anim": "singUPmiss",
+            "fps": 24,
+            "name": "BF UP MISS",
+            "indices": [],
+            "frames": [
+                {
+                    "file": "singUPmiss_0000.png",
+                    "_fnf_trim": {
+                        "left": 8,
+                        "right": 4,
+                        "top": 6,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singUPmiss_0001.png",
+                    "_fnf_trim": {
+                        "left": 6,
+                        "right": 3,
+                        "top": 9,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singUPmiss_0001.png",
+                    "_fnf_trim": {
+                        "left": 6,
+                        "right": 3,
+                        "top": 9,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singUPmiss_0002.png",
+                    "_fnf_trim": {
+                        "left": 7,
+                        "right": 4,
+                        "top": 7,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singUPmiss_0002.png",
+                    "_fnf_trim": {
+                        "left": 7,
+                        "right": 4,
+                        "top": 7,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singUPmiss_0002.png",
+                    "_fnf_trim": {
+                        "left": 7,
+                        "right": 4,
+                        "top": 7,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singUPmiss_0002.png",
+                    "_fnf_trim": {
+                        "left": 7,
+                        "right": 4,
+                        "top": 7,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singUPmiss_0002.png",
+                    "_fnf_trim": {
+                        "left": 7,
+                        "right": 4,
+                        "top": 7,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singUPmiss_0002.png",
+                    "_fnf_trim": {
+                        "left": 7,
+                        "right": 4,
+                        "top": 7,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singUPmiss_0002.png",
+                    "_fnf_trim": {
+                        "left": 7,
+                        "right": 4,
+                        "top": 7,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singUPmiss_0002.png",
+                    "_fnf_trim": {
+                        "left": 7,
+                        "right": 4,
+                        "top": 7,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singUPmiss_0002.png",
+                    "_fnf_trim": {
+                        "left": 7,
+                        "right": 4,
+                        "top": 7,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singUPmiss_0002.png",
+                    "_fnf_trim": {
+                        "left": 7,
+                        "right": 4,
+                        "top": 7,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singUPmiss_0002.png",
+                    "_fnf_trim": {
+                        "left": 7,
+                        "right": 4,
+                        "top": 7,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                0,
+                0
+            ],
+            "anim": "singUP",
+            "fps": 24,
+            "name": "BF UP NOTE",
+            "indices": [],
+            "frames": [
+                {
+                    "file": "singUPmiss_0000.png",
+                    "_fnf_trim": {
+                        "left": 8,
+                        "right": 4,
+                        "top": 6,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singUPmiss_0000.png",
+                    "_fnf_trim": {
+                        "left": 8,
+                        "right": 4,
+                        "top": 6,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singUP_0000.png",
+                    "_fnf_trim": {
+                        "left": 7,
+                        "right": 4,
+                        "top": 7,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singUP_0000.png",
+                    "_fnf_trim": {
+                        "left": 7,
+                        "right": 4,
+                        "top": 7,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singUP_0000.png",
+                    "_fnf_trim": {
+                        "left": 7,
+                        "right": 4,
+                        "top": 7,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singUP_0000.png",
+                    "_fnf_trim": {
+                        "left": 7,
+                        "right": 4,
+                        "top": 7,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singUP_0000.png",
+                    "_fnf_trim": {
+                        "left": 7,
+                        "right": 4,
+                        "top": 7,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singUP_0000.png",
+                    "_fnf_trim": {
+                        "left": 7,
+                        "right": 4,
+                        "top": 7,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singUP_0000.png",
+                    "_fnf_trim": {
+                        "left": 7,
+                        "right": 4,
+                        "top": 7,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singUP_0000.png",
+                    "_fnf_trim": {
+                        "left": 7,
+                        "right": 4,
+                        "top": 7,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singUP_0000.png",
+                    "_fnf_trim": {
+                        "left": 7,
+                        "right": 4,
+                        "top": 7,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singUP_0000.png",
+                    "_fnf_trim": {
+                        "left": 7,
+                        "right": 4,
+                        "top": 7,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singUP_0000.png",
+                    "_fnf_trim": {
+                        "left": 7,
+                        "right": 4,
+                        "top": 7,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singUP_0000.png",
+                    "_fnf_trim": {
+                        "left": 7,
+                        "right": 4,
+                        "top": 7,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                0,
+                0
+            ],
+            "anim": "singDOWN",
+            "fps": 24,
+            "name": "BF DOWN NOTE",
+            "indices": [],
+            "frames": [
+                {
+                    "file": "singDOWN_0000.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 11,
+                        "top": 18,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singDOWN_0000.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 11,
+                        "top": 18,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 12,
+                        "top": 17,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 12,
+                        "top": 17,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 12,
+                        "top": 17,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 12,
+                        "top": 17,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 12,
+                        "top": 17,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 12,
+                        "top": 17,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 12,
+                        "top": 17,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 12,
+                        "top": 17,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 12,
+                        "top": 17,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 12,
+                        "top": 17,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 12,
+                        "top": 17,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 12,
+                        "top": 17,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                0,
+                0
+            ],
+            "anim": "singDOWNmiss",
+            "fps": 24,
+            "name": "BF DOWN MISS",
+            "indices": [],
+            "frames": [
+                {
+                    "file": "singDOWN_0000.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 11,
+                        "top": 18,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singDOWNmiss_0000.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 13,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singDOWNmiss_0000.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 13,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 12,
+                        "top": 17,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 12,
+                        "top": 17,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 12,
+                        "top": 17,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 12,
+                        "top": 17,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 12,
+                        "top": 17,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 12,
+                        "top": 17,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 12,
+                        "top": 17,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 12,
+                        "top": 17,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 12,
+                        "top": 17,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 12,
+                        "top": 17,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "_fnf_trim": {
+                        "left": 3,
+                        "right": 12,
+                        "top": 17,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                0,
+                0
+            ],
+            "anim": "singLEFT",
+            "fps": 24,
+            "name": "BF RIGHT NOTE",
+            "indices": [],
+            "frames": [
+                {
+                    "file": "singLEFT_0000.png",
+                    "_fnf_trim": {
+                        "left": 12,
+                        "right": 0,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singLEFT_0000.png",
+                    "_fnf_trim": {
+                        "left": 12,
+                        "right": 0,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "_fnf_trim": {
+                        "left": 12,
+                        "right": 2,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "_fnf_trim": {
+                        "left": 12,
+                        "right": 2,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "_fnf_trim": {
+                        "left": 12,
+                        "right": 2,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "_fnf_trim": {
+                        "left": 12,
+                        "right": 2,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "_fnf_trim": {
+                        "left": 12,
+                        "right": 2,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "_fnf_trim": {
+                        "left": 12,
+                        "right": 2,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "_fnf_trim": {
+                        "left": 12,
+                        "right": 2,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "_fnf_trim": {
+                        "left": 12,
+                        "right": 2,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "_fnf_trim": {
+                        "left": 12,
+                        "right": 2,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "_fnf_trim": {
+                        "left": 12,
+                        "right": 2,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "_fnf_trim": {
+                        "left": 12,
+                        "right": 2,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "_fnf_trim": {
+                        "left": 12,
+                        "right": 2,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                0,
+                0
+            ],
+            "anim": "singRIGHTmiss",
+            "fps": 24,
+            "name": "BF LEFT MISS",
+            "indices": [],
+            "frames": [
+                {
+                    "file": "singRIGHTmiss_0000.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 16,
+                        "top": 13,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 13,
+                        "top": 13,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 13,
+                        "top": 13,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 14,
+                        "top": 13,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 14,
+                        "top": 13,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 14,
+                        "top": 13,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 14,
+                        "top": 13,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 14,
+                        "top": 13,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 14,
+                        "top": 13,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 14,
+                        "top": 13,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 14,
+                        "top": 13,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 14,
+                        "top": 13,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 14,
+                        "top": 13,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 14,
+                        "top": 13,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                0,
+                0
+            ],
+            "anim": "singLEFTmiss",
+            "fps": 24,
+            "name": "BF RIGHT MISS",
+            "indices": [],
+            "frames": [
+                {
+                    "file": "singLEFT_0000.png",
+                    "_fnf_trim": {
+                        "left": 12,
+                        "right": 0,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singLEFTmiss_0000.png",
+                    "_fnf_trim": {
+                        "left": 12,
+                        "right": 3,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singLEFTmiss_0000.png",
+                    "_fnf_trim": {
+                        "left": 12,
+                        "right": 3,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singLEFTmiss_0001.png",
+                    "_fnf_trim": {
+                        "left": 12,
+                        "right": 2,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singLEFTmiss_0001.png",
+                    "_fnf_trim": {
+                        "left": 12,
+                        "right": 2,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singLEFTmiss_0001.png",
+                    "_fnf_trim": {
+                        "left": 12,
+                        "right": 2,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singLEFTmiss_0001.png",
+                    "_fnf_trim": {
+                        "left": 12,
+                        "right": 2,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singLEFTmiss_0001.png",
+                    "_fnf_trim": {
+                        "left": 12,
+                        "right": 2,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singLEFTmiss_0001.png",
+                    "_fnf_trim": {
+                        "left": 12,
+                        "right": 2,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singLEFTmiss_0001.png",
+                    "_fnf_trim": {
+                        "left": 12,
+                        "right": 2,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singLEFTmiss_0001.png",
+                    "_fnf_trim": {
+                        "left": 12,
+                        "right": 2,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singLEFTmiss_0001.png",
+                    "_fnf_trim": {
+                        "left": 12,
+                        "right": 2,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singLEFTmiss_0001.png",
+                    "_fnf_trim": {
+                        "left": 12,
+                        "right": 2,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singLEFTmiss_0001.png",
+                    "_fnf_trim": {
+                        "left": 12,
+                        "right": 2,
+                        "top": 14,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                0,
+                0
+            ],
+            "fps": 24,
+            "anim": "singRIGHT",
+            "indices": [],
+            "name": "BF LEFT NOTE",
+            "frames": [
+                {
+                    "file": "singRIGHTmiss_0000.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 16,
+                        "top": 13,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singRIGHTmiss_0000.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 16,
+                        "top": 13,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singRIGHT_0000.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 14,
+                        "top": 13,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singRIGHT_0000.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 14,
+                        "top": 13,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singRIGHT_0000.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 14,
+                        "top": 13,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singRIGHT_0000.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 14,
+                        "top": 13,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singRIGHT_0000.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 14,
+                        "top": 13,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singRIGHT_0000.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 14,
+                        "top": 13,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singRIGHT_0000.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 14,
+                        "top": 13,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singRIGHT_0000.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 14,
+                        "top": 13,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singRIGHT_0000.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 14,
+                        "top": 13,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singRIGHT_0000.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 14,
+                        "top": 13,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singRIGHT_0000.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 14,
+                        "top": 13,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                },
+                {
+                    "file": "singRIGHT_0000.png",
+                    "_fnf_trim": {
+                        "left": 0,
+                        "right": 14,
+                        "top": 13,
+                        "bottom": 0,
+                        "originalWidth": 73,
+                        "originalHeight": 73
+                    }
+                }
+            ]
+        }
+    ],
+    "no_antialiasing": true,
+    "image": "characters/bfPixel",
+    "position": [
+        80,
+        480
+    ],
+    "healthicon": "bf-pixel",
+    "flip_x": true,
+    "healthbar_colors": [
+        123,
+        214,
+        246
+    ],
+    "camera_position": [
+        50,
+        -160
+    ],
+    "sing_duration": 4,
+    "scale": 0.1
+}

@@ -9,7 +9,7 @@ gdjs.evtsExt__PsychLuaRuntime__Initialize = {};
 gdjs.evtsExt__PsychLuaRuntime__Initialize.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__PsychLuaRuntime__Initialize.userFunc0x7ffa0d0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__PsychLuaRuntime__Initialize.userFunc0xb86cdd0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 var extensionState = runtimeScene.getVariablesForExtension("PsychLuaRuntime");
 var psychState = runtimeScene.getGame().getVariables().get("PsychLuaRuntime");
@@ -545,6 +545,7 @@ runtimeHost.readObjectValue = function(scene, object, parts) {
         if (key === 'animation.framename') return String(record.lastPrefix || record.currentAnimation || '');
     }
     if (object && object.modAnimData) {
+        if ((key==='animation.curanim.name'||key==='animation.name') && String(runtimeHost.globalValue(scene,['SongName'],'')).toLowerCase()==='soulless-5') return String(object._modCurrentAnim||'idle');
         if (key === 'imagefile') return runtimeHost.psychCharacterToken(object);
         if (key === 'offset.x' || key === 'offset.y') return 0;
         if (key === 'animation.framename') return runtimeHost.psychCharacterToken(object) + ':' + String(object._modCurrentAnim || '') + ':' + String(Math.floor(Number(object._modFrameIndex) || 0));
@@ -594,7 +595,7 @@ runtimeHost.writeObjectValue = function(scene, object, parts, value) {
         if(key==='offset.x'){record.offsetX=Number(value)||0; runtimeHost.applyLuaRecordTransform(scene,record); return true;}
         if(key==='offset.y'){record.offsetY=Number(value)||0; runtimeHost.applyLuaRecordTransform(scene,record); return true;}
         if(key==='flipx'){record.flipX=Boolean(value); runtimeHost.applyLuaRecordTransform(scene,record); return true;}
-        if(key==='color'){record.color=Number(value); runtimeHost.applyLuaRecordTransform(scene,record); return true;}
+        if(key==='color'){record.color=Number(value); if(record.stageAlias&&String(runtimeHost.globalValue(scene,['SongName'],'')).toLowerCase()==='soulless-5'){object._stageTint=(Number(value)>>>0).toString(16).padStart(6,'0').slice(-6);runtimeHost.setObjectColor(object,value);}runtimeHost.applyLuaRecordTransform(scene,record); return true;}
         if(key==='angle'){record.angleExplicit=true;record.angle=Number(value)||0; runtimeHost.applyLuaRecordTransform(scene,record); return true;}
         if(key==='width' && record.graphic){record.baseLogicalWidth=Math.max(1,Number(value)/(record.logicalScaleX||1)); runtimeHost.applyLuaRecordTransform(scene,record); return true;}
         if(key==='height' && record.graphic){record.baseLogicalHeight=Math.max(1,Number(value)/(record.logicalScaleY||1)); runtimeHost.applyLuaRecordTransform(scene,record); return true;}
@@ -735,6 +736,7 @@ runtimeHost.getProperty = function(scene, path) {
     if (!parts.length) return null;
 
 var canonical=String(path||'').toLowerCase();
+if(canonical==='health' && String(runtimeHost.globalValue(scene,['SongName'],'')).toLowerCase()==='soulless-5'){var b=scene.getObjects('LifeBar')[0];if(b&&typeof b.Value==='function')return b.Value()/50;}
 if(canonical==='iscameraonforcedpos') {
     try { return scene.getVariables().get('PsychEvents').getChild('MidCam').getChild('Enabled').getAsBoolean(); }
     catch(error) { return false; }
@@ -781,6 +783,8 @@ runtimeHost.setProperty = function(scene, path, value) {
     if (!parts.length) return value;
 
 var canonical=String(path||'').toLowerCase();
+if(canonical==='health' && String(runtimeHost.globalValue(scene,['SongName'],'')).toLowerCase()==='soulless-5'){var b=scene.getObjects('LifeBar')[0];if(b&&typeof b.SetValue==='function'){b.SetValue(Math.max(0,Math.min(100,Number(value)*50)));return value;}}
+
 if(canonical==='iscameraonforcedpos') {
     var forcedActive = Boolean(value);
     var forcedData = runtimeHost.ensureCompatibilityData(scene);
@@ -1665,13 +1669,19 @@ runtimeHost.applyCanonicalUpscrollLayout = function(scene, upscroll) {
     if (objects.length !== 8) return 0;
     // These are the native 1920x1080 receptor coordinates used by GameBasicV3.
     var targetY = upscroll ? 36 : 817;
+    var game=scene.getGame(),wideMobile=game.getVariables().get("MobileLayout").getAsBoolean()&&game.getGameResolutionWidth()>1920;
     var changed = 0;
     for (var i = 0; i < objects.length; i += 1) {
         var object = objects[i];
         if (!object || typeof object.setY !== "function") continue;
+        var y=targetY;
+        if(wideMobile&&i<4){
+            var layer=scene.getLayer(object.getLayer());
+            y=upscroll?2*layer.getCameraY()-60-object.getHeight():60;
+        }
         var current = Number(object.getY ? object.getY() : NaN);
-        if (!isFinite(current) || Math.abs(current - targetY) > 0.25) {
-            object.setY(targetY);
+        if (!isFinite(current) || Math.abs(current - y) > 0.01) {
+            object.setY(y);
             changed += 1;
         }
     }
@@ -2582,6 +2592,7 @@ runtimeHost.installLuaCompatibility = function(scene, script) {
     ctx.addAnimationByPrefix = function(tag, name, prefix, framerate, loop) { return runtimeHost.addAnimationByPrefix(scene, tag, name, prefix, framerate, loop); };
     ctx.doTweenX = function(tag, target, value, duration, ease) { var path = String(target || "") + (String(target || "").match(/\.scale$/) ? ".x" : ".x"); return runtimeHost.startPropertyTween(scene, script, tag, path, value, duration, ease); };
     ctx.doTweenY = function(tag, target, value, duration, ease) { var path = String(target || "") + (String(target || "").match(/\.scale$/) ? ".y" : ".y"); return runtimeHost.startPropertyTween(scene, script, tag, path, value, duration, ease); };
+    ctx.noteTweenAlpha = function(tag,index,value,duration,ease) { return runtimeHost.startPropertyTween(scene,script,tag,"strumLineNotes.members."+Math.max(0,Math.min(7,Math.floor(Number(index)||0)))+".alpha",value,duration,ease); };
     ctx.doTweenAlpha = function(tag, target, value, duration, ease) { return runtimeHost.startPropertyTween(scene, script, tag, String(target || "") + ".alpha", value, duration, ease); };
     ctx.doTweenZoom = function(tag, target, value, duration, ease) { return runtimeHost.startPropertyTween(scene, script, tag, String(target || "") + ".zoom", value, duration, ease); };
     ctx.startTween = function(tag, target, values, duration, options) {
@@ -3160,6 +3171,14 @@ runtimeHost.dispatch = function(scene, requestedId, callback, args) {
             runtimeHost.callAuxCallback(scene, postTargets[postIndex], "onUpdatePost", args, postSnapshot);
         }
         runtimeHost.applyForcedCamera(scene);
+        if(String(runtimeHost.globalValue(scene,['SongName'],'')).toLowerCase()==='soulless-5'){
+            var strums=runtimeHost.groupObjects(scene,'strumLineNotes');
+            if(strums.length===8){
+                var playerAlpha=strums[4].getOpacity(),oppAlpha=strums[0].getOpacity();
+                for(var name of ['BfLeftNote','BfDownNote','BfUpNote','BfRightNote','LongNote'])for(var o of scene.getObjects(name))if(o.getOpacity()!==playerAlpha)o.setOpacity(playerAlpha);
+                for(var name of ['OppLeftNote','OppDownNote','OppUpNote','OppRightNote','LongNoteOpp'])for(var o of scene.getObjects(name))if(o.getOpacity()!==oppAlpha)o.setOpacity(oppAlpha);
+            }
+        }
         runtimeHost.stepLuaGarbage(scene, elapsed);
         runtimeHost.finishPerformanceFrame(scene, frameStartedAt);
         runtimeHost.writePerformanceStatus(scene);
@@ -5494,7 +5513,7 @@ gdjs.evtsExt__PsychLuaRuntime__Initialize.eventsList0 = function(runtimeScene, e
 {
 
 
-gdjs.evtsExt__PsychLuaRuntime__Initialize.userFunc0x7ffa0d0(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__PsychLuaRuntime__Initialize.userFunc0xb86cdd0(runtimeScene, eventsFunctionContext);
 
 }
 

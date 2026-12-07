@@ -9,9 +9,38 @@ gdjs.evtsExt__FNF__ReleaseGPUPrewarm = {};
 gdjs.evtsExt__FNF__ReleaseGPUPrewarm.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__FNF__ReleaseGPUPrewarm.userFunc0x3183c48 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__FNF__ReleaseGPUPrewarm.userFunc0x52ee400 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const game = runtimeScene.getGame();
+if(runtimeScene.getName()==="Vs Gabs - Freeplay"){
+ const free="Vs Gabs - Freeplay",play="Vs Gabs - Gameplay",loader=game.getResourceLoader?.();
+ const audit=game._fnfTransitionAudit||(game._fnfTransitionAudit={menuRetained:0,menuReleased:0,menuRejected:0,timelineReleased:0,timelineBytes:0,timelineErrors:0});
+ if(loader&&!loader._fnfMenuRetention&&loader.sceneResourceLoadingQueue&&loader.objectResourceLoadingQueues&&typeof loader.unloadSceneResources==="function"){
+  const original=loader.unloadSceneResources;
+  let held=false;
+  loader.unloadSceneResources=function(request){
+   const from=request?.unloadedSceneName,to=request?.newSceneName;
+   const queue=this.sceneResourceLoadingQueue,entry=queue.loadingStates.get(free);
+
+   if(from===free&&to===play){
+    const oq=this.objectResourceLoadingQueues.get(free);
+    const activeObjects=oq&&(oq.loadingTaskQueue.length||oq.currentLoadingTaskIdentifier||[...oq.loadingStates.values()].some(x=>x.status!=="not-loaded"));
+    const smallStatic=entry?.resourceNames?.length>0&&entry.resourceNames.length<=16&&entry.resourceNames.every(n=>["image","audio","font","json"].includes(this.getResource(n)?.kind));
+    if(entry?.status==="ready"&&!activeObjects&&smallStatic){held=true;audit.menuRetained++;return;}
+    audit.menuRejected++;
+   }
+   const result=original.call(this,request);
+   if(from===free||to===free){held=false;}
+   else if(held&&from===play&&to!==play){
+    held=false;original.call(this,{unloadedSceneName:free,newSceneName:to});audit.menuReleased++;
+   }
+   return result;
+  };
+  loader._fnfMenuRetention=true;
+ }
+
+}
+
 const saved = game._fnfCompletedGPUPrewarm;
 if (saved) {
     game._fnfCompletedGPUPrewarm = null;
@@ -26,7 +55,7 @@ gdjs.evtsExt__FNF__ReleaseGPUPrewarm.eventsList0 = function(runtimeScene, events
 {
 
 
-gdjs.evtsExt__FNF__ReleaseGPUPrewarm.userFunc0x3183c48(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__FNF__ReleaseGPUPrewarm.userFunc0x52ee400(runtimeScene, eventsFunctionContext);
 
 }
 
