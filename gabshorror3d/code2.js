@@ -329,7 +329,7 @@ gdjs.sadCode.GDVsGabsVolumeLabelObjects4= [];
 gdjs.sadCode.GDVsGabsVolumeLabelObjects5= [];
 
 
-gdjs.sadCode.userFunc0x4682298 = function GDJSInlineCode(runtimeScene) {
+gdjs.sadCode.userFunc0x4276f88 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // Baked AO SAD scenes. Native N8AO restored whenever guard rejects, and Very Low remains OFF.
 if(!globalThis.GabsBakedAOQA){
@@ -1523,7 +1523,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Space");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139291876);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139216604);
 }
 }
 }
@@ -1548,7 +1548,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtsExt__SpriteMultitouchJoystick__IsButtonPressed.func(runtimeScene, 1, "A", null);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139293516);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139218244);
 }
 }
 }
@@ -1629,7 +1629,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Escape");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139300788);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139225516);
 }
 }
 if (isConditionTrue_0) {
@@ -2399,7 +2399,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(164549836);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(164474756);
 }
 }
 if (isConditionTrue_0) {
@@ -2530,7 +2530,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(164558148);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(164483076);
 }
 }
 }
@@ -2554,7 +2554,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(164559020);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(164483948);
 }
 }
 if (isConditionTrue_0) {
@@ -2598,7 +2598,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139358364);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139283092);
 }
 }
 if (isConditionTrue_0) {
@@ -2621,7 +2621,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139359548);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139284276);
 }
 }
 if (isConditionTrue_0) {
@@ -2643,7 +2643,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "h");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139360716);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139285444);
 }
 }
 if (isConditionTrue_0) {
@@ -2666,7 +2666,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139363812);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139288540);
 }
 }
 if (isConditionTrue_0) {
@@ -2691,7 +2691,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139364804);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139289532);
 }
 }
 if (isConditionTrue_0) {
@@ -2784,7 +2784,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "h");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139368844);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139293572);
 }
 }
 if (isConditionTrue_0) {
@@ -3297,7 +3297,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "e");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139393804);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139318532);
 }
 }
 }
@@ -3326,7 +3326,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtsExt__SpriteMultitouchJoystick__IsButtonPressed.func(runtimeScene, 1, "F", null);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139396028);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139320756);
 }
 }
 }
@@ -4418,7 +4418,7 @@ gdjs.sadCode.eventsList46(runtimeScene);} //End of subevents
 }
 
 
-};gdjs.sadCode.userFunc0x7319b00 = function GDJSInlineCode(runtimeScene) {
+};gdjs.sadCode.userFunc0x3fae648 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // EdgeDetect post-processing and scene cleanup.
 // The unused out-of-bounds array assignments in the exported EdgeDetect GLSL
@@ -4473,7 +4473,7 @@ gdjs.sadCode.eventsList48 = function(runtimeScene) {
 {
 
 
-gdjs.sadCode.userFunc0x7319b00(runtimeScene);
+gdjs.sadCode.userFunc0x3fae648(runtimeScene);
 
 }
 
@@ -4540,7 +4540,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.sadCode.userFunc0x5f57680 = function GDJSInlineCode(runtimeScene) {
+};gdjs.sadCode.userFunc0x472e0a8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // Gabs Horror 3D: graphics persistence and renderer-specific controls. Ultra is native.
 (function(s){
@@ -4643,7 +4643,7 @@ sr.onSceneUnloaded=function(...args){if(sr.render===wrapped)sr.render=old;sr.onS
 s.__gabsGraphicsRenderV1={metrics};
 })(runtimeScene);
 };
-gdjs.sadCode.userFunc0x16a3e58 = function GDJSInlineCode(runtimeScene) {
+gdjs.sadCode.userFunc0x73274f0 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // Automatic SMAA Fusion Exact (compatible composers only).
 if(!globalThis.GabsSMAA398){
@@ -4739,7 +4739,7 @@ gdjs.copyArray(runtimeScene.getObjects("MovementJoystick"), gdjs.sadCode.GDMovem
 {
 
 
-gdjs.sadCode.userFunc0x4682298(runtimeScene);
+gdjs.sadCode.userFunc0x4276f88(runtimeScene);
 
 }
 
@@ -4874,7 +4874,7 @@ gdjs.sadCode.eventsList49(runtimeScene);
 {
 
 
-gdjs.sadCode.userFunc0x5f57680(runtimeScene);
+gdjs.sadCode.userFunc0x472e0a8(runtimeScene);
 
 }
 
@@ -4882,7 +4882,7 @@ gdjs.sadCode.userFunc0x5f57680(runtimeScene);
 {
 
 
-gdjs.sadCode.userFunc0x16a3e58(runtimeScene);
+gdjs.sadCode.userFunc0x73274f0(runtimeScene);
 
 }
 

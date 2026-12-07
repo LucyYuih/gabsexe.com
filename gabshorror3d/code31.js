@@ -583,7 +583,7 @@ gdjs.PausaCode.GDVsGabsVolumeLabelObjects3= [];
 gdjs.PausaCode.GDVsGabsVolumeLabelObjects4= [];
 
 
-gdjs.PausaCode.userFunc0xb273490 = function GDJSInlineCode(runtimeScene) {
+gdjs.PausaCode.userFunc0x6ab45a0 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // Gabs Horror 3D: graphics persistence and renderer-specific controls. Ultra is native.
 (function(s){
@@ -9776,7 +9776,7 @@ gdjs.copyArray(runtimeScene.getObjects("GraficosVoltarTexto"), gdjs.PausaCode.GD
 }
 
 
-};gdjs.PausaCode.userFunc0x1402c58 = function GDJSInlineCode(runtimeScene) {
+};gdjs.PausaCode.userFunc0x1c54460 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // Gabs Horror 3D: graphics persistence and renderer-specific controls. Ultra is native.
 (function(s){
@@ -9884,7 +9884,7 @@ gdjs.PausaCode.eventsList8 = function(runtimeScene) {
 {
 
 
-gdjs.PausaCode.userFunc0xb273490(runtimeScene);
+gdjs.PausaCode.userFunc0x6ab45a0(runtimeScene);
 
 }
 
@@ -10540,7 +10540,7 @@ gdjs.PausaCode.eventsList7(runtimeScene);
 {
 
 
-gdjs.PausaCode.userFunc0x1402c58(runtimeScene);
+gdjs.PausaCode.userFunc0x1c54460(runtimeScene);
 
 }
 

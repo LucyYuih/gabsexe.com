@@ -9,7 +9,7 @@ gdjs.evtsExt__VsGabsGamepads__StickAngle = {};
 gdjs.evtsExt__VsGabsGamepads__StickAngle.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__VsGabsGamepads__StickAngle.userFunc0xa3e1748 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__VsGabsGamepads__StickAngle.userFunc0xb0df400 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 /** @type {Gamepad[]} */
 const gamepads = navigator.getGamepads ? navigator.getGamepads() : (navigator.webkitGetGamepads ? navigator.webkitGetGamepads() : []);
@@ -51,7 +51,7 @@ gdjs.evtsExt__VsGabsGamepads__StickAngle.eventsList0 = function(runtimeScene, ev
 {
 
 
-gdjs.evtsExt__VsGabsGamepads__StickAngle.userFunc0xa3e1748(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__VsGabsGamepads__StickAngle.userFunc0xb0df400(runtimeScene, eventsFunctionContext);
 
 }
 

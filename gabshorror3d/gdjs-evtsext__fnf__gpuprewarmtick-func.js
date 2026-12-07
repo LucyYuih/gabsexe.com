@@ -9,7 +9,7 @@ gdjs.evtsExt__FNF__GPUPrewarmTick = {};
 gdjs.evtsExt__FNF__GPUPrewarmTick.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__FNF__GPUPrewarmTick.userFunc0x47b5ae0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__FNF__GPUPrewarmTick.userFunc0x138f3c8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 try {
 /* FNF GPU prewarm v2d-r2: all chart textures warm before music; release after last use; unique texture identities, bounded uploads and real actor render warmup
@@ -859,7 +859,7 @@ gdjs.evtsExt__FNF__GPUPrewarmTick.eventsList0 = function(runtimeScene, eventsFun
 {
 
 
-gdjs.evtsExt__FNF__GPUPrewarmTick.userFunc0x47b5ae0(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__FNF__GPUPrewarmTick.userFunc0x138f3c8(runtimeScene, eventsFunctionContext);
 
 }
 

@@ -9,7 +9,7 @@ gdjs.evtsExt__VsGabsGamepads__onFirstSceneLoaded = {};
 gdjs.evtsExt__VsGabsGamepads__onFirstSceneLoaded.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__VsGabsGamepads__onFirstSceneLoaded.userFunc0x65da0a0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__VsGabsGamepads__onFirstSceneLoaded.userFunc0xa28ca30 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 //Define an new private object javascript for the gamepad extension
 gdjs._vsGabsExtensionController = {
@@ -142,7 +142,7 @@ let isConditionTrue_0 = false;
 {
 
 
-gdjs.evtsExt__VsGabsGamepads__onFirstSceneLoaded.userFunc0x65da0a0(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__VsGabsGamepads__onFirstSceneLoaded.userFunc0xa28ca30(runtimeScene, eventsFunctionContext);
 
 }
 

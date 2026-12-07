@@ -9,7 +9,7 @@ gdjs.evtsExt__VsGabsGamepads__LastButtonID = {};
 gdjs.evtsExt__VsGabsGamepads__LastButtonID.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__VsGabsGamepads__LastButtonID.userFunc0xad95c80 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__VsGabsGamepads__LastButtonID.userFunc0x110f6f0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 //Get function parameter
 const playerId = eventsFunctionContext.getArgument("player_ID") - 1;
@@ -28,7 +28,7 @@ gdjs.evtsExt__VsGabsGamepads__LastButtonID.eventsList0 = function(runtimeScene, 
 {
 
 
-gdjs.evtsExt__VsGabsGamepads__LastButtonID.userFunc0xad95c80(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__VsGabsGamepads__LastButtonID.userFunc0x110f6f0(runtimeScene, eventsFunctionContext);
 
 }
 

@@ -9,7 +9,7 @@ gdjs.evtsExt__FNF__MonochromeVisualTick = {};
 gdjs.evtsExt__FNF__MonochromeVisualTick.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__FNF__MonochromeVisualTick.userFunc0x9f8060 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__FNF__MonochromeVisualTick.userFunc0x6516ae8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 // Monochrome-only fast path: immutable source commands are constructed once per scene.
 {
@@ -1496,7 +1496,7 @@ gdjs.evtsExt__FNF__MonochromeVisualTick.eventsList0 = function(runtimeScene, eve
 {
 
 
-gdjs.evtsExt__FNF__MonochromeVisualTick.userFunc0x9f8060(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__FNF__MonochromeVisualTick.userFunc0x6516ae8(runtimeScene, eventsFunctionContext);
 
 }
 

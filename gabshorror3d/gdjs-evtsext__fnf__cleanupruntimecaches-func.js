@@ -9,7 +9,7 @@ gdjs.evtsExt__FNF__CleanupRuntimeCaches = {};
 gdjs.evtsExt__FNF__CleanupRuntimeCaches.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__FNF__CleanupRuntimeCaches.userFunc0xa6605f8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__FNF__CleanupRuntimeCaches.userFunc0xb3f77b8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 if(runtimeScene._monoVisual){runtimeScene._monoVisual.destroy();runtimeScene._monoVisual=null;}
 if(runtimeScene._monoTyping)runtimeScene._monoTyping.destroy();
@@ -95,7 +95,7 @@ gdjs.evtsExt__FNF__CleanupRuntimeCaches.eventsList0 = function(runtimeScene, eve
 {
 
 
-gdjs.evtsExt__FNF__CleanupRuntimeCaches.userFunc0xa6605f8(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__FNF__CleanupRuntimeCaches.userFunc0xb3f77b8(runtimeScene, eventsFunctionContext);
 
 }
 

@@ -9,7 +9,7 @@ gdjs.evtsExt__FNF__MonochromeTypingTick = {};
 gdjs.evtsExt__FNF__MonochromeTypingTick.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__FNF__MonochromeTypingTick.userFunc0xfb10e8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__FNF__MonochromeTypingTick.userFunc0x49d7098 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 if(runtimeScene.getGame().getVariables().get("SongName").getAsString().toLowerCase()!=="monochrome")return;
 if(runtimeScene._monoTypingTickCached)return runtimeScene._monoTypingTickCached();
@@ -109,24 +109,57 @@ if(!ui){
  const touch=typeof navigator!=="undefined"&&(/Android|iPhone|iPad|Mobile/i.test(navigator.userAgent||"")||navigator.maxTouchPoints>0);
  const input=touch?document.createElement("input"):null;
  ui.nativeInput=input;ui.imeActive=false;
+ const androidIme=touch;
+ ui.androidIme=androidIme;ui.imeBlockUntil=0;
+ const acceptIme=()=>!ui.dead&&ui.imeActive&&state.status==="active"&&!gv.get("Pause").getAsBoolean()&&gv.get("Modifiers").getChild(2).getAsString()!=="Botplay";
+ let imeSeen="",imeBase="",imeComposing=false;
+ const resetIme=()=>{imeSeen="";imeBase="";imeComposing=false;if(input)input.value="";};
+ const feedIme=val=>{
+  val=String(val||"");
+  if(!acceptIme()){imeSeen=val;return;}
+  // IME composition is a cumulative preview. Consume only newly appended characters.
+  let i=0;while(i<imeSeen.length&&i<val.length&&imeSeen[i]===val[i])i++;
+  if(i===imeSeen.length||val.length>imeSeen.length){
+   const added=val.slice(Math.max(i,imeSeen.length));
+   for(const ch of added.toLowerCase())if(/[a-z]/.test(ch))pending.push(ch);
+  }
+  imeSeen=val;
+ };
+ ui.resetIme=resetIme;
  if(input){
   input.type="text";input.inputMode="text";input.autocomplete="off";input.autocapitalize="none";input.spellcheck=false;input.setAttribute("autocorrect","off");input.setAttribute("enterkeyhint","done");input.setAttribute("aria-label","Unown");
   Object.assign(input.style,{position:"fixed",left:"1px",top:"1px",width:"1px",height:"1px",opacity:"0",padding:"0",border:"0",fontSize:"16px",pointerEvents:"none",zIndex:"-1"});document.body.appendChild(input);
   const flush=()=>{const val=input.value;input.value="";if(ui.dead||!ui.imeActive||state.status!=="active"||gv.get("Pause").getAsBoolean())return;for(const ch of val.toLowerCase())if(/[a-z]/.test(ch))pending.push(ch);};
-  input.addEventListener("input",e=>{if(!e.isComposing)flush();});input.addEventListener("compositionend",flush);
+  if(androidIme){
+   input.addEventListener("compositionstart",()=>{imeComposing=true;imeBase=input.value.slice(0,input.selectionStart??input.value.length);});
+   input.addEventListener("compositionupdate",e=>{if(imeComposing&&typeof e.data==="string")feedIme(imeBase+e.data);});
+   input.addEventListener("input",()=>feedIme(input.value));
+   input.addEventListener("compositionend",e=>{if(imeComposing&&typeof e.data==="string")feedIme(imeBase+e.data);imeComposing=false;});
+  }else{input.addEventListener("input",e=>{if(!e.isComposing)flush();});input.addEventListener("compositionend",flush);}
  }
  ui.nativeKeyboard=show=>{if(typeof window.cordova?.exec!=="function"||!/Android/i.test(navigator.userAgent||""))return;window.cordova.exec(()=>{},()=>{},"GabsUnownKeyboard",show?"show":"hide",[]);};
- ui.focusIme=gesture=>{if(!input)return;if(gesture&&document.activeElement===input)input.blur();try{input.focus({preventScroll:true});}catch(_){input.focus();}ui.nativeKeyboard(true);};
- ui.setIme=active=>{if(!input||active===ui.imeActive)return;ui.imeActive=active;input.value="";if(active)ui.focusIme(false);else{input.blur();ui.nativeKeyboard(false);}};
- ui.onPointer=e=>{if(!input||!ui.imeActive||ui.dead||state.status!=="active")return;ui.focusIme(true);};
+ ui.focusIme=gesture=>{if(!input)return;if(gesture&&!androidIme&&document.activeElement===input)input.blur();try{input.focus({preventScroll:true});}catch(_){input.focus();}ui.nativeKeyboard(true);};
+ ui.setIme=active=>{if(!input||active===ui.imeActive)return;ui.imeActive=active;if(androidIme){resetIme();game.getInputManager().clearAllPressedKeys();if(active)ui.imeBlockUntil=Infinity;else ui.imeBlockUntil=performance.now()+900;}else input.value="";if(active)ui.focusIme(false);else{input.blur();ui.nativeKeyboard(false);}};
+ ui.onPointer=e=>{if(!input||!ui.imeActive||ui.dead||state.status!=="active")return;if(!androidIme||document.activeElement!==input)ui.focusIme(true);};
  window.addEventListener("pointerdown",ui.onPointer,true);
+ // Capture before document/game key handlers, but preserve the browser's default IME insertion.
+ ui.androidKeyBlocked=()=>androidIme&&(ui.imeActive||performance.now()<ui.imeBlockUntil);
+ ui.onKeyUp=e=>{if(ui.androidKeyBlocked())e.stopImmediatePropagation();};
+ window.addEventListener("keyup",ui.onKeyUp,true);
  ui.onKeyDown=e=>{
+  if(ui.androidKeyBlocked()){
+   e.stopImmediatePropagation();
+   if(!ui.imeActive||!acceptIme())return;
+   // Physical keys directed at the DOM input are delivered by input/composition events.
+   if(e.target!==input&&document.activeElement!==input&&!e.repeat&&!e.isComposing&&/^[a-z]$/i.test(e.key||""))pending.push(e.key.toLowerCase());
+   return;
+  }
   if(ui.dead||e.target===ui.nativeInput||e.repeat||state.status!=="active"||gv.get("Pause").getAsBoolean()||gv.get("Modifiers").getChild(2).getAsString()==="Botplay")return;
   const ch=String(e.key||"").toLowerCase();if(ch&&ch!=="escape")pending.push(ch);
  };
  window.addEventListener("keydown",ui.onKeyDown,true);
 
- const destroy=ui.destroy;ui.destroy=()=>{window.removeEventListener("pointerdown",ui.onPointer,true);window.removeEventListener("keydown",ui.onKeyDown,true);ui.setIme(false);ui.nativeInput?.remove();destroy();};
+ const destroy=ui.destroy;ui.destroy=()=>{window.removeEventListener("pointerdown",ui.onPointer,true);window.removeEventListener("keydown",ui.onKeyDown,true);window.removeEventListener("keyup",ui.onKeyUp,true);ui.setIme(false);ui.nativeInput?.remove();destroy();};
 }
 if(scene._monoPrepareOnly)return;
  ui.root.position.x=gv.get("MobileLayout").getAsBoolean()?game.getGameResolutionWidth()/2-960:0; // Preserve centered design-space typing UI independently of native receptor camera.
@@ -220,7 +253,7 @@ gdjs.evtsExt__FNF__MonochromeTypingTick.eventsList0 = function(runtimeScene, eve
 {
 
 
-gdjs.evtsExt__FNF__MonochromeTypingTick.userFunc0xfb10e8(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__FNF__MonochromeTypingTick.userFunc0x49d7098(runtimeScene, eventsFunctionContext);
 
 }
 

@@ -9,7 +9,7 @@ gdjs.evtsExt__VsGabsGamepads__A_Change_Vibration_Magnitude = {};
 gdjs.evtsExt__VsGabsGamepads__A_Change_Vibration_Magnitude.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__VsGabsGamepads__A_Change_Vibration_Magnitude.userFunc0x29a4f48 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__VsGabsGamepads__A_Change_Vibration_Magnitude.userFunc0xa28ca30 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 /** @type {Gamepad[]} */
 //Vibration work only on game in browser.
@@ -60,7 +60,7 @@ gdjs.evtsExt__VsGabsGamepads__A_Change_Vibration_Magnitude.eventsList0 = functio
 {
 
 
-gdjs.evtsExt__VsGabsGamepads__A_Change_Vibration_Magnitude.userFunc0x29a4f48(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__VsGabsGamepads__A_Change_Vibration_Magnitude.userFunc0xa28ca30(runtimeScene, eventsFunctionContext);
 
 }
 

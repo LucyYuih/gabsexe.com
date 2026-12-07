@@ -9,7 +9,7 @@ gdjs.evtsExt__VsGabsGamepads__StickForceY = {};
 gdjs.evtsExt__VsGabsGamepads__StickForceY.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__VsGabsGamepads__StickForceY.userFunc0xad95c80 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__VsGabsGamepads__StickForceY.userFunc0x21c5908 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 /** @type {Gamepad[]} */
 const gamepads = navigator.getGamepads ? navigator.getGamepads() : (navigator.webkitGetGamepads ? navigator.webkitGetGamepads() : []);
@@ -40,7 +40,7 @@ gdjs.evtsExt__VsGabsGamepads__StickForceY.eventsList0 = function(runtimeScene, e
 {
 
 
-gdjs.evtsExt__VsGabsGamepads__StickForceY.userFunc0xad95c80(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__VsGabsGamepads__StickForceY.userFunc0x21c5908(runtimeScene, eventsFunctionContext);
 
 }
 

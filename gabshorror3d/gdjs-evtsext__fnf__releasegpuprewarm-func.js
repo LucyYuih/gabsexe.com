@@ -9,7 +9,7 @@ gdjs.evtsExt__FNF__ReleaseGPUPrewarm = {};
 gdjs.evtsExt__FNF__ReleaseGPUPrewarm.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__FNF__ReleaseGPUPrewarm.userFunc0x52ee400 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__FNF__ReleaseGPUPrewarm.userFunc0x49b1070 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const game = runtimeScene.getGame();
 if(runtimeScene.getName()==="Vs Gabs - Freeplay"){
@@ -55,7 +55,7 @@ gdjs.evtsExt__FNF__ReleaseGPUPrewarm.eventsList0 = function(runtimeScene, events
 {
 
 
-gdjs.evtsExt__FNF__ReleaseGPUPrewarm.userFunc0x52ee400(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__FNF__ReleaseGPUPrewarm.userFunc0x49b1070(runtimeScene, eventsFunctionContext);
 
 }
 

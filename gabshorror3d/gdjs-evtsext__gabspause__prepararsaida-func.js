@@ -9,7 +9,7 @@ gdjs.evtsExt__GabsPause__PrepararSaida = {};
 gdjs.evtsExt__GabsPause__PrepararSaida.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__GabsPause__PrepararSaida.userFunc0xb8a7630 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__GabsPause__PrepararSaida.userFunc0xb888e58 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const game = runtimeScene.getGame();
 const backdrop = runtimeScene.__gabsPauseBackdrop;
@@ -28,7 +28,7 @@ gdjs.evtsExt__GabsPause__PrepararSaida.eventsList0 = function(runtimeScene, even
 {
 
 
-gdjs.evtsExt__GabsPause__PrepararSaida.userFunc0xb8a7630(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__GabsPause__PrepararSaida.userFunc0xb888e58(runtimeScene, eventsFunctionContext);
 
 }
 

@@ -9,7 +9,7 @@ gdjs.evtsExt__VsGabsGamepads__AxisValue = {};
 gdjs.evtsExt__VsGabsGamepads__AxisValue.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__VsGabsGamepads__AxisValue.userFunc0x3e1d7f0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__VsGabsGamepads__AxisValue.userFunc0xb0df400 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 /** @type {Gamepad[]} */
 const gamepads = navigator.getGamepads ? navigator.getGamepads() : (navigator.webkitGetGamepads ? navigator.webkitGetGamepads() : []);
@@ -126,7 +126,7 @@ gdjs.evtsExt__VsGabsGamepads__AxisValue.eventsList0 = function(runtimeScene, eve
 {
 
 
-gdjs.evtsExt__VsGabsGamepads__AxisValue.userFunc0x3e1d7f0(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__VsGabsGamepads__AxisValue.userFunc0xb0df400(runtimeScene, eventsFunctionContext);
 
 }
 

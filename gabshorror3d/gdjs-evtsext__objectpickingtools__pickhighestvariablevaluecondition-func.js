@@ -11,7 +11,7 @@ gdjs.evtsExt__ObjectPickingTools__PickHighestVariableValueCondition.GDObjectObje
 gdjs.evtsExt__ObjectPickingTools__PickHighestVariableValueCondition.GDObjectObjects2= [];
 
 
-gdjs.evtsExt__ObjectPickingTools__PickHighestVariableValueCondition.userFunc0xb837450 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__ObjectPickingTools__PickHighestVariableValueCondition.userFunc0xb811d70 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 // Create an empty array to hold the objects with the highest variable value
 let highestValueObjects = [];
@@ -54,7 +54,7 @@ gdjs.evtsExt__ObjectPickingTools__PickHighestVariableValueCondition.eventsList0 
 {
 
 
-gdjs.evtsExt__ObjectPickingTools__PickHighestVariableValueCondition.userFunc0xb837450(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__ObjectPickingTools__PickHighestVariableValueCondition.userFunc0xb811d70(runtimeScene, eventsFunctionContext);
 
 }
 
