@@ -9,7 +9,7 @@ gdjs.evtsExt__ArrayTools__GlobalMax = {};
 gdjs.evtsExt__ArrayTools__GlobalMax.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__ArrayTools__GlobalMax.userFunc0xb72b9f8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__ArrayTools__GlobalMax.userFunc0xb86e838 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 /** @type {gdjs.Variable[]} */
 const internalArray = eventsFunctionContext.getArgument("Array").getAllChildrenArray();
@@ -40,7 +40,7 @@ gdjs.evtsExt__ArrayTools__GlobalMax.eventsList0 = function(runtimeScene, eventsF
 {
 
 
-gdjs.evtsExt__ArrayTools__GlobalMax.userFunc0xb72b9f8(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__ArrayTools__GlobalMax.userFunc0xb86e838(runtimeScene, eventsFunctionContext);
 
 }
 

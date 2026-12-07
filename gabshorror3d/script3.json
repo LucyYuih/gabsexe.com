@@ -1,0 +1,43 @@
+function onCreate()
+ makeLuaSprite('endlessBlack','endless/black',0,0)
+ scaleObject('endlessBlack',6,6)
+ setObjectCamera('endlessBlack','other')
+ addLuaSprite('endlessBlack',true)
+ makeLuaSprite('endlessCircle','endless/CircleMajin',777,0)
+ setObjectCamera('endlessCircle','other')
+ addLuaSprite('endlessCircle',true)
+ makeLuaSprite('endlessTitle','endless/TextMajin',-1200,0)
+ setObjectCamera('endlessTitle','other')
+ addLuaSprite('endlessTitle',true)
+ for _,n in ipairs({'three','two','one','gofun'}) do
+  makeLuaSprite('endless_'..n,'endless/'..n,260,60)
+  setScrollFactor('endless_'..n,0,0)
+  setProperty('endless_'..n..'.alpha',0)
+  addLuaSprite('endless_'..n,true)
+ end
+ runTimer('endlessIntroMove',0.6)
+ runTimer('endlessIntroFade',1.9)
+end
+function onTimerCompleted(tag)
+ if tag=='endlessIntroMove' then
+  doTweenX('endlessCircleMove','endlessCircle',0,0.5,'linear')
+  doTweenX('endlessTitleMove','endlessTitle',0,0.5,'linear')
+ elseif tag=='endlessIntroFade' then
+  doTweenAlpha('endlessBlackFade','endlessBlack',0,1,'linear')
+  doTweenAlpha('endlessCircleFade','endlessCircle',0,1,'linear')
+  doTweenAlpha('endlessTitleFade','endlessTitle',0,1,'linear')
+ end
+end
+function onStepHit()
+ local tag=nil
+ local zoom=nil
+ if curStep==888 then tag='three';zoom=1.2;triggerEvent('Camera Follow Pos','690','820')
+ elseif curStep==891 then tag='two';zoom=1.5
+ elseif curStep==896 then tag='one';zoom=1.8
+ elseif curStep==899 then tag='gofun';zoom=0.9;triggerEvent('Camera Follow Pos','','') end
+ if tag then
+  doTweenZoom('endlessZoom','camGame',zoom,0.7,'cubeInOut')
+  setProperty('endless_'..tag..'.alpha',0.5)
+  doTweenAlpha('endlessCountFade','endless_'..tag,0,0.25,'cubeOut')
+ end
+end

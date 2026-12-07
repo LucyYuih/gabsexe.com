@@ -607,7 +607,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.iceageCode.userFunc0x20b6610 = function GDJSInlineCode(runtimeScene) {
+};gdjs.iceageCode.userFunc0x16de388 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // Gabs Horror 3D: graphics persistence and renderer-specific controls. Ultra is native.
 (function(s){
@@ -3825,7 +3825,7 @@ if (isConditionTrue_0) {
 {
 
 
-gdjs.iceageCode.userFunc0x20b6610(runtimeScene);
+gdjs.iceageCode.userFunc0x16de388(runtimeScene);
 
 }
 

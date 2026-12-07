@@ -9,7 +9,7 @@ gdjs.evtsExt__FNF__GPUPrewarmTick = {};
 gdjs.evtsExt__FNF__GPUPrewarmTick.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__FNF__GPUPrewarmTick.userFunc0x138f3c8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__FNF__GPUPrewarmTick.userFunc0x1eb1818 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 try {
 /* FNF GPU prewarm v2d-r2: all chart textures warm before music; release after last use; unique texture identities, bounded uploads and real actor render warmup
@@ -353,12 +353,13 @@ try {
         }
         let selected = false;
         if(panel){
-          for(const name of [definition.texture,"PurpleLongNote.png","BlueLongNote.png","GreenLongNote.png","RedLongNote.png",...(songKey==="termination"?["QT_HURT_OG_LONG_PANEL.png"]:[]),...(songKey==="mydoll"?["purple","blue","green","red"].map(n=>"mods/VsGabs/Images/mydoll/native_skin/hold_"+n+".png"):[])])addNativeResource(name,true);
+          for(const name of [definition.texture,"PurpleLongNote.png","BlueLongNote.png","GreenLongNote.png","RedLongNote.png",...(songKey==="termination"?["QT_HURT_OG_LONG_PANEL.png"]:[]),...(songKey==="endless"?["purple","blue","green","red"].map(n=>"mods/VsGabs/Images/endless/native_skin/hold_"+n+".png"):[]),...(songKey==="mydoll"?["purple","blue","green","red"].map(n=>"mods/VsGabs/Images/mydoll/native_skin/hold_"+n+".png"):[])])addNativeResource(name,true);
           nativeStats.selectedTypes.push(type);
           continue;
         }
         const isHealthIcon = type === "BFIcon" || type === "OppIcon";
         for (const animation of definition.animations || []) {
+          if (String(animation.name || "").startsWith("Endless") && songKey!=="endless") continue;
           if (String(animation.name || "").startsWith("MyDoll") && songKey!=="mydoll") continue;
           // Native gameplay animations are not character death animations. In particular close and losing health icons must be warmed.
           if (type === "NotesSplash" && String(animation.name || "").startsWith("MonoSplash") && songKey !== "monochrome") continue;
@@ -859,7 +860,7 @@ gdjs.evtsExt__FNF__GPUPrewarmTick.eventsList0 = function(runtimeScene, eventsFun
 {
 
 
-gdjs.evtsExt__FNF__GPUPrewarmTick.userFunc0x138f3c8(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__FNF__GPUPrewarmTick.userFunc0x1eb1818(runtimeScene, eventsFunctionContext);
 
 }
 

@@ -351,7 +351,7 @@ gdjs.sad9Code.GDVsGabsVolumeLabelObjects5= [];
 gdjs.sad9Code.GDVsGabsVolumeLabelObjects6= [];
 
 
-gdjs.sad9Code.userFunc0x5229858 = function GDJSInlineCode(runtimeScene) {
+gdjs.sad9Code.userFunc0x6c31278 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // Baked AO SAD scenes. Native N8AO restored whenever guard rejects, and Very Low remains OFF.
 if(!globalThis.GabsBakedAOQA){
@@ -1276,14 +1276,14 @@ let isConditionTrue_0 = false;
 }
 
 
-};gdjs.sad9Code.asyncCallback139572772 = function (runtimeScene, asyncObjectsList) {
+};gdjs.sad9Code.asyncCallback140759364 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.sad9Code.localVariables);
 
 { //Subevents
 gdjs.sad9Code.eventsList11(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.sad9Code.localVariables.length = 0;
 }
-gdjs.sad9Code.idToCallbackMap.set(139572772, gdjs.sad9Code.asyncCallback139572772);
+gdjs.sad9Code.idToCallbackMap.set(140759364, gdjs.sad9Code.asyncCallback140759364);
 gdjs.sad9Code.eventsList12 = function(runtimeScene) {
 
 {
@@ -1293,7 +1293,7 @@ gdjs.sad9Code.eventsList12 = function(runtimeScene) {
 {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.sad9Code.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(35), (runtimeScene) => (gdjs.sad9Code.asyncCallback139572772(runtimeScene, asyncObjectsList)), 139572772, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(35), (runtimeScene) => (gdjs.sad9Code.asyncCallback140759364(runtimeScene, asyncObjectsList)), 140759364, asyncObjectsList);
 }
 }
 
@@ -1598,7 +1598,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Space");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139594380);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(140780972);
 }
 }
 }
@@ -1623,7 +1623,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtsExt__SpriteMultitouchJoystick__IsButtonPressed.func(runtimeScene, 1, "A", null);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139596020);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(140782612);
 }
 }
 }
@@ -1704,7 +1704,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Escape");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139603292);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(140789884);
 }
 }
 if (isConditionTrue_0) {
@@ -2474,7 +2474,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(164474756);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(165695324);
 }
 }
 if (isConditionTrue_0) {
@@ -2605,7 +2605,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(164483076);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(165703716);
 }
 }
 }
@@ -2629,7 +2629,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(164483948);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(165704292);
 }
 }
 if (isConditionTrue_0) {
@@ -2673,7 +2673,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139661764);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(140848356);
 }
 }
 if (isConditionTrue_0) {
@@ -2696,7 +2696,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139662948);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(140849540);
 }
 }
 if (isConditionTrue_0) {
@@ -2718,7 +2718,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "h");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139664116);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(140850708);
 }
 }
 if (isConditionTrue_0) {
@@ -2741,7 +2741,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139667212);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(140853804);
 }
 }
 if (isConditionTrue_0) {
@@ -2766,7 +2766,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139668204);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(140854796);
 }
 }
 if (isConditionTrue_0) {
@@ -2859,7 +2859,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "h");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(139672244);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(140858836);
 }
 }
 if (isConditionTrue_0) {
@@ -3303,7 +3303,7 @@ if (isConditionTrue_0) {
 
 };gdjs.sad9Code.eventsList30 = function(runtimeScene) {
 
-};gdjs.sad9Code.userFunc0x23fc1f0 = function GDJSInlineCode(runtimeScene) {
+};gdjs.sad9Code.userFunc0x1d004f0 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // EdgeDetect post-processing and scene cleanup.
 // The unused out-of-bounds array assignments in the exported EdgeDetect GLSL
@@ -3358,7 +3358,7 @@ gdjs.sad9Code.eventsList31 = function(runtimeScene) {
 {
 
 
-gdjs.sad9Code.userFunc0x23fc1f0(runtimeScene);
+gdjs.sad9Code.userFunc0x1d004f0(runtimeScene);
 
 }
 
@@ -3425,7 +3425,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.sad9Code.userFunc0x23fc670 = function GDJSInlineCode(runtimeScene) {
+};gdjs.sad9Code.userFunc0xa2eed50 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // Gabs Horror 3D: graphics persistence and renderer-specific controls. Ultra is native.
 (function(s){
@@ -3528,7 +3528,7 @@ sr.onSceneUnloaded=function(...args){if(sr.render===wrapped)sr.render=old;sr.onS
 s.__gabsGraphicsRenderV1={metrics};
 })(runtimeScene);
 };
-gdjs.sad9Code.userFunc0x1b7fdb0 = function GDJSInlineCode(runtimeScene) {
+gdjs.sad9Code.userFunc0xa7e01b8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // Automatic SMAA Fusion Exact (compatible composers only).
 if(!globalThis.GabsSMAA398){
@@ -3624,7 +3624,7 @@ gdjs.copyArray(runtimeScene.getObjects("MovementJoystick"), gdjs.sad9Code.GDMove
 {
 
 
-gdjs.sad9Code.userFunc0x5229858(runtimeScene);
+gdjs.sad9Code.userFunc0x6c31278(runtimeScene);
 
 }
 
@@ -3745,7 +3745,7 @@ gdjs.sad9Code.eventsList32(runtimeScene);
 {
 
 
-gdjs.sad9Code.userFunc0x23fc670(runtimeScene);
+gdjs.sad9Code.userFunc0xa2eed50(runtimeScene);
 
 }
 
@@ -3753,7 +3753,7 @@ gdjs.sad9Code.userFunc0x23fc670(runtimeScene);
 {
 
 
-gdjs.sad9Code.userFunc0x1b7fdb0(runtimeScene);
+gdjs.sad9Code.userFunc0xa7e01b8(runtimeScene);
 
 }
 

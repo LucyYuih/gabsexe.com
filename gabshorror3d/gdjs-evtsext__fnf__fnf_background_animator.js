@@ -73,7 +73,7 @@ gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.Loa
 gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.LoadStageContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.LoadStageContext.userFunc0xb409850 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.LoadStageContext.userFunc0xb571ab8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const objList = eventsFunctionContext.getObjects("Object");
 if (objList.length === 0) return;
@@ -544,7 +544,7 @@ gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.Loa
 {
 
 
-gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.LoadStageContext.userFunc0xb409850(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.LoadStageContext.userFunc0xb571ab8(runtimeScene, eventsFunctionContext);
 
 }
 
@@ -632,7 +632,7 @@ gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.doS
 gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.doStepPreEventsContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.doStepPreEventsContext.userFunc0xb4048f8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.doStepPreEventsContext.userFunc0xb572640 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const obj = eventsFunctionContext.getObjects("Object")[0];
 if (!obj || obj._stageBaseX === undefined) return;
@@ -758,7 +758,7 @@ gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.doS
 {
 
 
-gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.doStepPreEventsContext.userFunc0xb4048f8(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.doStepPreEventsContext.userFunc0xb572640(runtimeScene, eventsFunctionContext);
 
 }
 

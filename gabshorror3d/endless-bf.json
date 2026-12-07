@@ -1,0 +1,2360 @@
+{
+    "animations": [
+        {
+            "offsets": [
+                -5,
+                0
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "idle",
+            "indices": [],
+            "name": "BF idle dance",
+            "frames": [
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -1,
+                    "frameY": -20,
+                    "frameWidth": 411,
+                    "frameHeight": 412
+                },
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -1,
+                    "frameY": -20,
+                    "frameWidth": 411,
+                    "frameHeight": 412
+                },
+                {
+                    "file": "idle_0001.png",
+                    "frameY": -19,
+                    "frameWidth": 411,
+                    "frameHeight": 412
+                },
+                {
+                    "file": "idle_0001.png",
+                    "frameY": -19,
+                    "frameWidth": 411,
+                    "frameHeight": 412
+                },
+                {
+                    "file": "idle_0002.png",
+                    "frameX": -3,
+                    "frameY": -14,
+                    "frameWidth": 411,
+                    "frameHeight": 412
+                },
+                {
+                    "file": "idle_0002.png",
+                    "frameX": -3,
+                    "frameY": -14,
+                    "frameWidth": 411,
+                    "frameHeight": 412
+                },
+                {
+                    "file": "idle_0003.png",
+                    "frameX": -1,
+                    "frameY": -1,
+                    "frameWidth": 411,
+                    "frameHeight": 412
+                },
+                {
+                    "file": "idle_0003.png",
+                    "frameX": -1,
+                    "frameY": -1,
+                    "frameWidth": 411,
+                    "frameHeight": 412
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -2,
+                    "frameWidth": 411,
+                    "frameHeight": 412
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -2,
+                    "frameWidth": 411,
+                    "frameHeight": 412
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -2,
+                    "frameWidth": 411,
+                    "frameHeight": 412
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -2,
+                    "frameWidth": 411,
+                    "frameHeight": 412
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -2,
+                    "frameWidth": 411,
+                    "frameHeight": 412
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -2,
+                    "frameWidth": 411,
+                    "frameHeight": 412
+                }
+            ]
+        },
+        {
+            "offsets": [
+                -29,
+                27
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singUP",
+            "indices": [],
+            "name": "BF NOTE UP0",
+            "frames": [
+                {
+                    "file": "singUP_0000.png",
+                    "frameX": -5,
+                    "frameWidth": 376,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUP_0000.png",
+                    "frameX": -5,
+                    "frameWidth": 376,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameY": -5,
+                    "frameWidth": 376,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameY": -5,
+                    "frameWidth": 376,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameY": -5,
+                    "frameWidth": 376,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameY": -5,
+                    "frameWidth": 376,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameY": -5,
+                    "frameWidth": 376,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameY": -5,
+                    "frameWidth": 376,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameY": -5,
+                    "frameWidth": 376,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameY": -5,
+                    "frameWidth": 376,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameY": -5,
+                    "frameWidth": 376,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameY": -5,
+                    "frameWidth": 376,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameY": -5,
+                    "frameWidth": 376,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameY": -5,
+                    "frameWidth": 376,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameY": -5,
+                    "frameWidth": 376,
+                    "frameHeight": 446
+                }
+            ]
+        },
+        {
+            "offsets": [
+                -38,
+                -7
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singRIGHT",
+            "indices": [],
+            "name": "BF NOTE RIGHT0",
+            "frames": [
+                {
+                    "file": "singRIGHT_0000.png",
+                    "frameX": -1,
+                    "frameY": -2,
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0000.png",
+                    "frameX": -1,
+                    "frameY": -2,
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                }
+            ]
+        },
+        {
+            "offsets": [
+                12,
+                -6
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singLEFT",
+            "indices": [],
+            "name": "BF NOTE LEFT0",
+            "frames": [
+                {
+                    "file": "singLEFT_0000.png",
+                    "frameWidth": 385,
+                    "frameHeight": 406
+                },
+                {
+                    "file": "singLEFT_0000.png",
+                    "frameWidth": 385,
+                    "frameHeight": 406
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": -11,
+                    "frameY": -2,
+                    "frameWidth": 385,
+                    "frameHeight": 406
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": -11,
+                    "frameY": -2,
+                    "frameWidth": 385,
+                    "frameHeight": 406
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": -11,
+                    "frameY": -2,
+                    "frameWidth": 385,
+                    "frameHeight": 406
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": -11,
+                    "frameY": -2,
+                    "frameWidth": 385,
+                    "frameHeight": 406
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": -11,
+                    "frameY": -2,
+                    "frameWidth": 385,
+                    "frameHeight": 406
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": -11,
+                    "frameY": -2,
+                    "frameWidth": 385,
+                    "frameHeight": 406
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": -11,
+                    "frameY": -2,
+                    "frameWidth": 385,
+                    "frameHeight": 406
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": -11,
+                    "frameY": -2,
+                    "frameWidth": 385,
+                    "frameHeight": 406
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": -11,
+                    "frameY": -2,
+                    "frameWidth": 385,
+                    "frameHeight": 406
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": -11,
+                    "frameY": -2,
+                    "frameWidth": 385,
+                    "frameHeight": 406
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": -11,
+                    "frameY": -2,
+                    "frameWidth": 385,
+                    "frameHeight": 406
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": -11,
+                    "frameY": -2,
+                    "frameWidth": 385,
+                    "frameHeight": 406
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": -11,
+                    "frameY": -2,
+                    "frameWidth": 385,
+                    "frameHeight": 406
+                }
+            ]
+        },
+        {
+            "offsets": [
+                -10,
+                -50
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singDOWN",
+            "indices": [],
+            "name": "BF NOTE DOWN0",
+            "frames": [
+                {
+                    "file": "singDOWN_0000.png",
+                    "frameX": -1,
+                    "frameY": -5,
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWN_0000.png",
+                    "frameX": -1,
+                    "frameY": -5,
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                }
+            ]
+        },
+        {
+            "offsets": [
+                -29,
+                27
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singUPmiss",
+            "indices": [],
+            "name": "BF NOTE UP MISS",
+            "frames": [
+                {
+                    "file": "singUP_0000.png",
+                    "frameX": -9,
+                    "frameWidth": 376,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUPmiss_0000.png",
+                    "frameY": -13,
+                    "frameWidth": 378,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUPmiss_0000.png",
+                    "frameY": -13,
+                    "frameWidth": 378,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUPmiss_0001.png",
+                    "frameX": -1,
+                    "frameY": -10,
+                    "frameWidth": 378,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUPmiss_0001.png",
+                    "frameX": -1,
+                    "frameY": -10,
+                    "frameWidth": 378,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUPmiss_0001.png",
+                    "frameX": -1,
+                    "frameY": -10,
+                    "frameWidth": 378,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUPmiss_0001.png",
+                    "frameX": -1,
+                    "frameY": -10,
+                    "frameWidth": 378,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUPmiss_0001.png",
+                    "frameX": -1,
+                    "frameY": -10,
+                    "frameWidth": 378,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUPmiss_0001.png",
+                    "frameX": -1,
+                    "frameY": -10,
+                    "frameWidth": 378,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUPmiss_0001.png",
+                    "frameX": -1,
+                    "frameY": -10,
+                    "frameWidth": 378,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUPmiss_0001.png",
+                    "frameX": -1,
+                    "frameY": -10,
+                    "frameWidth": 378,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUPmiss_0001.png",
+                    "frameX": -1,
+                    "frameY": -10,
+                    "frameWidth": 378,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUPmiss_0001.png",
+                    "frameX": -1,
+                    "frameY": -10,
+                    "frameWidth": 378,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUPmiss_0001.png",
+                    "frameX": -1,
+                    "frameY": -10,
+                    "frameWidth": 378,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUPmiss_0001.png",
+                    "frameX": -1,
+                    "frameY": -10,
+                    "frameWidth": 378,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUPmiss_0001.png",
+                    "frameX": -1,
+                    "frameY": -10,
+                    "frameWidth": 378,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUPmiss_0001.png",
+                    "frameX": -1,
+                    "frameY": -10,
+                    "frameWidth": 378,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUPmiss_0001.png",
+                    "frameX": -1,
+                    "frameY": -10,
+                    "frameWidth": 378,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUPmiss_0001.png",
+                    "frameX": -1,
+                    "frameY": -10,
+                    "frameWidth": 378,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUPmiss_0001.png",
+                    "frameX": -1,
+                    "frameY": -10,
+                    "frameWidth": 378,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUPmiss_0001.png",
+                    "frameX": -1,
+                    "frameY": -10,
+                    "frameWidth": 378,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUPmiss_0001.png",
+                    "frameX": -1,
+                    "frameY": -10,
+                    "frameWidth": 378,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUPmiss_0001.png",
+                    "frameX": -1,
+                    "frameY": -10,
+                    "frameWidth": 378,
+                    "frameHeight": 446
+                },
+                {
+                    "file": "singUPmiss_0001.png",
+                    "frameX": -1,
+                    "frameY": -10,
+                    "frameWidth": 378,
+                    "frameHeight": 446
+                }
+            ]
+        },
+        {
+            "offsets": [
+                -30,
+                21
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singRIGHTmiss",
+            "indices": [],
+            "name": "BF NOTE RIGHT MISS",
+            "frames": [
+                {
+                    "file": "singRIGHT_0000.png",
+                    "frameX": -7,
+                    "frameY": -30,
+                    "frameWidth": 409,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "singRIGHTmiss_0000.png",
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0000.png",
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png",
+                    "frameX": -1,
+                    "frameWidth": 415,
+                    "frameHeight": 435
+                }
+            ]
+        },
+        {
+            "offsets": [
+                12,
+                24
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singLEFTmiss",
+            "indices": [],
+            "name": "BF NOTE LEFT MISS",
+            "frames": [
+                {
+                    "file": "singLEFTmiss_0000.png",
+                    "frameY": -26,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0001.png",
+                    "frameX": -15,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0001.png",
+                    "frameX": -15,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                },
+                {
+                    "file": "singLEFTmiss_0002.png",
+                    "frameX": -13,
+                    "frameWidth": 384,
+                    "frameHeight": 432
+                }
+            ]
+        },
+        {
+            "offsets": [
+                -11,
+                -19
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singDOWNmiss",
+            "indices": [],
+            "name": "BF NOTE DOWN MISS",
+            "frames": [
+                {
+                    "file": "singDOWN_0000.png",
+                    "frameX": -1,
+                    "frameY": -35,
+                    "frameWidth": 375,
+                    "frameHeight": 362
+                },
+                {
+                    "file": "singDOWNmiss_0000.png",
+                    "frameX": -1,
+                    "frameWidth": 378,
+                    "frameHeight": 392
+                },
+                {
+                    "file": "singDOWNmiss_0000.png",
+                    "frameX": -1,
+                    "frameWidth": 378,
+                    "frameHeight": 392
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "frameY": -4,
+                    "frameWidth": 378,
+                    "frameHeight": 392
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "frameY": -4,
+                    "frameWidth": 378,
+                    "frameHeight": 392
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "frameY": -4,
+                    "frameWidth": 378,
+                    "frameHeight": 392
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "frameY": -4,
+                    "frameWidth": 378,
+                    "frameHeight": 392
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "frameY": -4,
+                    "frameWidth": 378,
+                    "frameHeight": 392
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "frameY": -4,
+                    "frameWidth": 378,
+                    "frameHeight": 392
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "frameY": -4,
+                    "frameWidth": 378,
+                    "frameHeight": 392
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "frameY": -4,
+                    "frameWidth": 378,
+                    "frameHeight": 392
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "frameY": -4,
+                    "frameWidth": 378,
+                    "frameHeight": 392
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "frameY": -4,
+                    "frameWidth": 378,
+                    "frameHeight": 392
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "frameY": -4,
+                    "frameWidth": 378,
+                    "frameHeight": 392
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "frameY": -4,
+                    "frameWidth": 378,
+                    "frameHeight": 392
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "frameY": -4,
+                    "frameWidth": 378,
+                    "frameHeight": 392
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "frameY": -4,
+                    "frameWidth": 378,
+                    "frameHeight": 392
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "frameY": -4,
+                    "frameWidth": 378,
+                    "frameHeight": 392
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "frameY": -4,
+                    "frameWidth": 378,
+                    "frameHeight": 392
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "frameY": -4,
+                    "frameWidth": 378,
+                    "frameHeight": 392
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "frameY": -4,
+                    "frameWidth": 378,
+                    "frameHeight": 392
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "frameY": -4,
+                    "frameWidth": 378,
+                    "frameHeight": 392
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "frameY": -4,
+                    "frameWidth": 378,
+                    "frameHeight": 392
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "frameY": -4,
+                    "frameWidth": 378,
+                    "frameHeight": 392
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "frameY": -4,
+                    "frameWidth": 378,
+                    "frameHeight": 392
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "frameY": -4,
+                    "frameWidth": 378,
+                    "frameHeight": 392
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "frameY": -4,
+                    "frameWidth": 378,
+                    "frameHeight": 392
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "frameY": -4,
+                    "frameWidth": 378,
+                    "frameHeight": 392
+                },
+                {
+                    "file": "singDOWNmiss_0001.png",
+                    "frameY": -4,
+                    "frameWidth": 378,
+                    "frameHeight": 392
+                }
+            ]
+        },
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "premajin",
+            "indices": [],
+            "name": "Majin Reveal Windup",
+            "frames": [
+                {
+                    "file": "premajin_0000.png",
+                    "frameY": -10,
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0000.png",
+                    "frameY": -10,
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0001.png",
+                    "frameY": -10,
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0001.png",
+                    "frameY": -10,
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0002.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0002.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0002.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0003.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0003.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0003.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0004.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0004.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0004.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0002.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0002.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0002.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0003.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0005.png",
+                    "frameY": -3,
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0002.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0002.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0002.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0003.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0003.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0003.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0004.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0004.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0004.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0002.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0002.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0002.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0003.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0003.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0003.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0004.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0004.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0004.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0006.png",
+                    "frameY": -3,
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0002.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0002.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0002.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0003.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0003.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0003.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0004.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0004.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0007.png",
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0008.png",
+                    "frameY": -2,
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0009.png",
+                    "frameY": -4,
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0010.png",
+                    "frameY": -5,
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0011.png",
+                    "frameY": -7,
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0012.png",
+                    "frameY": -9,
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0013.png",
+                    "frameY": -11,
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0014.png",
+                    "frameY": -12,
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0015.png",
+                    "frameY": -14,
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0016.png",
+                    "frameY": -16,
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0017.png",
+                    "frameY": -18,
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0018.png",
+                    "frameY": -20,
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                },
+                {
+                    "file": "premajin_0019.png",
+                    "frameY": -21,
+                    "frameWidth": 385,
+                    "frameHeight": 407
+                }
+            ]
+        },
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "majin",
+            "indices": [],
+            "name": "Majin BF Reveal",
+            "frames": [
+                {
+                    "file": "majin_0000.png",
+                    "_fnf_trim": {
+                        "left": 19,
+                        "right": 25,
+                        "top": 0,
+                        "bottom": 17,
+                        "originalWidth": 708,
+                        "originalHeight": 655
+                    }
+                },
+                {
+                    "file": "majin_0001.png",
+                    "_fnf_trim": {
+                        "left": 19,
+                        "right": 25,
+                        "top": 14,
+                        "bottom": 17,
+                        "originalWidth": 708,
+                        "originalHeight": 655
+                    }
+                },
+                {
+                    "file": "majin_0002.png",
+                    "_fnf_trim": {
+                        "left": 24,
+                        "right": 29,
+                        "top": 24,
+                        "bottom": 22,
+                        "originalWidth": 708,
+                        "originalHeight": 655
+                    }
+                },
+                {
+                    "file": "majin_0003.png",
+                    "_fnf_trim": {
+                        "left": 24,
+                        "right": 29,
+                        "top": 24,
+                        "bottom": 22,
+                        "originalWidth": 708,
+                        "originalHeight": 655
+                    }
+                },
+                {
+                    "file": "majin_0004.png",
+                    "_fnf_trim": {
+                        "left": 24,
+                        "right": 30,
+                        "top": 24,
+                        "bottom": 26,
+                        "originalWidth": 708,
+                        "originalHeight": 655
+                    }
+                },
+                {
+                    "file": "majin_0004.png",
+                    "_fnf_trim": {
+                        "left": 24,
+                        "right": 30,
+                        "top": 24,
+                        "bottom": 26,
+                        "originalWidth": 708,
+                        "originalHeight": 655
+                    }
+                },
+                {
+                    "file": "majin_0005.png",
+                    "_fnf_trim": {
+                        "left": 23,
+                        "right": 30,
+                        "top": 24,
+                        "bottom": 26,
+                        "originalWidth": 708,
+                        "originalHeight": 655
+                    }
+                },
+                {
+                    "file": "majin_0005.png",
+                    "_fnf_trim": {
+                        "left": 23,
+                        "right": 30,
+                        "top": 24,
+                        "bottom": 26,
+                        "originalWidth": 708,
+                        "originalHeight": 655
+                    }
+                },
+                {
+                    "file": "majin_0006.png",
+                    "_fnf_trim": {
+                        "left": 29,
+                        "right": 35,
+                        "top": 27,
+                        "bottom": 29,
+                        "originalWidth": 708,
+                        "originalHeight": 655
+                    }
+                },
+                {
+                    "file": "majin_0006.png",
+                    "_fnf_trim": {
+                        "left": 29,
+                        "right": 35,
+                        "top": 27,
+                        "bottom": 29,
+                        "originalWidth": 708,
+                        "originalHeight": 655
+                    }
+                },
+                {
+                    "file": "majin_0007.png",
+                    "_fnf_trim": {
+                        "left": 31,
+                        "right": 37,
+                        "top": 29,
+                        "bottom": 32,
+                        "originalWidth": 708,
+                        "originalHeight": 655
+                    }
+                },
+                {
+                    "file": "majin_0007.png",
+                    "_fnf_trim": {
+                        "left": 31,
+                        "right": 37,
+                        "top": 29,
+                        "bottom": 32,
+                        "originalWidth": 708,
+                        "originalHeight": 655
+                    }
+                },
+                {
+                    "file": "majin_0008.png",
+                    "_fnf_trim": {
+                        "left": 33,
+                        "right": 39,
+                        "top": 31,
+                        "bottom": 26,
+                        "originalWidth": 708,
+                        "originalHeight": 655
+                    }
+                },
+                {
+                    "file": "majin_0008.png",
+                    "_fnf_trim": {
+                        "left": 33,
+                        "right": 39,
+                        "top": 31,
+                        "bottom": 26,
+                        "originalWidth": 708,
+                        "originalHeight": 655
+                    }
+                },
+                {
+                    "file": "majin_0009.png",
+                    "_fnf_trim": {
+                        "left": 36,
+                        "right": 42,
+                        "top": 35,
+                        "bottom": 29,
+                        "originalWidth": 708,
+                        "originalHeight": 655
+                    }
+                },
+                {
+                    "file": "majin_0009.png",
+                    "_fnf_trim": {
+                        "left": 36,
+                        "right": 42,
+                        "top": 35,
+                        "bottom": 29,
+                        "originalWidth": 708,
+                        "originalHeight": 655
+                    }
+                },
+                {
+                    "file": "majin_0010.png",
+                    "_fnf_trim": {
+                        "left": 44,
+                        "right": 50,
+                        "top": 44,
+                        "bottom": 36,
+                        "originalWidth": 708,
+                        "originalHeight": 655
+                    }
+                },
+                {
+                    "file": "majin_0010.png",
+                    "_fnf_trim": {
+                        "left": 44,
+                        "right": 50,
+                        "top": 44,
+                        "bottom": 36,
+                        "originalWidth": 708,
+                        "originalHeight": 655
+                    }
+                },
+                {
+                    "file": "majin_0011.png",
+                    "_fnf_trim": {
+                        "left": 64,
+                        "right": 0,
+                        "top": 64,
+                        "bottom": 53,
+                        "originalWidth": 708,
+                        "originalHeight": 655
+                    }
+                },
+                {
+                    "file": "majin_0011.png",
+                    "_fnf_trim": {
+                        "left": 64,
+                        "right": 0,
+                        "top": 64,
+                        "bottom": 53,
+                        "originalWidth": 708,
+                        "originalHeight": 655
+                    }
+                },
+                {
+                    "file": "majin_0012.png",
+                    "frameX": -109,
+                    "frameY": -105,
+                    "frameWidth": 708,
+                    "frameHeight": 655
+                },
+                {
+                    "file": "majin_0012.png",
+                    "frameX": -109,
+                    "frameY": -105,
+                    "frameWidth": 708,
+                    "frameHeight": 655
+                },
+                {
+                    "file": "majin_0012.png",
+                    "frameX": -109,
+                    "frameY": -105,
+                    "frameWidth": 708,
+                    "frameHeight": 655
+                },
+                {
+                    "file": "majin_0012.png",
+                    "frameX": -109,
+                    "frameY": -105,
+                    "frameWidth": 708,
+                    "frameHeight": 655
+                },
+                {
+                    "file": "majin_0012.png",
+                    "frameX": -109,
+                    "frameY": -105,
+                    "frameWidth": 708,
+                    "frameHeight": 655
+                },
+                {
+                    "file": "majin_0012.png",
+                    "frameX": -109,
+                    "frameY": -105,
+                    "frameWidth": 708,
+                    "frameHeight": 655
+                },
+                {
+                    "file": "majin_0012.png",
+                    "frameX": -109,
+                    "frameY": -105,
+                    "frameWidth": 708,
+                    "frameHeight": 655
+                },
+                {
+                    "file": "majin_0012.png",
+                    "frameX": -109,
+                    "frameY": -105,
+                    "frameWidth": 708,
+                    "frameHeight": 655
+                },
+                {
+                    "file": "majin_0012.png",
+                    "frameX": -109,
+                    "frameY": -105,
+                    "frameWidth": 708,
+                    "frameHeight": 655
+                },
+                {
+                    "file": "majin_0012.png",
+                    "frameX": -109,
+                    "frameY": -105,
+                    "frameWidth": 708,
+                    "frameHeight": 655
+                },
+                {
+                    "file": "majin_0012.png",
+                    "frameX": -109,
+                    "frameY": -105,
+                    "frameWidth": 708,
+                    "frameHeight": 655
+                },
+                {
+                    "file": "majin_0012.png",
+                    "frameX": -109,
+                    "frameY": -105,
+                    "frameWidth": 708,
+                    "frameHeight": 655
+                },
+                {
+                    "file": "majin_0012.png",
+                    "frameX": -109,
+                    "frameY": -105,
+                    "frameWidth": 708,
+                    "frameHeight": 655
+                },
+                {
+                    "file": "majin_0012.png",
+                    "frameX": -109,
+                    "frameY": -105,
+                    "frameWidth": 708,
+                    "frameHeight": 655
+                }
+            ]
+        }
+    ],
+    "no_antialiasing": false,
+    "image": "characters/endless_bf",
+    "position": [
+        0,
+        350
+    ],
+    "healthicon": "bf",
+    "flip_x": true,
+    "healthbar_colors": [
+        49,
+        176,
+        209
+    ],
+    "camera_position": [
+        30,
+        -20
+    ],
+    "sing_duration": 4,
+    "scale": 1
+}

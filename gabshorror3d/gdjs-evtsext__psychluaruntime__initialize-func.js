@@ -9,7 +9,7 @@ gdjs.evtsExt__PsychLuaRuntime__Initialize = {};
 gdjs.evtsExt__PsychLuaRuntime__Initialize.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__PsychLuaRuntime__Initialize.userFunc0xb84dcc0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__PsychLuaRuntime__Initialize.userFunc0xb980510 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 var extensionState = runtimeScene.getVariablesForExtension("PsychLuaRuntime");
 var psychState = runtimeScene.getGame().getVariables().get("PsychLuaRuntime");
@@ -5513,7 +5513,7 @@ gdjs.evtsExt__PsychLuaRuntime__Initialize.eventsList0 = function(runtimeScene, e
 {
 
 
-gdjs.evtsExt__PsychLuaRuntime__Initialize.userFunc0xb84dcc0(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__PsychLuaRuntime__Initialize.userFunc0xb980510(runtimeScene, eventsFunctionContext);
 
 }
 

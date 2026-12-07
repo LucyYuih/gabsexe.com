@@ -9,7 +9,7 @@ gdjs.evtsExt__VsGabsGamepads__ConnectedGamepadsCount = {};
 gdjs.evtsExt__VsGabsGamepads__ConnectedGamepadsCount.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__VsGabsGamepads__ConnectedGamepadsCount.userFunc0x67bf0b0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__VsGabsGamepads__ConnectedGamepadsCount.userFunc0x6693490 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 /** @type {Gamepad[]} */
 const gamepads = navigator.getGamepads ? navigator.getGamepads() : (navigator.webkitGetGamepads ? navigator.webkitGetGamepads() : []);
@@ -33,7 +33,7 @@ let isConditionTrue_0 = false;
 {
 
 
-gdjs.evtsExt__VsGabsGamepads__ConnectedGamepadsCount.userFunc0x67bf0b0(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__VsGabsGamepads__ConnectedGamepadsCount.userFunc0x6693490(runtimeScene, eventsFunctionContext);
 
 }
 

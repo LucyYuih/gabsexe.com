@@ -1,7 +1,7 @@
 {
   "Version": 3,
   "Format": "PsychLuaSourceIndex",
-  "ScriptCount": 8,
+  "ScriptCount": 9,
   "LoadOrder": [
     "global",
     "stage",
@@ -35,6 +35,9 @@
         "custom_events/Opponent Fade",
         "custom_events/Philly Glow",
         "custom_events/Smooth cam zoom"
+      ],
+      "endless": [
+        "data/endless/script"
       ]
     },
     "Other": {}
@@ -111,6 +114,15 @@
       "Order": 10005,
       "ResourceName": "SFLua/stages/soulless5-philly",
       "ResourcePath": "mods/VsGabs/Lua/stages/soulless5-philly.json"
+    },
+    {
+      "Id": "data/endless/script",
+      "Path": "data/endless/script.lua",
+      "Category": "song",
+      "Key": "endless",
+      "Order": 10001,
+      "ResourceName": "ENDLLua/data/endless/script",
+      "ResourcePath": "mods/VsGabs/Lua/data/endless/script.json"
     }
   ],
   "RuntimeVersion": "1.9.2+",
