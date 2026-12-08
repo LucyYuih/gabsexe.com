@@ -9,7 +9,7 @@ gdjs.evtsExt__FNF__MusicPath = {};
 gdjs.evtsExt__FNF__MusicPath.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__FNF__MusicPath.userFunc0xb3eb618 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__FNF__MusicPath.userFunc0xb548cd8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const p = String(eventsFunctionContext.getArgument("Path"));
 const m = String(eventsFunctionContext.getArgument("Music")).toLowerCase().replace(/ /g, "-");
@@ -28,7 +28,7 @@ gdjs.evtsExt__FNF__MusicPath.eventsList0 = function(runtimeScene, eventsFunction
 {
 
 
-gdjs.evtsExt__FNF__MusicPath.userFunc0xb3eb618(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__FNF__MusicPath.userFunc0xb548cd8(runtimeScene, eventsFunctionContext);
 
 }
 

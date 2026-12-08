@@ -519,7 +519,7 @@ for (var i = 0, k = 0, l = gdjs.evtsExt__VsGabsPanelSpriteButton__PanelSpriteBut
 gdjs.evtsExt__VsGabsPanelSpriteButton__PanelSpriteButton.PanelSpriteButton.prototype.doStepPostEventsContext.GDObjectObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = eventsFunctionContext.getOnceTriggers().triggerOnce(136125084);
+{isConditionTrue_0 = eventsFunctionContext.getOnceTriggers().triggerOnce(136138852);
 }
 }
 if (isConditionTrue_0) {
@@ -592,7 +592,7 @@ for (var i = 0, k = 0, l = gdjs.evtsExt__VsGabsPanelSpriteButton__PanelSpriteBut
 gdjs.evtsExt__VsGabsPanelSpriteButton__PanelSpriteButton.PanelSpriteButton.prototype.doStepPostEventsContext.GDObjectObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = eventsFunctionContext.getOnceTriggers().triggerOnce(136128700);
+{isConditionTrue_0 = eventsFunctionContext.getOnceTriggers().triggerOnce(136142468);
 }
 }
 if (isConditionTrue_0) {
@@ -646,7 +646,7 @@ for (var i = 0, k = 0, l = gdjs.evtsExt__VsGabsPanelSpriteButton__PanelSpriteBut
 gdjs.evtsExt__VsGabsPanelSpriteButton__PanelSpriteButton.PanelSpriteButton.prototype.doStepPostEventsContext.GDObjectObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = eventsFunctionContext.getOnceTriggers().triggerOnce(136129660);
+{isConditionTrue_0 = eventsFunctionContext.getOnceTriggers().triggerOnce(136143428);
 }
 }
 if (isConditionTrue_0) {
@@ -692,7 +692,7 @@ for (var i = 0, k = 0, l = gdjs.evtsExt__VsGabsPanelSpriteButton__PanelSpriteBut
 gdjs.evtsExt__VsGabsPanelSpriteButton__PanelSpriteButton.PanelSpriteButton.prototype.doStepPostEventsContext.GDObjectObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = eventsFunctionContext.getOnceTriggers().triggerOnce(136131644);
+{isConditionTrue_0 = eventsFunctionContext.getOnceTriggers().triggerOnce(136145412);
 }
 }
 if (isConditionTrue_0) {

@@ -9,7 +9,7 @@ gdjs.evtsExt__TwoChoicesDialogBoxes__IsInGameEdition = {};
 gdjs.evtsExt__TwoChoicesDialogBoxes__IsInGameEdition.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__TwoChoicesDialogBoxes__IsInGameEdition.userFunc0xb3eb6e8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__TwoChoicesDialogBoxes__IsInGameEdition.userFunc0x61e3930 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const game = runtimeScene.getGame();
 eventsFunctionContext.returnValue = game.isInGameEdition && game.isInGameEdition();
@@ -19,7 +19,7 @@ gdjs.evtsExt__TwoChoicesDialogBoxes__IsInGameEdition.eventsList0 = function(runt
 {
 
 
-gdjs.evtsExt__TwoChoicesDialogBoxes__IsInGameEdition.userFunc0xb3eb6e8(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__TwoChoicesDialogBoxes__IsInGameEdition.userFunc0x61e3930(runtimeScene, eventsFunctionContext);
 
 }
 

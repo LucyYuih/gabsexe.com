@@ -9,7 +9,7 @@ gdjs.evtsExt__VsGabsGamepads__WeakVibrationMagnitude = {};
 gdjs.evtsExt__VsGabsGamepads__WeakVibrationMagnitude.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__VsGabsGamepads__WeakVibrationMagnitude.userFunc0xf76c10 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__VsGabsGamepads__WeakVibrationMagnitude.userFunc0x6e0c7c8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const playerId = eventsFunctionContext.getArgument("Player_ID") - 1;
 eventsFunctionContext.returnValue = gdjs._vsGabsExtensionController.players[playerId].rumble.weakMagnitude;
@@ -19,7 +19,7 @@ gdjs.evtsExt__VsGabsGamepads__WeakVibrationMagnitude.eventsList0 = function(runt
 {
 
 
-gdjs.evtsExt__VsGabsGamepads__WeakVibrationMagnitude.userFunc0xf76c10(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__VsGabsGamepads__WeakVibrationMagnitude.userFunc0x6e0c7c8(runtimeScene, eventsFunctionContext);
 
 }
 

@@ -9,7 +9,7 @@ gdjs.evtsExt__VsGabsSpriteToggleSwitch__IsInGameEdition = {};
 gdjs.evtsExt__VsGabsSpriteToggleSwitch__IsInGameEdition.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__VsGabsSpriteToggleSwitch__IsInGameEdition.userFunc0x66e8170 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__VsGabsSpriteToggleSwitch__IsInGameEdition.userFunc0xa5ff4e0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const game = runtimeScene.getGame();
 eventsFunctionContext.returnValue = game.isInGameEdition && game.isInGameEdition();
@@ -19,7 +19,7 @@ gdjs.evtsExt__VsGabsSpriteToggleSwitch__IsInGameEdition.eventsList0 = function(r
 {
 
 
-gdjs.evtsExt__VsGabsSpriteToggleSwitch__IsInGameEdition.userFunc0x66e8170(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__VsGabsSpriteToggleSwitch__IsInGameEdition.userFunc0xa5ff4e0(runtimeScene, eventsFunctionContext);
 
 }
 

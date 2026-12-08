@@ -585,7 +585,7 @@ if (isConditionTrue_0) {
 
 
 };gdjs.LauncherCode.mapOfGDgdjs_9546LauncherCode_9546GDBotaoSelecionarObjects1Objects = Hashtable.newFrom({"BotaoSelecionar": gdjs.LauncherCode.GDBotaoSelecionarObjects1});
-gdjs.LauncherCode.userFunc0x16de388 = function GDJSInlineCode(runtimeScene) {
+gdjs.LauncherCode.userFunc0x34d4040 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 (function importRom(scene) {
     "use strict";
@@ -1379,7 +1379,7 @@ gdjs.LauncherCode.mapOfGDgdjs_9546LauncherCode_9546GDChainedDelete2Objects1Objec
 gdjs.LauncherCode.mapOfGDgdjs_9546LauncherCode_9546GDChainedDelete3Objects1Objects = Hashtable.newFrom({"ChainedDelete3": gdjs.LauncherCode.GDChainedDelete3Objects1});
 gdjs.LauncherCode.mapOfGDgdjs_9546LauncherCode_9546GDChainedDeleteCancelObjects1Objects = Hashtable.newFrom({"ChainedDeleteCancel": gdjs.LauncherCode.GDChainedDeleteCancelObjects1});
 gdjs.LauncherCode.mapOfGDgdjs_9546LauncherCode_9546GDChainedDeleteConfirmObjects1Objects = Hashtable.newFrom({"ChainedDeleteConfirm": gdjs.LauncherCode.GDChainedDeleteConfirmObjects1});
-gdjs.LauncherCode.userFunc0x5ee24e8 = function GDJSInlineCode(runtimeScene) {
+gdjs.LauncherCode.userFunc0x5961558 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 if(!window.ChainedNativePeer){
 (() => {
@@ -1753,7 +1753,7 @@ if (isConditionTrue_0) {
 {
 
 
-gdjs.LauncherCode.userFunc0x16de388(runtimeScene);
+gdjs.LauncherCode.userFunc0x34d4040(runtimeScene);
 
 }
 
@@ -2299,7 +2299,7 @@ if (isConditionTrue_0) {
 {
 
 
-gdjs.LauncherCode.userFunc0x5ee24e8(runtimeScene);
+gdjs.LauncherCode.userFunc0x5961558(runtimeScene);
 
 }
 

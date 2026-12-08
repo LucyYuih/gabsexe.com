@@ -773,7 +773,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.iceage2Code.userFunc0x1e0a960 = function GDJSInlineCode(runtimeScene) {
+};gdjs.iceage2Code.userFunc0x6b9d588 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // Gabs Horror 3D: graphics persistence and renderer-specific controls. Ultra is native.
 (function(s){
@@ -7096,7 +7096,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Return");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(168401860);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(168419972);
 }
 }
 }
@@ -7131,7 +7131,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Return");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(168403932);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(168422044);
 }
 }
 }
@@ -7335,7 +7335,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Return");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(168414124);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(168432236);
 }
 }
 }
@@ -7359,7 +7359,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Return");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(168415196);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(168433308);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -7390,7 +7390,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Return");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(168416692);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(168434804);
 }
 }
 }
@@ -8763,7 +8763,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Return");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(168483780);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(168501892);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -8910,7 +8910,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Return");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(168490916);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(168509028);
 }
 }
 }
@@ -8974,7 +8974,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Return");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(168494060);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(168512172);
 }
 }
 }
@@ -9038,7 +9038,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Return");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(168497196);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(168515308);
 }
 }
 }
@@ -9104,7 +9104,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Return");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(168500540);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(168518652);
 }
 }
 }
@@ -9171,7 +9171,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Return");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(168505700);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(168523812);
 }
 }
 }
@@ -10396,7 +10396,7 @@ gdjs.copyArray(runtimeScene.getObjects("IceIIPlatformStick"), gdjs.iceage2Code.G
 {
 
 
-gdjs.iceage2Code.userFunc0x1e0a960(runtimeScene);
+gdjs.iceage2Code.userFunc0x6b9d588(runtimeScene);
 
 }
 

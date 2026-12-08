@@ -314,7 +314,7 @@ for (var i = 0, k = 0, l = gdjs.evtsExt__TwoChoicesDialogBoxes__TwoChoicesDialog
 gdjs.evtsExt__TwoChoicesDialogBoxes__TwoChoicesDialogBox.TwoChoicesDialogBox.prototype.doStepPostEventsContext.GDYesButtonObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = eventsFunctionContext.getOnceTriggers().triggerOnce(134810380);
+{isConditionTrue_0 = eventsFunctionContext.getOnceTriggers().triggerOnce(134824404);
 }
 }
 if (isConditionTrue_0) {
@@ -369,7 +369,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = eventsFunctionContext.getOnceTriggers().triggerOnce(134811748);
+{isConditionTrue_0 = eventsFunctionContext.getOnceTriggers().triggerOnce(134825772);
 }
 }
 if (isConditionTrue_0) {
@@ -422,7 +422,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = eventsFunctionContext.getOnceTriggers().triggerOnce(134810764);
+{isConditionTrue_0 = eventsFunctionContext.getOnceTriggers().triggerOnce(134824788);
 }
 }
 if (isConditionTrue_0) {
@@ -467,7 +467,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = eventsFunctionContext.getOnceTriggers().triggerOnce(134816828);
+{isConditionTrue_0 = eventsFunctionContext.getOnceTriggers().triggerOnce(134830852);
 }
 }
 }

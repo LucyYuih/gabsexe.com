@@ -9,7 +9,7 @@ gdjs.evtsExt__FNF__CharactersWereLoaded = {};
 gdjs.evtsExt__FNF__CharactersWereLoaded.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__FNF__CharactersWereLoaded.userFunc0xb3eb618 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__FNF__CharactersWereLoaded.userFunc0xb5337f0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const root = runtimeScene.getGame().getVariables().get("FNF_Loading");
 eventsFunctionContext.returnValue = root.getChild("Characters").getChild("Loaded").getAsBoolean();
@@ -19,7 +19,7 @@ gdjs.evtsExt__FNF__CharactersWereLoaded.eventsList0 = function(runtimeScene, eve
 {
 
 
-gdjs.evtsExt__FNF__CharactersWereLoaded.userFunc0xb3eb618(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__FNF__CharactersWereLoaded.userFunc0xb5337f0(runtimeScene, eventsFunctionContext);
 
 }
 

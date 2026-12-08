@@ -183,7 +183,7 @@ gdjs.certeza_63Code.GDVsGabsVolumeLabelObjects3= [];
 gdjs.certeza_63Code.GDVsGabsVolumeLabelObjects4= [];
 
 
-gdjs.certeza_63Code.userFunc0x1f993e0 = function GDJSInlineCode(runtimeScene) {
+gdjs.certeza_63Code.userFunc0x433e768 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // R58: pause unrelated scene queue dispatch only during Vs Gabs gameplay.
 // Install once per game. Fail open on changed engine internals.
@@ -709,7 +709,7 @@ gdjs.certeza_63Code.eventsList8(runtimeScene);} //End of subevents
 }
 
 
-};gdjs.certeza_63Code.userFunc0x466d6e8 = function GDJSInlineCode(runtimeScene) {
+};gdjs.certeza_63Code.userFunc0x56d2ec0 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // Gabs Horror 3D: graphics persistence and renderer-specific controls. Ultra is native.
 (function(s){
@@ -838,7 +838,7 @@ if (isConditionTrue_0) {
 {
 
 
-gdjs.certeza_63Code.userFunc0x1f993e0(runtimeScene);
+gdjs.certeza_63Code.userFunc0x433e768(runtimeScene);
 
 }
 
@@ -980,7 +980,7 @@ gdjs.certeza_63Code.eventsList9(runtimeScene);} //End of subevents
 {
 
 
-gdjs.certeza_63Code.userFunc0x466d6e8(runtimeScene);
+gdjs.certeza_63Code.userFunc0x56d2ec0(runtimeScene);
 
 }
 
