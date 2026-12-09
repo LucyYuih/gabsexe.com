@@ -779,7 +779,7 @@ gdjs.Only_32UpCode.GDVsGabsVolumeLabelObjects9= [];
 gdjs.Only_32UpCode.GDVsGabsVolumeLabelObjects10= [];
 
 
-gdjs.Only_32UpCode.userFunc0x53c1f08 = function GDJSInlineCode(runtimeScene) {
+gdjs.Only_32UpCode.userFunc0xafd7570 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // Only Up: validated RetroLit, native shadow passes and static baked AO.
 if (!globalThis.GabsOnlyUpConsolidated) {
@@ -1074,7 +1074,7 @@ global.GabsOnlyUpConsolidated={status(s){const st=states.get(s);return st?{statu
 })(globalThis);
 }
 };
-gdjs.Only_32UpCode.userFunc0x5f9d7d0 = function GDJSInlineCode(runtimeScene) {
+gdjs.Only_32UpCode.userFunc0x3009740 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // Shorten the boom in front of solid geometry. Return to its requested length smoothly.
 if (!runtimeScene.__sm64Camera) {
@@ -1414,7 +1414,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Only_32UpCode.userFunc0x6422b48 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Only_32UpCode.userFunc0xe31600 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 (function castleScene(scene, engine, Three) {
     'use strict';
@@ -3809,7 +3809,7 @@ if (isConditionTrue_0) {
         state.course = {
             tick() {
                 if (pendingScene) {
-                    gdjs.evtTools.runtimeScene.replaceScene(scene,pendingScene,false);
+                    if(pendingScene==='final'){gdjs.evtTools.storage.writeNumberInJSONFile('GabsHorrorCampanha','FasesVisitadas/Gabs Clean',1);gdjs.evtTools.runtimeScene.replaceScene(scene,'Gabs Clean',false);}else gdjs.evtTools.runtimeScene.replaceScene(scene,pendingScene,false);
                     pendingScene = null;
                     return;
                 }
@@ -7207,7 +7207,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Only_32UpCode.userFunc0x6717070 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Only_32UpCode.userFunc0xadad410 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 runtimeScene.__onlyUpCastle?.course?.toggleMusic();
 };
@@ -7216,7 +7216,7 @@ gdjs.Only_32UpCode.eventsList25 = function(runtimeScene) {
 {
 
 
-gdjs.Only_32UpCode.userFunc0x6717070(runtimeScene);
+gdjs.Only_32UpCode.userFunc0xadad410(runtimeScene);
 
 }
 
@@ -22611,7 +22611,7 @@ let isConditionTrue_0 = false;
 }
 
 
-};gdjs.Only_32UpCode.userFunc0xe6f8e8 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Only_32UpCode.userFunc0x5391ff0 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 runtimeScene.__onlyUpCastle?.poundLift?.();
 };
@@ -22620,7 +22620,7 @@ gdjs.Only_32UpCode.eventsList111 = function(runtimeScene) {
 {
 
 
-gdjs.Only_32UpCode.userFunc0xe6f8e8(runtimeScene);
+gdjs.Only_32UpCode.userFunc0x5391ff0(runtimeScene);
 
 }
 
@@ -23054,7 +23054,7 @@ gdjs.Only_32UpCode.eventsList112(runtimeScene);} //End of subevents
 }
 
 
-};gdjs.Only_32UpCode.userFunc0xb329a28 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Only_32UpCode.userFunc0x54b8bb0 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 if (runtimeScene.__onlyUpCastle) runtimeScene.__onlyUpCastle.resolve();
 };
@@ -23425,7 +23425,7 @@ gdjs.Only_32UpCode.eventsList117(runtimeScene);} //End of subevents
 {
 
 
-gdjs.Only_32UpCode.userFunc0xb329a28(runtimeScene);
+gdjs.Only_32UpCode.userFunc0x54b8bb0(runtimeScene);
 
 }
 
@@ -23572,7 +23572,7 @@ gdjs.Only_32UpCode.eventsList119(runtimeScene);} //End of subevents
 }
 
 
-};gdjs.Only_32UpCode.userFunc0x6ff0128 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Only_32UpCode.userFunc0x5e92578 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 runtimeScene.__onlyUpCastle?.course?.afterStep();
 };
@@ -23708,7 +23708,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Only_32UpCode.userFunc0xe240b0 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Only_32UpCode.userFunc0x1661360 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 if (runtimeScene.__onlyUpCastle) runtimeScene.__onlyUpCastle.attack();
 };
@@ -23734,7 +23734,7 @@ if (isConditionTrue_0) {
 {
 
 
-gdjs.Only_32UpCode.userFunc0xe240b0(runtimeScene);
+gdjs.Only_32UpCode.userFunc0x1661360(runtimeScene);
 
 }
 
@@ -30443,7 +30443,7 @@ gdjs.Only_32UpCode.eventsList120(runtimeScene);} //Subevents end.
 {
 
 
-gdjs.Only_32UpCode.userFunc0x6ff0128(runtimeScene);
+gdjs.Only_32UpCode.userFunc0x5e92578(runtimeScene);
 
 }
 
@@ -33077,7 +33077,7 @@ gdjs.Only_32UpCode.eventsList191(runtimeScene);} //End of subevents
 }
 
 
-};gdjs.Only_32UpCode.userFunc0x5dfd950 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Only_32UpCode.userFunc0x6b2b6e0 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const scene = runtimeScene;
 const camera = scene.__sm64Camera;
@@ -33870,7 +33870,7 @@ let isConditionTrue_0 = false;
 {
 
 
-gdjs.Only_32UpCode.userFunc0x5dfd950(runtimeScene);
+gdjs.Only_32UpCode.userFunc0x6b2b6e0(runtimeScene);
 
 }
 
@@ -33953,7 +33953,7 @@ gdjs.copyArray(runtimeScene.getObjects("Leitura"), gdjs.Only_32UpCode.GDLeituraO
 }
 
 
-};gdjs.Only_32UpCode.userFunc0x16f1b88 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Only_32UpCode.userFunc0x5c27248 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 runtimeScene.__onlyUpCastle?.course?.updateVoice();
 };
@@ -33990,12 +33990,12 @@ gdjs.Only_32UpCode.eventsList194(runtimeScene);
 {
 
 
-gdjs.Only_32UpCode.userFunc0x16f1b88(runtimeScene);
+gdjs.Only_32UpCode.userFunc0x5c27248(runtimeScene);
 
 }
 
 
-};gdjs.Only_32UpCode.userFunc0x16f1cf8 = function GDJSInlineCode(runtimeScene) {
+};gdjs.Only_32UpCode.userFunc0xe24bd0 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // Gabs Horror 3D: graphics persistence and renderer-specific controls. Ultra is native.
 (function(s){
@@ -34098,7 +34098,7 @@ sr.onSceneUnloaded=function(...args){if(sr.render===wrapped)sr.render=old;sr.onS
 s.__gabsGraphicsRenderV1={metrics};
 })(runtimeScene);
 };
-gdjs.Only_32UpCode.userFunc0x3dfed30 = function GDJSInlineCode(runtimeScene) {
+gdjs.Only_32UpCode.userFunc0xe24ca8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // Automatic SMAA Fusion Exact (compatible composers only).
 if(!globalThis.GabsSMAA398){
@@ -34145,7 +34145,7 @@ global.GabsSMAA398={status(s){return [...(installed.get(s)?.values()||[])].map(x
 })(globalThis);
 }
 };
-gdjs.Only_32UpCode.userFunc0x3dfedf8 = function GDJSInlineCode(runtimeScene) {
+gdjs.Only_32UpCode.userFunc0xb235f8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const s=runtimeScene,c=s.__onlyUpCastle;
  if(c?.ready&&c.trees){
@@ -34183,7 +34183,7 @@ if (isConditionTrue_0) {
 {
 
 
-gdjs.Only_32UpCode.userFunc0x53c1f08(runtimeScene);
+gdjs.Only_32UpCode.userFunc0xafd7570(runtimeScene);
 
 }
 
@@ -34216,7 +34216,7 @@ if (isConditionTrue_0) {
 {
 
 
-gdjs.Only_32UpCode.userFunc0x5f9d7d0(runtimeScene);
+gdjs.Only_32UpCode.userFunc0x3009740(runtimeScene);
 
 }
 
@@ -34231,7 +34231,7 @@ gdjs.Only_32UpCode.eventsList1(runtimeScene);
 {
 
 
-gdjs.Only_32UpCode.userFunc0x6422b48(runtimeScene);
+gdjs.Only_32UpCode.userFunc0xe31600(runtimeScene);
 
 }
 
@@ -34300,7 +34300,7 @@ gdjs.Only_32UpCode.eventsList195(runtimeScene);} //End of subevents
 {
 
 
-gdjs.Only_32UpCode.userFunc0x16f1cf8(runtimeScene);
+gdjs.Only_32UpCode.userFunc0xe24bd0(runtimeScene);
 
 }
 
@@ -34308,7 +34308,7 @@ gdjs.Only_32UpCode.userFunc0x16f1cf8(runtimeScene);
 {
 
 
-gdjs.Only_32UpCode.userFunc0x3dfed30(runtimeScene);
+gdjs.Only_32UpCode.userFunc0xe24ca8(runtimeScene);
 
 }
 
@@ -34316,7 +34316,7 @@ gdjs.Only_32UpCode.userFunc0x3dfed30(runtimeScene);
 {
 
 
-gdjs.Only_32UpCode.userFunc0x3dfedf8(runtimeScene);
+gdjs.Only_32UpCode.userFunc0xb235f8(runtimeScene);
 
 }
 

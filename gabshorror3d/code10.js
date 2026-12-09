@@ -828,7 +828,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(146144036);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(150864580);
 }
 }
 if (isConditionTrue_0) {

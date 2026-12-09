@@ -11,7 +11,7 @@ gdjs.evtsExt__ObjectPickingTools__PickHighestZAction.GDObjectObjects1= [];
 gdjs.evtsExt__ObjectPickingTools__PickHighestZAction.GDObjectObjects2= [];
 
 
-gdjs.evtsExt__ObjectPickingTools__PickHighestZAction.userFunc0xb9411c8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__ObjectPickingTools__PickHighestZAction.userFunc0xbf0a188 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 // Create an empty array to hold the objects with the highest value
 let highestValueObjects = [];
@@ -51,7 +51,7 @@ gdjs.evtsExt__ObjectPickingTools__PickHighestZAction.eventsList0 = function(runt
 {
 
 
-gdjs.evtsExt__ObjectPickingTools__PickHighestZAction.userFunc0xb9411c8(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__ObjectPickingTools__PickHighestZAction.userFunc0xbf0a188(runtimeScene, eventsFunctionContext);
 
 }
 

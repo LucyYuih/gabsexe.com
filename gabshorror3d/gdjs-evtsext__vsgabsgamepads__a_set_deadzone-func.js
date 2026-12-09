@@ -9,7 +9,7 @@ gdjs.evtsExt__VsGabsGamepads__A_Set_deadzone = {};
 gdjs.evtsExt__VsGabsGamepads__A_Set_deadzone.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__VsGabsGamepads__A_Set_deadzone.userFunc0x8469c0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__VsGabsGamepads__A_Set_deadzone.userFunc0x70140f0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 //Get function parameter
 const playerId = eventsFunctionContext.getArgument("player_ID") - 1;
@@ -30,7 +30,7 @@ gdjs.evtsExt__VsGabsGamepads__A_Set_deadzone.eventsList0 = function(runtimeScene
 {
 
 
-gdjs.evtsExt__VsGabsGamepads__A_Set_deadzone.userFunc0x8469c0(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__VsGabsGamepads__A_Set_deadzone.userFunc0x70140f0(runtimeScene, eventsFunctionContext);
 
 }
 

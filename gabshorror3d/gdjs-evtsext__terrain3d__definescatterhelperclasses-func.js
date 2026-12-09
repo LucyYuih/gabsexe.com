@@ -9,7 +9,7 @@ gdjs.evtsExt__Terrain3D__DefineScatterHelperClasses = {};
 gdjs.evtsExt__Terrain3D__DefineScatterHelperClasses.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__Terrain3D__DefineScatterHelperClasses.userFunc0xa855560 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__Terrain3D__DefineScatterHelperClasses.userFunc0xae12ad0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 if (gdjs.__terrainScatterExtension) {
     return;
@@ -1202,7 +1202,7 @@ gdjs.evtsExt__Terrain3D__DefineScatterHelperClasses.eventsList0 = function(runti
 {
 
 
-gdjs.evtsExt__Terrain3D__DefineScatterHelperClasses.userFunc0xa855560(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__Terrain3D__DefineScatterHelperClasses.userFunc0xae12ad0(runtimeScene, eventsFunctionContext);
 
 }
 

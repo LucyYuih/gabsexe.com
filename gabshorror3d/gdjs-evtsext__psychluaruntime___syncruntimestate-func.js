@@ -9,7 +9,7 @@ gdjs.evtsExt__PsychLuaRuntime___SyncRuntimeState = {};
 gdjs.evtsExt__PsychLuaRuntime___SyncRuntimeState.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__PsychLuaRuntime___SyncRuntimeState.userFunc0xb9bf730 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__PsychLuaRuntime___SyncRuntimeState.userFunc0xbf83f60 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 var host = globalThis.__psychLuaRuntimeHost;
 var extensionState = runtimeScene.getVariablesForExtension("PsychLuaRuntime").get("Runtime");
@@ -70,7 +70,7 @@ gdjs.evtsExt__PsychLuaRuntime___SyncRuntimeState.eventsList0 = function(runtimeS
 {
 
 
-gdjs.evtsExt__PsychLuaRuntime___SyncRuntimeState.userFunc0xb9bf730(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__PsychLuaRuntime___SyncRuntimeState.userFunc0xbf83f60(runtimeScene, eventsFunctionContext);
 
 }
 

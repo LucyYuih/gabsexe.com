@@ -9,7 +9,7 @@ gdjs.evtsExt__GabsPause__AplicarFPS = {};
 gdjs.evtsExt__GabsPause__AplicarFPS.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__GabsPause__AplicarFPS.userFunc0xb9b9cb0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__GabsPause__AplicarFPS.userFunc0xbf82d90 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 runtimeScene.getGame().setMaximumFps(eventsFunctionContext.getArgument("Limite"));
 };
@@ -18,7 +18,7 @@ gdjs.evtsExt__GabsPause__AplicarFPS.eventsList0 = function(runtimeScene, eventsF
 {
 
 
-gdjs.evtsExt__GabsPause__AplicarFPS.userFunc0xb9b9cb0(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__GabsPause__AplicarFPS.userFunc0xbf82d90(runtimeScene, eventsFunctionContext);
 
 }
 

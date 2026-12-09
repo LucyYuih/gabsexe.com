@@ -9,7 +9,7 @@ gdjs.evtsExt__PsychLuaRuntime___Destroy = {};
 gdjs.evtsExt__PsychLuaRuntime___Destroy.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__PsychLuaRuntime___Destroy.userFunc0xb9ba1b0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__PsychLuaRuntime___Destroy.userFunc0xbf7f430 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 globalThis.__psychLuaRuntimeHost.destroy(runtimeScene, eventsFunctionContext.getArgument("ScriptId"));
 };
@@ -18,7 +18,7 @@ gdjs.evtsExt__PsychLuaRuntime___Destroy.eventsList0 = function(runtimeScene, eve
 {
 
 
-gdjs.evtsExt__PsychLuaRuntime___Destroy.userFunc0xb9ba1b0(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__PsychLuaRuntime___Destroy.userFunc0xbf7f430(runtimeScene, eventsFunctionContext);
 
 }
 

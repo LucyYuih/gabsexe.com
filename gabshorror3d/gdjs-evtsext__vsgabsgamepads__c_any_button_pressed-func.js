@@ -9,7 +9,7 @@ gdjs.evtsExt__VsGabsGamepads__C_Any_Button_pressed = {};
 gdjs.evtsExt__VsGabsGamepads__C_Any_Button_pressed.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__VsGabsGamepads__C_Any_Button_pressed.userFunc0x6c22c40 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__VsGabsGamepads__C_Any_Button_pressed.userFunc0x6b80538 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 /** @type {Gamepad[]} */
 const gamepads = navigator.getGamepads ? navigator.getGamepads() : (navigator.webkitGetGamepads ? navigator.webkitGetGamepads() : []);
@@ -58,7 +58,7 @@ gdjs.evtsExt__VsGabsGamepads__C_Any_Button_pressed.eventsList0 = function(runtim
 {
 
 
-gdjs.evtsExt__VsGabsGamepads__C_Any_Button_pressed.userFunc0x6c22c40(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__VsGabsGamepads__C_Any_Button_pressed.userFunc0x6b80538(runtimeScene, eventsFunctionContext);
 
 }
 

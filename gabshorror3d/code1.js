@@ -179,7 +179,7 @@ gdjs.TransparenciaCode.GDVsGabsVolumeLabelObjects3= [];
 gdjs.TransparenciaCode.GDVsGabsVolumeLabelObjects4= [];
 
 
-gdjs.TransparenciaCode.userFunc0x56d2ec0 = function GDJSInlineCode(runtimeScene) {
+gdjs.TransparenciaCode.userFunc0xe43628 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // R58: pause unrelated scene queue dispatch only during Vs Gabs gameplay.
 // Install once per game. Fail open on changed engine internals.
@@ -400,7 +400,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.TransparenciaCode.asyncCallback140324516 = function (runtimeScene, asyncObjectsList) {
+};gdjs.TransparenciaCode.asyncCallback145045156 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.TransparenciaCode.localVariables);
 gdjs.copyArray(runtimeScene.getObjects("OK"), gdjs.TransparenciaCode.GDOKObjects2);
 gdjs.copyArray(runtimeScene.getObjects("Transparencia"), gdjs.TransparenciaCode.GDTransparenciaObjects2);
@@ -414,7 +414,7 @@ gdjs.copyArray(runtimeScene.getObjects("Transparencia"), gdjs.TransparenciaCode.
 }
 gdjs.TransparenciaCode.localVariables.length = 0;
 }
-gdjs.TransparenciaCode.idToCallbackMap.set(140324516, gdjs.TransparenciaCode.asyncCallback140324516);
+gdjs.TransparenciaCode.idToCallbackMap.set(145045156, gdjs.TransparenciaCode.asyncCallback145045156);
 gdjs.TransparenciaCode.eventsList2 = function(runtimeScene) {
 
 {
@@ -424,7 +424,7 @@ gdjs.TransparenciaCode.eventsList2 = function(runtimeScene) {
 {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.TransparenciaCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.2), (runtimeScene) => (gdjs.TransparenciaCode.asyncCallback140324516(runtimeScene, asyncObjectsList)), 140324516, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.2), (runtimeScene) => (gdjs.TransparenciaCode.asyncCallback145045156(runtimeScene, asyncObjectsList)), 145045156, asyncObjectsList);
 }
 }
 
@@ -457,7 +457,7 @@ if (isConditionTrue_0) {
 {
 
 
-gdjs.TransparenciaCode.userFunc0x56d2ec0(runtimeScene);
+gdjs.TransparenciaCode.userFunc0xe43628(runtimeScene);
 
 }
 
