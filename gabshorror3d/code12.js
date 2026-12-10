@@ -35977,6 +35977,8 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 {gdjs.evtsExt__JSONResourceLoader__LoadJSONToScene.func(runtimeScene, "mods\\VsGabs\\Songs\\termination\\impossible\\termination-impossible QTEvents.json", runtimeScene.getScene().getVariables().getFromIndex(89), null);
 }
+{runtimeScene.getScene().getVariables().getFromIndex(88).getChild("AttackVolume").setNumber(50);
+}
 }
 
 }
@@ -36122,7 +36124,7 @@ isConditionTrue_0 = false;
 {isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(88).getChild("Value1").getAsString() == "");
 }
 if (isConditionTrue_0) {
-{gdjs.evtTools.sound.playSound(runtimeScene, "mods\\VsGabs\\sounds\\qt_attack_single.ogg", false, 64, 1);
+{gdjs.evtTools.sound.playSound(runtimeScene, "mods\\VsGabs\\sounds\\qt_attack_single.ogg", false, runtimeScene.getScene().getVariables().getFromIndex(88).getChild("AttackVolume").getAsNumber(), 1);
 }
 }
 
@@ -36137,7 +36139,7 @@ isConditionTrue_0 = false;
 {isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(88).getChild("Value1").getAsString() == "single");
 }
 if (isConditionTrue_0) {
-{gdjs.evtTools.sound.playSound(runtimeScene, "mods\\VsGabs\\sounds\\qt_attack_single.ogg", false, 64, 1);
+{gdjs.evtTools.sound.playSound(runtimeScene, "mods\\VsGabs\\sounds\\qt_attack_single.ogg", false, runtimeScene.getScene().getVariables().getFromIndex(88).getChild("AttackVolume").getAsNumber(), 1);
 }
 }
 
@@ -36152,7 +36154,7 @@ isConditionTrue_0 = false;
 {isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(88).getChild("Value1").getAsString() == "1");
 }
 if (isConditionTrue_0) {
-{gdjs.evtTools.sound.playSound(runtimeScene, "mods\\VsGabs\\sounds\\qt_attack_single.ogg", false, 64, 1);
+{gdjs.evtTools.sound.playSound(runtimeScene, "mods\\VsGabs\\sounds\\qt_attack_single.ogg", false, runtimeScene.getScene().getVariables().getFromIndex(88).getChild("AttackVolume").getAsNumber(), 1);
 }
 }
 
@@ -36167,7 +36169,7 @@ isConditionTrue_0 = false;
 {isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(88).getChild("Value1").getAsString() == "0");
 }
 if (isConditionTrue_0) {
-{gdjs.evtTools.sound.playSound(runtimeScene, "mods\\VsGabs\\sounds\\qt_attack_single.ogg", false, 64, 1);
+{gdjs.evtTools.sound.playSound(runtimeScene, "mods\\VsGabs\\sounds\\qt_attack_single.ogg", false, runtimeScene.getScene().getVariables().getFromIndex(88).getChild("AttackVolume").getAsNumber(), 1);
 }
 }
 
@@ -36182,7 +36184,7 @@ isConditionTrue_0 = false;
 {isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(88).getChild("Value1").getAsString() == "double");
 }
 if (isConditionTrue_0) {
-{gdjs.evtTools.sound.playSound(runtimeScene, "mods\\VsGabs\\sounds\\qt_attack_double.ogg", false, 64, 1);
+{gdjs.evtTools.sound.playSound(runtimeScene, "mods\\VsGabs\\sounds\\qt_attack_double.ogg", false, runtimeScene.getScene().getVariables().getFromIndex(88).getChild("AttackVolume").getAsNumber(), 1);
 }
 }
 
@@ -36197,7 +36199,7 @@ isConditionTrue_0 = false;
 {isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(88).getChild("Value1").getAsString() == "2");
 }
 if (isConditionTrue_0) {
-{gdjs.evtTools.sound.playSound(runtimeScene, "mods\\VsGabs\\sounds\\qt_attack_double.ogg", false, 64, 1);
+{gdjs.evtTools.sound.playSound(runtimeScene, "mods\\VsGabs\\sounds\\qt_attack_double.ogg", false, runtimeScene.getScene().getVariables().getFromIndex(88).getChild("AttackVolume").getAsNumber(), 1);
 }
 }
 
@@ -36212,7 +36214,7 @@ isConditionTrue_0 = false;
 {isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(88).getChild("Value1").getAsString() == "triple");
 }
 if (isConditionTrue_0) {
-{gdjs.evtTools.sound.playSound(runtimeScene, "mods\\VsGabs\\sounds\\qt_attack_triple.ogg", false, 64, 1);
+{gdjs.evtTools.sound.playSound(runtimeScene, "mods\\VsGabs\\sounds\\qt_attack_triple.ogg", false, runtimeScene.getScene().getVariables().getFromIndex(88).getChild("AttackVolume").getAsNumber(), 1);
 }
 }
 
@@ -36227,7 +36229,7 @@ isConditionTrue_0 = false;
 {isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(88).getChild("Value1").getAsString() == "3");
 }
 if (isConditionTrue_0) {
-{gdjs.evtTools.sound.playSound(runtimeScene, "mods\\VsGabs\\sounds\\qt_attack_triple.ogg", false, 64, 1);
+{gdjs.evtTools.sound.playSound(runtimeScene, "mods\\VsGabs\\sounds\\qt_attack_triple.ogg", false, runtimeScene.getScene().getVariables().getFromIndex(88).getChild("AttackVolume").getAsNumber(), 1);
 }
 }
 
@@ -36242,7 +36244,7 @@ isConditionTrue_0 = false;
 {isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(88).getChild("Value1").getAsString() == "quadruple");
 }
 if (isConditionTrue_0) {
-{gdjs.evtTools.sound.playSound(runtimeScene, "mods\\VsGabs\\sounds\\qt_attack_quadruple.ogg", false, 64, 1);
+{gdjs.evtTools.sound.playSound(runtimeScene, "mods\\VsGabs\\sounds\\qt_attack_quadruple.ogg", false, runtimeScene.getScene().getVariables().getFromIndex(88).getChild("AttackVolume").getAsNumber(), 1);
 }
 }
 
@@ -36257,7 +36259,7 @@ isConditionTrue_0 = false;
 {isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(88).getChild("Value1").getAsString() == "quad");
 }
 if (isConditionTrue_0) {
-{gdjs.evtTools.sound.playSound(runtimeScene, "mods\\VsGabs\\sounds\\qt_attack_quadruple.ogg", false, 64, 1);
+{gdjs.evtTools.sound.playSound(runtimeScene, "mods\\VsGabs\\sounds\\qt_attack_quadruple.ogg", false, runtimeScene.getScene().getVariables().getFromIndex(88).getChild("AttackVolume").getAsNumber(), 1);
 }
 }
 
@@ -36272,7 +36274,7 @@ isConditionTrue_0 = false;
 {isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(88).getChild("Value1").getAsString() == "4");
 }
 if (isConditionTrue_0) {
-{gdjs.evtTools.sound.playSound(runtimeScene, "mods\\VsGabs\\sounds\\qt_attack_quadruple.ogg", false, 64, 1);
+{gdjs.evtTools.sound.playSound(runtimeScene, "mods\\VsGabs\\sounds\\qt_attack_quadruple.ogg", false, runtimeScene.getScene().getVariables().getFromIndex(88).getChild("AttackVolume").getAsNumber(), 1);
 }
 }
 
@@ -36337,7 +36339,7 @@ isConditionTrue_0 = false;
 }
 }
 if (isConditionTrue_0) {
-{gdjs.evtTools.sound.playSound(runtimeScene, "mods\\VsGabs\\sounds\\qt_attack_single.ogg", false, 64, 1);
+{gdjs.evtTools.sound.playSound(runtimeScene, "mods\\VsGabs\\sounds\\qt_attack_single.ogg", false, runtimeScene.getScene().getVariables().getFromIndex(88).getChild("AttackVolume").getAsNumber(), 1);
 }
 }
 
@@ -41425,7 +41427,7 @@ gdjs.copyArray(runtimeScene.getObjects("QTBladeVisual"), gdjs.Vs_32Gabs_32_45_32
 }
 {runtimeScene.getScene().getVariables().getFromIndex(88).getChild("PendingCount").add(1);
 }
-{gdjs.evtTools.sound.playSound(runtimeScene, "mods\\VsGabs\\sounds\\qt_attack_double.ogg", false, 64, 1);
+{gdjs.evtTools.sound.playSound(runtimeScene, "mods\\VsGabs\\sounds\\qt_attack_double.ogg", false, runtimeScene.getScene().getVariables().getFromIndex(88).getChild("AttackVolume").getAsNumber(), 1);
 }
 
 { //Subevents
@@ -44712,6 +44714,8 @@ gdjs.copyArray(runtimeScene.getObjects("OppUpNoteStatic"), gdjs.Vs_32Gabs_32_45_
 {for(var i = 0, len = gdjs.Vs_32Gabs_32_45_32GameplayCode.GDOppRightNoteStaticObjects2.length ;i < len;++i) {
     gdjs.Vs_32Gabs_32_45_32GameplayCode.GDOppRightNoteStaticObjects2[i].getBehavior("Opacity").setOpacity(0);
 }
+}
+{runtimeScene.getScene().getVariables().getFromIndex(88).getChild("AttackVolume").setNumber(64);
 }
 
 { //Subevents
