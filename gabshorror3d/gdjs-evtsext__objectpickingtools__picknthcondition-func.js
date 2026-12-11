@@ -11,7 +11,7 @@ gdjs.evtsExt__ObjectPickingTools__PickNthCondition.GDobjectObjects1= [];
 gdjs.evtsExt__ObjectPickingTools__PickNthCondition.GDobjectObjects2= [];
 
 
-gdjs.evtsExt__ObjectPickingTools__PickNthCondition.userFunc0xbf17a90 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__ObjectPickingTools__PickNthCondition.userFunc0xbf1a510 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const lists = eventsFunctionContext.getObjectsLists("object").items;
 const n = eventsFunctionContext.getArgument("n");
@@ -35,7 +35,7 @@ gdjs.evtsExt__ObjectPickingTools__PickNthCondition.eventsList0 = function(runtim
 {
 
 
-gdjs.evtsExt__ObjectPickingTools__PickNthCondition.userFunc0xbf17a90(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__ObjectPickingTools__PickNthCondition.userFunc0xbf1a510(runtimeScene, eventsFunctionContext);
 
 }
 

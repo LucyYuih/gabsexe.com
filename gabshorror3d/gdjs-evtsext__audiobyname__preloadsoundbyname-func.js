@@ -9,7 +9,7 @@ gdjs.evtsExt__AudioByName__PreloadSoundByName = {};
 gdjs.evtsExt__AudioByName__PreloadSoundByName.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__AudioByName__PreloadSoundByName.userFunc0xbeff530 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__AudioByName__PreloadSoundByName.userFunc0xbf0d230 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const soundManager = runtimeScene.getGame().getSoundManager();
 soundManager.loadAudio(
@@ -21,7 +21,7 @@ gdjs.evtsExt__AudioByName__PreloadSoundByName.eventsList0 = function(runtimeScen
 {
 
 
-gdjs.evtsExt__AudioByName__PreloadSoundByName.userFunc0xbeff530(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__AudioByName__PreloadSoundByName.userFunc0xbf0d230(runtimeScene, eventsFunctionContext);
 
 }
 

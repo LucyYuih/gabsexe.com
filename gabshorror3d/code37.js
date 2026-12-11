@@ -1831,7 +1831,7 @@ if (isConditionTrue_0) {
 
 
 };gdjs.Gabs_32CleanCode.mapOfGDgdjs_9546Gabs_959532CleanCode_9546GDTabletCloseButtonObjects1Objects = Hashtable.newFrom({"TabletCloseButton": gdjs.Gabs_32CleanCode.GDTabletCloseButtonObjects1});
-gdjs.Gabs_32CleanCode.userFunc0x4267cb8 = function GDJSInlineCode(runtimeScene) {
+gdjs.Gabs_32CleanCode.userFunc0x563c0c0 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // Gabs Horror 3D: graphics persistence and renderer-specific controls. Ultra is native.
 (function(s){
@@ -2743,7 +2743,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Space");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170520812);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170592460);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -2772,7 +2772,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "e");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170521956);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170593604);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -2859,7 +2859,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Num1");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170524300);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170595948);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -2970,7 +2970,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Num2");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170536892);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170608540);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -3081,7 +3081,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Num3");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170542452);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170614100);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -3192,7 +3192,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Num4");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170548068);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170619716);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -3245,7 +3245,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "g");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170550716);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170622364);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -3337,7 +3337,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Escape");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170554652);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170626300);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -4634,7 +4634,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "h");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170618140);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170689788);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -4863,7 +4863,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "f");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170576796);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170648444);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -4892,7 +4892,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "PageUp");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170629732);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170701380);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -4926,7 +4926,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "PageDown");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170630668);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170702316);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -5191,7 +5191,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Num5");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170642156);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170713804);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -5307,7 +5307,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Num6");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170648884);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170720532);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -5399,7 +5399,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "PageUp");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170653244);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170724892);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -5477,7 +5477,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "PageDown");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170656076);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170727724);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -5579,7 +5579,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Num7");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170661468);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170733116);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -5700,7 +5700,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Num8");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170667524);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170739172);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -5821,7 +5821,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Num9");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170673660);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170745308);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -6037,7 +6037,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170685532);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170757180);
 }
 }
 if (isConditionTrue_0) {
@@ -6105,7 +6105,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170689244);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170760892);
 }
 }
 }
@@ -6303,7 +6303,7 @@ if (isConditionTrue_0) {
 {
 
 
-gdjs.Gabs_32CleanCode.userFunc0x4267cb8(runtimeScene);
+gdjs.Gabs_32CleanCode.userFunc0x563c0c0(runtimeScene);
 
 }
 
@@ -10026,7 +10026,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Return");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170948044);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(171019692);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -10050,7 +10050,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Space");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(170948996);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(171020644);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;

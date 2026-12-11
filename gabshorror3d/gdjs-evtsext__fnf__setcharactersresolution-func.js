@@ -9,7 +9,7 @@ gdjs.evtsExt__FNF__SetCharactersResolution = {};
 gdjs.evtsExt__FNF__SetCharactersResolution.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__FNF__SetCharactersResolution.userFunc0xad921f8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__FNF__SetCharactersResolution.userFunc0xad38778 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const raw = Number(eventsFunctionContext.getArgument("Percent"));
 const percent = Number.isFinite(raw) ? Math.max(5, Math.min(100, raw)) : 100;
@@ -20,7 +20,7 @@ gdjs.evtsExt__FNF__SetCharactersResolution.eventsList0 = function(runtimeScene, 
 {
 
 
-gdjs.evtsExt__FNF__SetCharactersResolution.userFunc0xad921f8(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__FNF__SetCharactersResolution.userFunc0xad38778(runtimeScene, eventsFunctionContext);
 
 }
 

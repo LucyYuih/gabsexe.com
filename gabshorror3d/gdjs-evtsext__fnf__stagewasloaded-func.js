@@ -9,7 +9,7 @@ gdjs.evtsExt__FNF__StageWasLoaded = {};
 gdjs.evtsExt__FNF__StageWasLoaded.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__FNF__StageWasLoaded.userFunc0xbae0128 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__FNF__StageWasLoaded.userFunc0xbb0edb0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const root = runtimeScene.getGame().getVariables().get("FNF_Loading");
 eventsFunctionContext.returnValue = root.getChild("Stage").getChild("Loaded").getAsBoolean();
@@ -19,7 +19,7 @@ gdjs.evtsExt__FNF__StageWasLoaded.eventsList0 = function(runtimeScene, eventsFun
 {
 
 
-gdjs.evtsExt__FNF__StageWasLoaded.userFunc0xbae0128(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__FNF__StageWasLoaded.userFunc0xbb0edb0(runtimeScene, eventsFunctionContext);
 
 }
 

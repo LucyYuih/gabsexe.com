@@ -9,7 +9,7 @@ gdjs.evtsExt__JSONResourceLoader__LoadJSONToGlobal2 = {};
 gdjs.evtsExt__JSONResourceLoader__LoadJSONToGlobal2.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__JSONResourceLoader__LoadJSONToGlobal2.userFunc0xbef0148 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__JSONResourceLoader__LoadJSONToGlobal2.userFunc0xbf00df0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 eventsFunctionContext
     .getArgument("Variable")
@@ -26,7 +26,7 @@ gdjs.evtsExt__JSONResourceLoader__LoadJSONToGlobal2.eventsList0 = function(runti
 {
 
 
-gdjs.evtsExt__JSONResourceLoader__LoadJSONToGlobal2.userFunc0xbef0148(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__JSONResourceLoader__LoadJSONToGlobal2.userFunc0xbf00df0(runtimeScene, eventsFunctionContext);
 
 }
 

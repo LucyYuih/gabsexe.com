@@ -6516,7 +6516,7 @@ gdjs.essenceCode.eventsList38(runtimeScene);} //End of subevents
 }
 
 
-};gdjs.essenceCode.userFunc0x4f2d7c8 = function GDJSInlineCode(runtimeScene) {
+};gdjs.essenceCode.userFunc0x563c0c0 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // ESSENCE007: only entity physics / collision pairing that native events cannot express efficiently.
 // Player controls, movement, map lifetime, UI, music and map state remain native.
@@ -10423,7 +10423,7 @@ gdjs.essenceCode.eventsList39(runtimeScene);
 {
 
 
-gdjs.essenceCode.userFunc0x4f2d7c8(runtimeScene);
+gdjs.essenceCode.userFunc0x563c0c0(runtimeScene);
 
 }
 

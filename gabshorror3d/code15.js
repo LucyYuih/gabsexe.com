@@ -291,7 +291,7 @@ gdjs.exeKnuxCode.GDVsGabsVolumeLabelObjects3= [];
 gdjs.exeKnuxCode.GDVsGabsVolumeLabelObjects4= [];
 
 
-gdjs.exeKnuxCode.userFunc0x214c0c0 = function GDJSInlineCode(runtimeScene) {
+gdjs.exeKnuxCode.userFunc0x5fce058 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // Recovered EXE AO224/228/237 atlas integration, composed with the existing lightmap renderer.
 if(!globalThis.GabsEXEAO489){
@@ -1859,7 +1859,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Escape");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152274316);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152333284);
 }
 }
 }
@@ -2130,7 +2130,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Space");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152296084);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152355052);
 }
 }
 }
@@ -2171,7 +2171,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtsExt__SpriteMultitouchJoystick__IsButtonPressed.func(runtimeScene, 1, "A", null);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152300476);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152359444);
 }
 }
 }
@@ -2362,7 +2362,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "h");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152320460);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152379428);
 }
 }
 if (isConditionTrue_0) {
@@ -3237,7 +3237,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152346260);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152405228);
 }
 }
 }
@@ -3387,7 +3387,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152285236);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152344204);
 }
 }
 }
@@ -3862,7 +3862,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152463028);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152521996);
 }
 }
 }
@@ -4026,7 +4026,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.exeKnuxCode.userFunc0x7346468 = function GDJSInlineCode(runtimeScene) {
+};gdjs.exeKnuxCode.userFunc0x16f5568 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // Gabs Horror 3D: graphics persistence and renderer-specific controls. Ultra is native.
 (function(s){
@@ -4129,7 +4129,7 @@ sr.onSceneUnloaded=function(...args){if(sr.render===wrapped)sr.render=old;sr.onS
 s.__gabsGraphicsRenderV1={metrics};
 })(runtimeScene);
 };
-gdjs.exeKnuxCode.userFunc0x36265e8 = function GDJSInlineCode(runtimeScene) {
+gdjs.exeKnuxCode.userFunc0x6c1d8d8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // Automatic SMAA Fusion Exact (compatible composers only).
 if(!globalThis.GabsSMAA398){
@@ -4225,7 +4225,7 @@ gdjs.copyArray(runtimeScene.getObjects("MovementJoystick"), gdjs.exeKnuxCode.GDM
 {
 
 
-gdjs.exeKnuxCode.userFunc0x214c0c0(runtimeScene);
+gdjs.exeKnuxCode.userFunc0x5fce058(runtimeScene);
 
 }
 
@@ -4360,7 +4360,7 @@ gdjs.exeKnuxCode.eventsList20(runtimeScene);
 {
 
 
-gdjs.exeKnuxCode.userFunc0x7346468(runtimeScene);
+gdjs.exeKnuxCode.userFunc0x16f5568(runtimeScene);
 
 }
 
@@ -4368,7 +4368,7 @@ gdjs.exeKnuxCode.userFunc0x7346468(runtimeScene);
 {
 
 
-gdjs.exeKnuxCode.userFunc0x36265e8(runtimeScene);
+gdjs.exeKnuxCode.userFunc0x6c1d8d8(runtimeScene);
 
 }
 

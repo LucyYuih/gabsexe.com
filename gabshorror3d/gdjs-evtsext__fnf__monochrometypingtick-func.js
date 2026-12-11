@@ -9,7 +9,7 @@ gdjs.evtsExt__FNF__MonochromeTypingTick = {};
 gdjs.evtsExt__FNF__MonochromeTypingTick.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__FNF__MonochromeTypingTick.userFunc0x4a2e560 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__FNF__MonochromeTypingTick.userFunc0x4a5ac08 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 if(runtimeScene.getGame().getVariables().get("SongName").getAsString().toLowerCase()!=="monochrome")return;
 if(runtimeScene._monoTypingTickCached)return runtimeScene._monoTypingTickCached();
@@ -253,7 +253,7 @@ gdjs.evtsExt__FNF__MonochromeTypingTick.eventsList0 = function(runtimeScene, eve
 {
 
 
-gdjs.evtsExt__FNF__MonochromeTypingTick.userFunc0x4a2e560(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__FNF__MonochromeTypingTick.userFunc0x4a5ac08(runtimeScene, eventsFunctionContext);
 
 }
 

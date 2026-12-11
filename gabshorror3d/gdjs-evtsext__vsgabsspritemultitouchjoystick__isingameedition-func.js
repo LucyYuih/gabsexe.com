@@ -9,7 +9,7 @@ gdjs.evtsExt__VsGabsSpriteMultitouchJoystick__IsInGameEdition = {};
 gdjs.evtsExt__VsGabsSpriteMultitouchJoystick__IsInGameEdition.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__VsGabsSpriteMultitouchJoystick__IsInGameEdition.userFunc0xb8dd818 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__VsGabsSpriteMultitouchJoystick__IsInGameEdition.userFunc0xb8bece8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const game = runtimeScene.getGame();
 eventsFunctionContext.returnValue = game.isInGameEdition && game.isInGameEdition();
@@ -19,7 +19,7 @@ gdjs.evtsExt__VsGabsSpriteMultitouchJoystick__IsInGameEdition.eventsList0 = func
 {
 
 
-gdjs.evtsExt__VsGabsSpriteMultitouchJoystick__IsInGameEdition.userFunc0xb8dd818(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__VsGabsSpriteMultitouchJoystick__IsInGameEdition.userFunc0xb8bece8(runtimeScene, eventsFunctionContext);
 
 }
 

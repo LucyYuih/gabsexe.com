@@ -73,7 +73,7 @@ gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.LoadC
 gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.LoadCharacterContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.LoadCharacterContext.userFunc0xbb0af58 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.LoadCharacterContext.userFunc0xbb30e40 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const globalVars = runtimeScene.getGame().getVariables();
 const optOptions = globalVars.get("OptOptions");
@@ -577,7 +577,7 @@ gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.LoadC
 {
 
 
-gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.LoadCharacterContext.userFunc0xbb0af58(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.LoadCharacterContext.userFunc0xbb30e40(runtimeScene, eventsFunctionContext);
 
 }
 
@@ -665,7 +665,7 @@ gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.PlayA
 gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.PlayAnimationContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.PlayAnimationContext.userFunc0xbaf0c48 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.PlayAnimationContext.userFunc0xbb30e40 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const obj = eventsFunctionContext.getObjects("Object")[0];
 if (!obj.modAnimData) return;
@@ -708,7 +708,7 @@ gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.PlayA
 {
 
 
-gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.PlayAnimationContext.userFunc0xbaf0c48(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.PlayAnimationContext.userFunc0xbb30e40(runtimeScene, eventsFunctionContext);
 
 }
 
@@ -795,7 +795,7 @@ gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.doSte
 gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.doStepPreEventsContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.doStepPreEventsContext.userFunc0xbb0aad8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.doStepPreEventsContext.userFunc0xbb4b3b8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const obj = eventsFunctionContext.getObjects("Object")[0];
 if (!obj.modAnimData || obj._anchorX === undefined) return;
@@ -1012,7 +1012,7 @@ gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.doSte
 {
 
 
-gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.doStepPreEventsContext.userFunc0xbb0aad8(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.doStepPreEventsContext.userFunc0xbb4b3b8(runtimeScene, eventsFunctionContext);
 
 }
 
@@ -1098,7 +1098,7 @@ gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.IsSin
 gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.IsSingingContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.IsSingingContext.userFunc0xbb23ce0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.IsSingingContext.userFunc0xbb30e40 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const obj = eventsFunctionContext.getObjects("Object")[0];
 const current = obj?._modCurrentAnim;
@@ -1109,7 +1109,7 @@ gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.IsSin
 {
 
 
-gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.IsSingingContext.userFunc0xbb23ce0(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.IsSingingContext.userFunc0xbb30e40(runtimeScene, eventsFunctionContext);
 
 }
 
@@ -1195,7 +1195,7 @@ gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.onDes
 gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.onDestroyContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.onDestroyContext.userFunc0xbb1e8d0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.onDestroyContext.userFunc0xbb4a8a8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const obj=eventsFunctionContext.getObjects("Object")[0];
 if(obj&&obj._fnfAdobe){obj._fnfAdobe.destroy();obj._fnfAdobe=null;}
@@ -1205,7 +1205,7 @@ gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.onDes
 {
 
 
-gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.onDestroyContext.userFunc0xbb1e8d0(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.onDestroyContext.userFunc0xbb4a8a8(runtimeScene, eventsFunctionContext);
 
 }
 

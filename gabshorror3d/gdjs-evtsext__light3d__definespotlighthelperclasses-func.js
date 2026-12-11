@@ -9,7 +9,7 @@ gdjs.evtsExt__Light3D__DefineSpotLightHelperClasses = {};
 gdjs.evtsExt__Light3D__DefineSpotLightHelperClasses.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__Light3D__DefineSpotLightHelperClasses.userFunc0x20187f8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__Light3D__DefineSpotLightHelperClasses.userFunc0x28bb368 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 //@ts-ignore
 if (gdjs.__light3DExtension.spot) {
@@ -303,7 +303,7 @@ gdjs.evtsExt__Light3D__DefineSpotLightHelperClasses.eventsList0 = function(runti
 {
 
 
-gdjs.evtsExt__Light3D__DefineSpotLightHelperClasses.userFunc0x20187f8(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__Light3D__DefineSpotLightHelperClasses.userFunc0x28bb368(runtimeScene, eventsFunctionContext);
 
 }
 

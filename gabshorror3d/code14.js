@@ -317,7 +317,7 @@ gdjs.Vs_32Gabs_32_45_32ModificadoresCode.GDVsGabsVolumeLabelObjects5= [];
 gdjs.Vs_32Gabs_32_45_32ModificadoresCode.GDVsGabsVolumeLabelObjects6= [];
 
 
-gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152186356 = function (runtimeScene, asyncObjectsList) {
+gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152245284 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.Vs_32Gabs_32_45_32ModificadoresCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("ScrollTypeText"), gdjs.Vs_32Gabs_32_45_32ModificadoresCode.GDScrollTypeTextObjects2);
 
@@ -327,7 +327,7 @@ gdjs.copyArray(asyncObjectsList.getObjects("ScrollTypeText"), gdjs.Vs_32Gabs_32_
 }
 gdjs.Vs_32Gabs_32_45_32ModificadoresCode.localVariables.length = 0;
 }
-gdjs.Vs_32Gabs_32_45_32ModificadoresCode.idToCallbackMap.set(152186356, gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152186356);
+gdjs.Vs_32Gabs_32_45_32ModificadoresCode.idToCallbackMap.set(152245284, gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152245284);
 gdjs.Vs_32Gabs_32_45_32ModificadoresCode.eventsList0 = function(runtimeScene) {
 
 {
@@ -338,14 +338,14 @@ gdjs.Vs_32Gabs_32_45_32ModificadoresCode.eventsList0 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.Vs_32Gabs_32_45_32ModificadoresCode.localVariables);
 for (const obj of gdjs.Vs_32Gabs_32_45_32ModificadoresCode.GDScrollTypeTextObjects1) asyncObjectsList.addObject("ScrollTypeText", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.1), (runtimeScene) => (gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152186356(runtimeScene, asyncObjectsList)), 152186356, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.1), (runtimeScene) => (gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152245284(runtimeScene, asyncObjectsList)), 152245284, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152178372 = function (runtimeScene, asyncObjectsList) {
+};gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152237300 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.Vs_32Gabs_32_45_32ModificadoresCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("ScrollTypeText"), gdjs.Vs_32Gabs_32_45_32ModificadoresCode.GDScrollTypeTextObjects2);
 
@@ -355,7 +355,7 @@ gdjs.copyArray(asyncObjectsList.getObjects("ScrollTypeText"), gdjs.Vs_32Gabs_32_
 }
 gdjs.Vs_32Gabs_32_45_32ModificadoresCode.localVariables.length = 0;
 }
-gdjs.Vs_32Gabs_32_45_32ModificadoresCode.idToCallbackMap.set(152178372, gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152178372);
+gdjs.Vs_32Gabs_32_45_32ModificadoresCode.idToCallbackMap.set(152237300, gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152237300);
 gdjs.Vs_32Gabs_32_45_32ModificadoresCode.eventsList1 = function(runtimeScene) {
 
 {
@@ -366,7 +366,7 @@ gdjs.Vs_32Gabs_32_45_32ModificadoresCode.eventsList1 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.Vs_32Gabs_32_45_32ModificadoresCode.localVariables);
 for (const obj of gdjs.Vs_32Gabs_32_45_32ModificadoresCode.GDScrollTypeTextObjects1) asyncObjectsList.addObject("ScrollTypeText", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.1), (runtimeScene) => (gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152178372(runtimeScene, asyncObjectsList)), 152178372, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.1), (runtimeScene) => (gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152237300(runtimeScene, asyncObjectsList)), 152237300, asyncObjectsList);
 }
 }
 
@@ -395,14 +395,14 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152186580 = function (runtimeScene, asyncObjectsList) {
+};gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152245508 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.Vs_32Gabs_32_45_32ModificadoresCode.localVariables);
 
 { //Subevents
 gdjs.Vs_32Gabs_32_45_32ModificadoresCode.eventsList2(runtimeScene, asyncObjectsList);} //End of subevents
 gdjs.Vs_32Gabs_32_45_32ModificadoresCode.localVariables.length = 0;
 }
-gdjs.Vs_32Gabs_32_45_32ModificadoresCode.idToCallbackMap.set(152186580, gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152186580);
+gdjs.Vs_32Gabs_32_45_32ModificadoresCode.idToCallbackMap.set(152245508, gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152245508);
 gdjs.Vs_32Gabs_32_45_32ModificadoresCode.eventsList3 = function(runtimeScene) {
 
 {
@@ -413,7 +413,7 @@ gdjs.Vs_32Gabs_32_45_32ModificadoresCode.eventsList3 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.Vs_32Gabs_32_45_32ModificadoresCode.localVariables);
 for (const obj of gdjs.Vs_32Gabs_32_45_32ModificadoresCode.GDScrollSliderObjects1) asyncObjectsList.addObject("ScrollSlider", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.1), (runtimeScene) => (gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152186580(runtimeScene, asyncObjectsList)), 152186580, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.1), (runtimeScene) => (gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152245508(runtimeScene, asyncObjectsList)), 152245508, asyncObjectsList);
 }
 }
 
@@ -462,7 +462,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152174460);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152233388);
 }
 }
 }
@@ -514,7 +514,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152176596);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152235524);
 }
 }
 }
@@ -572,7 +572,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152177604);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152236532);
 }
 }
 }
@@ -624,7 +624,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152170988);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152229916);
 }
 }
 }
@@ -682,7 +682,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152195324);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152254252);
 }
 }
 }
@@ -734,7 +734,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152197524);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152256452);
 }
 }
 }
@@ -792,7 +792,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152199068);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152257996);
 }
 }
 }
@@ -844,7 +844,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152200540);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152259468);
 }
 }
 }
@@ -860,7 +860,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152201732 = function (runtimeScene, asyncObjectsList) {
+};gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152260660 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.Vs_32Gabs_32_45_32ModificadoresCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("CheckBoxes"), gdjs.Vs_32Gabs_32_45_32ModificadoresCode.GDCheckBoxesObjects6);
 
@@ -870,7 +870,7 @@ gdjs.copyArray(asyncObjectsList.getObjects("CheckBoxes"), gdjs.Vs_32Gabs_32_45_3
 }
 gdjs.Vs_32Gabs_32_45_32ModificadoresCode.localVariables.length = 0;
 }
-gdjs.Vs_32Gabs_32_45_32ModificadoresCode.idToCallbackMap.set(152201732, gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152201732);
+gdjs.Vs_32Gabs_32_45_32ModificadoresCode.idToCallbackMap.set(152260660, gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152260660);
 gdjs.Vs_32Gabs_32_45_32ModificadoresCode.eventsList16 = function(runtimeScene) {
 
 {
@@ -881,14 +881,14 @@ gdjs.Vs_32Gabs_32_45_32ModificadoresCode.eventsList16 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.Vs_32Gabs_32_45_32ModificadoresCode.localVariables);
 for (const obj of gdjs.Vs_32Gabs_32_45_32ModificadoresCode.GDCheckBoxesObjects4) asyncObjectsList.addObject("CheckBoxes", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.2), (runtimeScene) => (gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152201732(runtimeScene, asyncObjectsList)), 152201732, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.2), (runtimeScene) => (gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152260660(runtimeScene, asyncObjectsList)), 152260660, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152202948 = function (runtimeScene, asyncObjectsList) {
+};gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152261876 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.Vs_32Gabs_32_45_32ModificadoresCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("CheckBoxes"), gdjs.Vs_32Gabs_32_45_32ModificadoresCode.GDCheckBoxesObjects5);
 
@@ -898,7 +898,7 @@ gdjs.copyArray(asyncObjectsList.getObjects("CheckBoxes"), gdjs.Vs_32Gabs_32_45_3
 }
 gdjs.Vs_32Gabs_32_45_32ModificadoresCode.localVariables.length = 0;
 }
-gdjs.Vs_32Gabs_32_45_32ModificadoresCode.idToCallbackMap.set(152202948, gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152202948);
+gdjs.Vs_32Gabs_32_45_32ModificadoresCode.idToCallbackMap.set(152261876, gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152261876);
 gdjs.Vs_32Gabs_32_45_32ModificadoresCode.eventsList17 = function(runtimeScene) {
 
 {
@@ -909,7 +909,7 @@ gdjs.Vs_32Gabs_32_45_32ModificadoresCode.eventsList17 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.Vs_32Gabs_32_45_32ModificadoresCode.localVariables);
 for (const obj of gdjs.Vs_32Gabs_32_45_32ModificadoresCode.GDCheckBoxesObjects3) asyncObjectsList.addObject("CheckBoxes", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.2), (runtimeScene) => (gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152202948(runtimeScene, asyncObjectsList)), 152202948, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.2), (runtimeScene) => (gdjs.Vs_32Gabs_32_45_32ModificadoresCode.asyncCallback152261876(runtimeScene, asyncObjectsList)), 152261876, asyncObjectsList);
 }
 }
 
@@ -968,7 +968,7 @@ for (var i = 0, k = 0, l = gdjs.Vs_32Gabs_32_45_32ModificadoresCode.GDCheckBoxes
 gdjs.Vs_32Gabs_32_45_32ModificadoresCode.GDCheckBoxesObjects4.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152200908);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152259836);
 }
 }
 if (isConditionTrue_0) {
@@ -1003,7 +1003,7 @@ for (var i = 0, k = 0, l = gdjs.Vs_32Gabs_32_45_32ModificadoresCode.GDCheckBoxes
 gdjs.Vs_32Gabs_32_45_32ModificadoresCode.GDCheckBoxesObjects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152201932);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152260860);
 }
 }
 if (isConditionTrue_0) {
@@ -1417,7 +1417,7 @@ for (var i = 0, k = 0, l = gdjs.Vs_32Gabs_32_45_32ModificadoresCode.GDCheckBoxes
 gdjs.Vs_32Gabs_32_45_32ModificadoresCode.GDCheckBoxesObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152203740);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152262668);
 }
 }
 if (isConditionTrue_0) {
@@ -1731,7 +1731,7 @@ for (var i = 0, k = 0, l = gdjs.Vs_32Gabs_32_45_32ModificadoresCode.GDScrollType
 gdjs.Vs_32Gabs_32_45_32ModificadoresCode.GDScrollTypeTextObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152185988);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152244916);
 }
 }
 }
@@ -1770,7 +1770,7 @@ for (var i = 0, k = 0, l = gdjs.Vs_32Gabs_32_45_32ModificadoresCode.GDScrollType
 gdjs.Vs_32Gabs_32_45_32ModificadoresCode.GDScrollTypeTextObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152187572);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(152246500);
 }
 }
 }

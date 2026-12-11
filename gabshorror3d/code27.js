@@ -980,7 +980,7 @@ gdjs.luna0Code.GDVsGabsVolumeLabelObjects6= [];
 gdjs.luna0Code.GDVsGabsVolumeLabelObjects7= [];
 
 
-gdjs.luna0Code.userFunc0x45dcba8 = function GDJSInlineCode(runtimeScene) {
+gdjs.luna0Code.userFunc0x1d3a510 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // Recovered EXE AO224/228/237 atlas integration, composed with the existing lightmap renderer.
 if(!globalThis.GabsEXEAO489){
@@ -2001,7 +2001,7 @@ let isConditionTrue_0 = false;
 }
 
 
-};gdjs.luna0Code.userFunc0x53e9520 = function GDJSInlineCode(runtimeScene) {
+};gdjs.luna0Code.userFunc0xba845d0 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const layer = runtimeScene.getLayer("");
 const state = runtimeScene.getVariables();
@@ -2013,12 +2013,12 @@ gdjs.luna0Code.eventsList4 = function(runtimeScene) {
 {
 
 
-gdjs.luna0Code.userFunc0x53e9520(runtimeScene);
+gdjs.luna0Code.userFunc0xba845d0(runtimeScene);
 
 }
 
 
-};gdjs.luna0Code.userFunc0x4a391f8 = function GDJSInlineCode(runtimeScene) {
+};gdjs.luna0Code.userFunc0xba84698 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const layer = runtimeScene.getLayer("");
 const state = runtimeScene.getVariables();
@@ -2030,7 +2030,7 @@ gdjs.luna0Code.eventsList5 = function(runtimeScene) {
 {
 
 
-gdjs.luna0Code.userFunc0x4a391f8(runtimeScene);
+gdjs.luna0Code.userFunc0xba84698(runtimeScene);
 
 }
 
@@ -2315,7 +2315,7 @@ gdjs.luna0Code.eventsList5(runtimeScene);} //End of subevents
 }
 
 
-};gdjs.luna0Code.userFunc0x4a392c0 = function GDJSInlineCode(runtimeScene) {
+};gdjs.luna0Code.userFunc0x563c1d8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const layer = runtimeScene.getLayer("");
 const state = runtimeScene.getVariables();
@@ -2327,7 +2327,7 @@ gdjs.luna0Code.eventsList7 = function(runtimeScene) {
 {
 
 
-gdjs.luna0Code.userFunc0x4a392c0(runtimeScene);
+gdjs.luna0Code.userFunc0x563c1d8(runtimeScene);
 
 }
 
@@ -2612,7 +2612,7 @@ gdjs.luna0Code.eventsList7(runtimeScene);} //End of subevents
 }
 
 
-};gdjs.luna0Code.userFunc0x73aa490 = function GDJSInlineCode(runtimeScene) {
+};gdjs.luna0Code.userFunc0x563c288 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const layer = runtimeScene.getLayer("");
 const state = runtimeScene.getVariables();
@@ -2624,7 +2624,7 @@ gdjs.luna0Code.eventsList9 = function(runtimeScene) {
 {
 
 
-gdjs.luna0Code.userFunc0x73aa490(runtimeScene);
+gdjs.luna0Code.userFunc0x563c288(runtimeScene);
 
 }
 
@@ -2909,7 +2909,7 @@ gdjs.luna0Code.eventsList9(runtimeScene);} //End of subevents
 }
 
 
-};gdjs.luna0Code.userFunc0x73aa558 = function GDJSInlineCode(runtimeScene) {
+};gdjs.luna0Code.userFunc0x118c9c8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const layer = runtimeScene.getLayer("");
 const state = runtimeScene.getVariables();
@@ -2921,7 +2921,7 @@ gdjs.luna0Code.eventsList11 = function(runtimeScene) {
 {
 
 
-gdjs.luna0Code.userFunc0x73aa558(runtimeScene);
+gdjs.luna0Code.userFunc0x118c9c8(runtimeScene);
 
 }
 
@@ -3206,7 +3206,7 @@ gdjs.luna0Code.eventsList11(runtimeScene);} //End of subevents
 }
 
 
-};gdjs.luna0Code.userFunc0xaca0e50 = function GDJSInlineCode(runtimeScene) {
+};gdjs.luna0Code.userFunc0x6c1d6a8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const layer = runtimeScene.getLayer("");
 const state = runtimeScene.getVariables();
@@ -3218,7 +3218,7 @@ gdjs.luna0Code.eventsList13 = function(runtimeScene) {
 {
 
 
-gdjs.luna0Code.userFunc0xaca0e50(runtimeScene);
+gdjs.luna0Code.userFunc0x6c1d6a8(runtimeScene);
 
 }
 
@@ -3503,7 +3503,7 @@ gdjs.luna0Code.eventsList13(runtimeScene);} //End of subevents
 }
 
 
-};gdjs.luna0Code.userFunc0xaca0f18 = function GDJSInlineCode(runtimeScene) {
+};gdjs.luna0Code.userFunc0x6954a70 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const layer = runtimeScene.getLayer("");
 const state = runtimeScene.getVariables();
@@ -3515,7 +3515,7 @@ gdjs.luna0Code.eventsList15 = function(runtimeScene) {
 {
 
 
-gdjs.luna0Code.userFunc0xaca0f18(runtimeScene);
+gdjs.luna0Code.userFunc0x6954a70(runtimeScene);
 
 }
 
@@ -3800,7 +3800,7 @@ gdjs.luna0Code.eventsList15(runtimeScene);} //End of subevents
 }
 
 
-};gdjs.luna0Code.userFunc0x1766778 = function GDJSInlineCode(runtimeScene) {
+};gdjs.luna0Code.userFunc0x54048e8 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const layer = runtimeScene.getLayer("");
 const state = runtimeScene.getVariables();
@@ -3812,7 +3812,7 @@ gdjs.luna0Code.eventsList17 = function(runtimeScene) {
 {
 
 
-gdjs.luna0Code.userFunc0x1766778(runtimeScene);
+gdjs.luna0Code.userFunc0x54048e8(runtimeScene);
 
 }
 
@@ -4097,7 +4097,7 @@ gdjs.luna0Code.eventsList17(runtimeScene);} //End of subevents
 }
 
 
-};gdjs.luna0Code.userFunc0xe7b940 = function GDJSInlineCode(runtimeScene) {
+};gdjs.luna0Code.userFunc0x5c60730 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const layer = runtimeScene.getLayer("");
 const state = runtimeScene.getVariables();
@@ -4109,7 +4109,7 @@ gdjs.luna0Code.eventsList19 = function(runtimeScene) {
 {
 
 
-gdjs.luna0Code.userFunc0xe7b940(runtimeScene);
+gdjs.luna0Code.userFunc0x5c60730(runtimeScene);
 
 }
 
@@ -4340,7 +4340,7 @@ gdjs.luna0Code.eventsList19(runtimeScene);} //End of subevents
 }
 
 
-};gdjs.luna0Code.userFunc0xb0142b0 = function GDJSInlineCode(runtimeScene) {
+};gdjs.luna0Code.userFunc0x75cde98 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 const layer = runtimeScene.getLayer("");
 const state = runtimeScene.getVariables();
@@ -4352,7 +4352,7 @@ gdjs.luna0Code.eventsList21 = function(runtimeScene) {
 {
 
 
-gdjs.luna0Code.userFunc0xb0142b0(runtimeScene);
+gdjs.luna0Code.userFunc0x75cde98(runtimeScene);
 
 }
 
@@ -6125,7 +6125,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Escape");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163042500);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163114380);
 }
 }
 }
@@ -6612,7 +6612,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "h");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163066244);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163138124);
 }
 }
 if (isConditionTrue_0) {
@@ -6792,7 +6792,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163075052);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163146932);
 }
 }
 if (isConditionTrue_0) {
@@ -6923,7 +6923,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163083308);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163155188);
 }
 }
 }
@@ -6947,7 +6947,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163084100);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163155980);
 }
 }
 if (isConditionTrue_0) {
@@ -7015,7 +7015,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163086716);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163158596);
 }
 }
 if (isConditionTrue_0) {
@@ -8721,7 +8721,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Escape");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163166404);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163238284);
 }
 }
 }
@@ -9244,7 +9244,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "h");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163191300);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163263180);
 }
 }
 if (isConditionTrue_0) {
@@ -9442,7 +9442,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163199964);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163271844);
 }
 }
 if (isConditionTrue_0) {
@@ -9573,7 +9573,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163208220);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163280100);
 }
 }
 }
@@ -9597,7 +9597,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163209012);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163280892);
 }
 }
 if (isConditionTrue_0) {
@@ -9692,7 +9692,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163213716);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163285596);
 }
 }
 if (isConditionTrue_0) {
@@ -14211,7 +14211,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163441308);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163513188);
 }
 }
 if (isConditionTrue_0) {
@@ -14777,7 +14777,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163474884);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163546764);
 }
 }
 }
@@ -14921,7 +14921,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163481652);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163553532);
 }
 }
 if (isConditionTrue_0) {
@@ -14982,7 +14982,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163483524);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163555404);
 }
 }
 if (isConditionTrue_0) {
@@ -15072,7 +15072,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163486628);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163558508);
 }
 }
 if (isConditionTrue_0) {
@@ -17288,7 +17288,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Escape");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163585996);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163657876);
 }
 }
 }
@@ -17775,7 +17775,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "h");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163610396);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163682276);
 }
 }
 if (isConditionTrue_0) {
@@ -17942,7 +17942,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "h");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163618172);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163690052);
 }
 }
 if (isConditionTrue_0) {
@@ -18109,7 +18109,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "h");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163625932);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163697812);
 }
 }
 if (isConditionTrue_0) {
@@ -18276,7 +18276,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "h");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163633692);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163705572);
 }
 }
 if (isConditionTrue_0) {
@@ -18443,7 +18443,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "h");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163642100);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163713980);
 }
 }
 if (isConditionTrue_0) {
@@ -18632,7 +18632,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163650764);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163722644);
 }
 }
 if (isConditionTrue_0) {
@@ -18763,7 +18763,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163659020);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163730900);
 }
 }
 }
@@ -18787,7 +18787,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163659812);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163731692);
 }
 }
 if (isConditionTrue_0) {
@@ -18882,7 +18882,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163663996);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(163735876);
 }
 }
 if (isConditionTrue_0) {
@@ -24024,7 +24024,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.luna0Code.userFunc0x37ce218 = function GDJSInlineCode(runtimeScene) {
+};gdjs.luna0Code.userFunc0x2759f40 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // Gabs Horror 3D: graphics persistence and renderer-specific controls. Ultra is native.
 (function(s){
@@ -24127,7 +24127,7 @@ sr.onSceneUnloaded=function(...args){if(sr.render===wrapped)sr.render=old;sr.onS
 s.__gabsGraphicsRenderV1={metrics};
 })(runtimeScene);
 };
-gdjs.luna0Code.userFunc0x4ab8740 = function GDJSInlineCode(runtimeScene) {
+gdjs.luna0Code.userFunc0x21a9410 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // Automatic SMAA Fusion Exact (compatible composers only).
 if(!globalThis.GabsSMAA398){
@@ -24223,7 +24223,7 @@ gdjs.copyArray(runtimeScene.getObjects("MovementJoystick"), gdjs.luna0Code.GDMov
 {
 
 
-gdjs.luna0Code.userFunc0x45dcba8(runtimeScene);
+gdjs.luna0Code.userFunc0x1d3a510(runtimeScene);
 
 }
 
@@ -24284,7 +24284,7 @@ gdjs.luna0Code.eventsList258(runtimeScene);
 {
 
 
-gdjs.luna0Code.userFunc0x37ce218(runtimeScene);
+gdjs.luna0Code.userFunc0x2759f40(runtimeScene);
 
 }
 
@@ -24292,7 +24292,7 @@ gdjs.luna0Code.userFunc0x37ce218(runtimeScene);
 {
 
 
-gdjs.luna0Code.userFunc0x4ab8740(runtimeScene);
+gdjs.luna0Code.userFunc0x21a9410(runtimeScene);
 
 }
 

@@ -9,7 +9,7 @@ gdjs.evtsExt__PsychLuaRuntime___LoadManifestScript = {};
 gdjs.evtsExt__PsychLuaRuntime___LoadManifestScript.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__PsychLuaRuntime___LoadManifestScript.userFunc0xbf70598 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__PsychLuaRuntime___LoadManifestScript.userFunc0xbf87618 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 var id = eventsFunctionContext.getArgument("ScriptId");
 var path = eventsFunctionContext.getArgument("ScriptPath");
@@ -44,7 +44,7 @@ gdjs.evtsExt__PsychLuaRuntime___LoadManifestScript.eventsList0 = function(runtim
 {
 
 
-gdjs.evtsExt__PsychLuaRuntime___LoadManifestScript.userFunc0xbf70598(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__PsychLuaRuntime___LoadManifestScript.userFunc0xbf87618(runtimeScene, eventsFunctionContext);
 
 }
 
