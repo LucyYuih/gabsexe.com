@@ -62,6 +62,52 @@
       pointer-events: none;
     }
 
+    #fireworksOverlay {
+      position: fixed;
+      inset: 0;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      background: #000;
+      z-index: 9998;
+      cursor: pointer;
+    }
+
+    #fireworksOverlay.ativo {
+      display: flex;
+    }
+
+    #fireworksGif {
+      display: block;
+      width: 100vw;
+      height: 100vh;
+      object-fit: contain;
+      object-position: center;
+      background: #000;
+      pointer-events: none;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    #fireworksText {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px;
+      color: #fff;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: clamp(2rem, 7vw, 5rem);
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      text-shadow: 0 4px 20px rgba(0, 0, 0, 0.9), 0 0 12px rgba(0, 0, 0, 0.85);
+      pointer-events: none;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
     #gameButton {
       position: fixed;
       right: 24px;
@@ -99,7 +145,6 @@
       border-left: 17px solid #000;
       margin-left: 4px;
     }
-
 
     #rickButton {
       position: fixed;
@@ -139,10 +184,57 @@
       margin-right: 4px;
     }
 
+    #fireworksButton {
+      position: fixed;
+      right: 96px;
+      bottom: 24px;
+      width: 58px;
+      height: 58px;
+      border: none;
+      padding: 0;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.92);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 100;
+      cursor: pointer;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+      transition: transform 0.15s ease, background 0.15s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    #fireworksButton:hover {
+      transform: scale(1.08);
+      background: #fff;
+    }
+
+    #fireworksButton:active {
+      transform: scale(0.96);
+    }
+
+    #fireworksButton svg {
+      width: 26px;
+      height: 26px;
+      display: block;
+    }
   </style>
 </head>
 <body>
   <a id="gameButton" href="/games/" aria-label="Abrir hub de jogos" title="Games"></a>
+  <button id="fireworksButton" type="button" aria-label="Fogos de artifício" title="Fogos">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+      <line x1="12" y1="2.5" x2="12" y2="6.5"></line>
+      <line x1="12" y1="17.5" x2="12" y2="21.5"></line>
+      <line x1="2.5" y1="12" x2="6.5" y2="12"></line>
+      <line x1="17.5" y1="12" x2="21.5" y2="12"></line>
+      <line x1="5.3" y1="5.3" x2="8.1" y2="8.1"></line>
+      <line x1="15.9" y1="15.9" x2="18.7" y2="18.7"></line>
+      <line x1="18.7" y1="5.3" x2="15.9" y2="8.1"></line>
+      <line x1="8.1" y1="15.9" x2="5.3" y2="18.7"></line>
+      <circle cx="12" cy="12" r="2" fill="#000" stroke="none"></circle>
+    </svg>
+  </button>
   <a id="rickButton" href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" rel="noopener noreferrer" aria-label="Voltar" title="Voltar"></a>
   <img id="imagem" src="./imagem.jpg" alt="" draggable="false">
 
@@ -152,8 +244,17 @@
     </video>
   </div>
 
+  <div id="fireworksOverlay" aria-hidden="true">
+    <img id="fireworksGif" src="./fireworks-2-usagif.gif" alt="Fogos de artifício" draggable="false">
+    <div id="fireworksText">FELIZ 600 MILHÕES</div>
+  </div>
+
   <audio id="audio" src="./audio.mp3" preload="auto"></audio>
   <audio id="jumpscareAudio" src="./jumpscare.mp3" preload="auto"></audio>
+
+  <audio id="fogosAudio1" src="./fogos-caruaru-foguete-12x1-8.mp3" preload="auto" loop></audio>
+  <audio id="fogosAudio2" src="./fogos-ano-novo.mp3" preload="auto" loop></audio>
+  <audio id="fogosAudio3" src="./fogos-comemorando.mp3" preload="auto" loop></audio>
 
   <script>
     (function () {
@@ -166,9 +267,19 @@
       var jumpscareVideo = document.getElementById("jumpscareVideo");
       var rickButton = document.getElementById("rickButton");
 
+      var fireworksButton = document.getElementById("fireworksButton");
+      var fireworksOverlay = document.getElementById("fireworksOverlay");
+      var fogosAudios = [
+        document.getElementById("fogosAudio1"),
+        document.getElementById("fogosAudio2"),
+        document.getElementById("fogosAudio3")
+      ];
+
       var clickCount = 0;
       var jumpscareDone = false;
       var overlayActive = false;
+      var fireworksActive = false;
+      var fireworksTimers = [];
 
       function playNormalAudio() {
         try {
@@ -182,6 +293,59 @@
         } catch (e) {}
       }
 
+      function stopFireworks() {
+        fireworksTimers.forEach(function (timerId) {
+          clearTimeout(timerId);
+        });
+        fireworksTimers = [];
+
+        fogosAudios.forEach(function (fogosAudio) {
+          try {
+            fogosAudio.pause();
+            fogosAudio.currentTime = 0;
+          } catch (e) {}
+        });
+
+        fireworksOverlay.classList.remove("ativo");
+        fireworksOverlay.setAttribute("aria-hidden", "true");
+        fireworksActive = false;
+        imagem.style.pointerEvents = "auto";
+      }
+
+      function startFireworks() {
+        if (overlayActive || fireworksActive) {
+          return;
+        }
+
+        fireworksActive = true;
+
+        try {
+          audio.pause();
+          audio.currentTime = 0;
+        } catch (e) {}
+
+        fireworksOverlay.classList.add("ativo");
+        fireworksOverlay.setAttribute("aria-hidden", "false");
+        imagem.style.pointerEvents = "none";
+
+        fogosAudios.forEach(function (fogosAudio, index) {
+          var timerId = setTimeout(function () {
+            if (!fireworksActive) {
+              return;
+            }
+            try {
+              fogosAudio.currentTime = 0;
+              var playPromise = fogosAudio.play();
+              if (playPromise && typeof playPromise.catch === "function") {
+                playPromise.catch(function () {});
+              }
+            } catch (e) {}
+          }, index * 1000);
+
+          fireworksTimers.push(timerId);
+        });
+      }
+
       function endJumpscare() {
         jumpscareVideo.pause();
         overlay.classList.remove("ativo");
@@ -193,6 +357,10 @@
       function playJumpscare() {
         if (jumpscareDone || overlayActive) {
           return;
+        }
+
+        if (fireworksActive) {
+          stopFireworks();
         }
 
         overlayActive = true;
@@ -226,6 +394,14 @@
         } catch (e) {}
       }
 
+      fireworksButton.addEventListener("click", startFireworks);
+      fireworksOverlay.addEventListener("click", stopFireworks);
+
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && fireworksActive) {
+          stopFireworks();
+        }
+      });
 
       rickButton.addEventListener("click", function () {
         try {
@@ -248,7 +424,7 @@
       });
 
       imagem.addEventListener("click", function () {
-        if (overlayActive) {
+        if (overlayActive || fireworksActive) {
           return;
         }
 
